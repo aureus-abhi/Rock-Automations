@@ -120,7 +120,7 @@ export async function seedDatabase() {
       'I build practical AI applications, automation systems, websites, SaaS products and intelligent software solutions — from idea to production. Specializing in end-to-end multi-agent architectures, media generation pipelines, and high-performance full-stack platforms.',
       '/images/abhishek-kumar.png',
       1, 'VERIFIED', 'ACTIVE', '2030-01-01T00:00:00.000Z',
-      'https://linkedin.com/in/abhishek-kumar-527921384',
+      'https://www.linkedin.com/in/the-abhiii',
       5.0, 14, 28, ?
     )`,
     [now]

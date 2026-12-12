@@ -223,7 +223,7 @@ Contributions, issues, and feature requests are welcome! See [CONTRIBUTING.md](C
 **Abhishek Kumar** — Founder & AI Systems Architect at **Rock Automations**
 
 - 🌐 **Live Platform:** [https://www.rockautomations.in](https://www.rockautomations.in)
-- 💼 **LinkedIn:** [linkedin.com/in/abhishek-kumar-527921384](https://linkedin.com/in/abhishek-kumar-527921384)
+- 💼 **LinkedIn:** [linkedin.com/in/the-abhiii](https://www.linkedin.com/in/the-abhiii)
 - 💬 **WhatsApp:** [+91 7323953042](https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20found%20Rock%20Automations%20on%20GitHub!)
 - 📧 **Email:** `rockautomations@gmail.com`
 

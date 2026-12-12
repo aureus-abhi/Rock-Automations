@@ -44,7 +44,7 @@ export default function RootLayout({
         '@type': 'Person',
         name: 'Abhishek Kumar',
         jobTitle: 'Founder & AI Systems Architect',
-        sameAs: ['https://linkedin.com/in/abhishek-kumar-527921384'],
+        sameAs: ['https://www.linkedin.com/in/the-abhiii'],
         description:
           'Founder of Rock Automations. Specializing in automated outreach, AI systems, websites, and business scaling.',
       },

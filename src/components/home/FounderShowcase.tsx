@@ -162,7 +162,7 @@ export default function FounderShowcase() {
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/abhishek-kumar-527921384"
+                  href="https://www.linkedin.com/in/the-abhiii"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-3.5 py-2 rounded-lg bg-[#0D111A] hover:bg-slate-800 text-xs font-semibold text-slate-200 hover:text-white border border-slate-700 hover:border-amber-400 flex items-center gap-2 transition-all cursor-pointer"

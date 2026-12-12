@@ -90,7 +90,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://linkedin.com/in/abhishek-kumar-527921384"
+                href="https://www.linkedin.com/in/the-abhiii"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3.5 py-2 rounded-lg bg-[#0D111A] hover:bg-[#131826] text-slate-300 hover:text-white border border-amber-500/20 hover:border-amber-500/40 text-xs font-semibold flex items-center gap-2 transition-all"
