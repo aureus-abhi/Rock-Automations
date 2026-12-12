@@ -1,0 +1,53 @@
+{
+  "name": "rock-automations",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Rock Automations — Full-Stack AI Automation Agency, Lead Discovery, WhatsApp Outreach, Custom Web Systems & Verified AI Talent Marketplace built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, SQLite, and Razorpay.",
+  "homepage": "https://www.rockautomations.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aureus-abhi/Rock-Automations.git"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "ai-automation",
+    "lead-generation",
+    "whatsapp-automation",
+    "ai-agents",
+    "saas-boilerplate",
+    "portfolio",
+    "razorpay",
+    "sqlite",
+    "rock-automations"
+  ],
+  "author": "Abhishek Kumar <rockautomations@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.12",
+    "lucide-react": "^1.47.0",
+    "next": "16.3.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
