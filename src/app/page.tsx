@@ -13,7 +13,7 @@ import CtaBanner from '@/components/home/CtaBanner';
 
 export default function Home() {
   return (
-    <div className="w-full flex flex-col bg-[#07090E] text-white">
+    <div className="w-full flex flex-col bg-[#FAF7FF] text-[#1E1B4B]">
       <HeroSection />
       <TrustStrip />
       <ServicesSection />

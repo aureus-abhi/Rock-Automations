@@ -159,7 +159,7 @@ export default function WorkflowPipelines() {
                       }`}>
                         Stage {stage.num}
                       </span>
-                      <span className="text-[11px] text-slate-400 font-medium">{stage.benchmark}</span>
+                      <span className="text-[11px] text-slate-500 font-medium">{stage.benchmark}</span>
                     </div>
 
                     <h4 className="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors mb-1">

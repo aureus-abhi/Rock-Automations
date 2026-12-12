@@ -9,24 +9,24 @@ const contactInfo = [
     label: 'WhatsApp Direct',
     value: 'Click to Chat Directly',
     href: 'https://wa.me/917323953042?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20automation%20services.',
-    color: 'text-green-400',
-    bg: 'bg-green-950/20 border-green-500/30',
+    color: 'text-emerald-600',
+    bg: 'bg-emerald-50 border-green-500/30',
   },
   {
-    icon: <Mail className="w-5 h-5 text-amber-400" />,
+    icon: <Mail className="w-5 h-5 text-[#6D4AFF]" />,
     label: 'Official Email',
     value: 'rockautomations@gmail.com',
     href: 'mailto:rockautomations@gmail.com',
-    color: 'text-amber-400',
-    bg: 'bg-amber-950/20 border-amber-500/30',
+    color: 'text-[#6D4AFF]',
+    bg: 'bg-[#FFF8EB] border-violet-200',
   },
   {
-    icon: <MapPin className="w-5 h-5 text-blue-400" />,
+    icon: <MapPin className="w-5 h-5 text-sky-600" />,
     label: 'Headquarters & Coverage',
     value: 'New Delhi / Pan-India',
     href: null,
-    color: 'text-blue-400',
-    bg: 'bg-blue-950/20 border-blue-500/30',
+    color: 'text-sky-600',
+    bg: 'bg-sky-50 border-blue-500/30',
   },
 ];
 
@@ -56,26 +56,26 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#07090E] text-white">
+    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B]">
       {/* Hero */}
       <section className="relative pt-24 pb-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-amber-500/8 rounded-full blur-3xl" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-violet-400/15 rounded-full blur-3xl" />
         </div>
         <div className="relative z-10 max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-widest">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs font-bold uppercase tracking-widest">
+            <Sparkles className="w-3.5 h-3.5 text-[#6D4AFF]" />
             <span>CONNECT WITH US</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tight mt-2">
             Get In{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7C5DFA] to-[#6366F1]">
               Touch
             </span>
           </h1>
-          <p className="text-slate-200 text-base md:text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-slate-700 text-base md:text-lg max-w-xl mx-auto leading-relaxed">
             Let's discuss how intelligent automation can accelerate your business growth. We typically respond within{' '}
-            <strong className="text-amber-400 font-bold">2 hours</strong>.
+            <strong className="text-[#6D4AFF] font-bold">2 hours</strong>.
           </p>
         </div>
       </section>
@@ -84,7 +84,7 @@ export default function ContactPage() {
       <section className="max-w-6xl mx-auto px-4 pb-24 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-16">
         {/* LEFT: Contact Info */}
         <div className="lg:col-span-2 flex flex-col gap-5">
-          <h2 className="text-xl font-extrabold text-white mb-1">Contact Information</h2>
+          <h2 className="text-xl font-extrabold text-[#1E1B4B] mb-1">Contact Information</h2>
 
           {contactInfo.map((item, i) => (
             <div
@@ -93,7 +93,7 @@ export default function ContactPage() {
             >
               <div className="mt-1 flex-shrink-0">{item.icon}</div>
               <div>
-                <p className="text-[11px] font-bold text-slate-300 uppercase tracking-wider mb-0.5">{item.label}</p>
+                <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-0.5">{item.label}</p>
                 {item.href ? (
                   <a
                     href={item.href}
@@ -115,38 +115,38 @@ export default function ContactPage() {
             href="https://wa.me/917323953042?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20automation%20services."
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-black font-black px-6 py-4 rounded-xl transition-all text-xs uppercase tracking-wider mt-2 shadow-lg shadow-green-500/20 active:scale-98 cursor-pointer"
+            className="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-black px-6 py-4 rounded-xl transition-all text-xs uppercase tracking-wider mt-2 shadow-lg shadow-green-500/20 active:scale-98 cursor-pointer"
           >
-            <MessageCircle className="w-5 h-5 fill-black" />
+            <MessageCircle className="w-5 h-5 fill-white" />
             <span>Chat on WhatsApp Now</span>
           </a>
 
           {/* Response time note */}
-          <div className="border border-amber-400/30 rounded-xl p-4 bg-amber-500/10 flex items-start gap-3">
-            <Zap className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
-            <p className="text-xs text-slate-200 leading-relaxed">
-              <span className="font-extrabold text-amber-400">Rapid Response Guarantee:</span> Weekdays 9:00 AM &ndash; 9:00 PM IST, our engineering team replies within 2 hours.
+          <div className="border border-violet-200 rounded-xl p-4 bg-[#F2EEFF] flex items-start gap-3">
+            <Zap className="w-5 h-5 text-[#6D4AFF] shrink-0 mt-0.5" />
+            <p className="text-xs text-slate-700 leading-relaxed">
+              <span className="font-extrabold text-[#6D4AFF]">Rapid Response Guarantee:</span> Weekdays 9:00 AM &ndash; 9:00 PM IST, our engineering team replies within 2 hours.
             </p>
           </div>
         </div>
 
         {/* RIGHT: Contact Form */}
         <div className="lg:col-span-3">
-          <div className="bg-[#0D111A] border border-slate-800 rounded-3xl p-8 shadow-2xl">
-            <h2 className="text-xl font-extrabold text-white mb-6">Send Us a Direct Message</h2>
+          <div className="bg-white border border-[#EAE3FA] rounded-3xl p-8 shadow-2xl">
+            <h2 className="text-xl font-extrabold text-[#1E1B4B] mb-6">Send Us a Direct Message</h2>
 
             {submitted ? (
               <div className="text-center py-12 space-y-4">
-                <div className="w-16 h-16 rounded-full bg-green-500/20 border border-green-500/40 flex items-center justify-center mx-auto text-green-400">
+                <div className="w-16 h-16 rounded-full bg-green-500/20 border border-green-500/40 flex items-center justify-center mx-auto text-emerald-600">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-extrabold text-white">Opening in WhatsApp!</h3>
-                <p className="text-slate-300 text-sm max-w-md mx-auto">
+                <h3 className="text-xl font-extrabold text-[#1E1B4B]">Opening in WhatsApp!</h3>
+                <p className="text-slate-600 text-sm max-w-md mx-auto">
                   Your message has been formatted for WhatsApp. Abhishek Kumar or our engineering lead will respond shortly.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
-                  className="mt-4 text-amber-400 text-xs font-bold uppercase tracking-wider underline hover:text-amber-300 cursor-pointer"
+                  className="mt-4 text-[#6D4AFF] text-xs font-bold uppercase tracking-wider underline hover:text-[#5B3DF5] cursor-pointer"
                 >
                   Send another message
                 </button>
@@ -155,8 +155,8 @@ export default function ContactPage() {
               <form onSubmit={handleSubmit} className="flex flex-col gap-5">
                 {/* Name */}
                 <div>
-                  <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2" htmlFor="name">
-                    Your Name <span className="text-amber-400">*</span>
+                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" htmlFor="name">
+                    Your Name <span className="text-[#6D4AFF]">*</span>
                   </label>
                   <input
                     id="name"
@@ -166,14 +166,14 @@ export default function ContactPage() {
                     placeholder="e.g. Rahul Sharma"
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full bg-[#07090E] border border-slate-800 focus:border-amber-400 text-white placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors"
+                    className="w-full bg-[#FAF7FF] border border-[#EAE3FA] focus:border-[#7C5DFA] text-[#1E1B4B] placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors"
                   />
                 </div>
 
                 {/* Phone */}
                 <div>
-                  <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2" htmlFor="phone">
-                    Phone / WhatsApp Number <span className="text-amber-400">*</span>
+                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" htmlFor="phone">
+                    Phone / WhatsApp Number <span className="text-[#6D4AFF]">*</span>
                   </label>
                   <input
                     id="phone"
@@ -183,14 +183,14 @@ export default function ContactPage() {
                     placeholder="+91 98765 43210"
                     value={formData.phone}
                     onChange={handleChange}
-                    className="w-full bg-[#07090E] border border-slate-800 focus:border-amber-400 text-white placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors"
+                    className="w-full bg-[#FAF7FF] border border-[#EAE3FA] focus:border-[#7C5DFA] text-[#1E1B4B] placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors"
                   />
                 </div>
 
                 {/* Business Type */}
                 <div>
-                  <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2" htmlFor="businessType">
-                    Business Category <span className="text-amber-400">*</span>
+                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" htmlFor="businessType">
+                    Business Category <span className="text-[#6D4AFF]">*</span>
                   </label>
                   <select
                     id="businessType"
@@ -198,13 +198,13 @@ export default function ContactPage() {
                     required
                     value={formData.businessType}
                     onChange={handleChange}
-                    className="w-full bg-[#07090E] border border-slate-800 focus:border-amber-400 text-white rounded-xl px-4 py-3 text-sm outline-none transition-colors cursor-pointer"
+                    className="w-full bg-[#FAF7FF] border border-[#EAE3FA] focus:border-[#7C5DFA] text-[#1E1B4B] rounded-xl px-4 py-3 text-sm outline-none transition-colors cursor-pointer"
                   >
                     <option value="" disabled className="text-slate-500">
                       Select your business type...
                     </option>
                     {businessTypes.map((type) => (
-                      <option key={type} value={type} className="bg-[#0D111A] text-white">
+                      <option key={type} value={type} className="bg-white text-[#1E1B4B]">
                         {type}
                       </option>
                     ))}
@@ -213,7 +213,7 @@ export default function ContactPage() {
 
                 {/* Message */}
                 <div>
-                  <label className="block text-xs font-bold text-slate-200 uppercase tracking-wider mb-2" htmlFor="message">
+                  <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" htmlFor="message">
                     What Would You Like to Automate?
                   </label>
                   <textarea
@@ -223,20 +223,20 @@ export default function ContactPage() {
                     placeholder="Describe your business and growth objectives — lead discovery, AI outreach, or web systems?"
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full bg-[#07090E] border border-slate-800 focus:border-amber-400 text-white placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors resize-none"
+                    className="w-full bg-[#FAF7FF] border border-[#EAE3FA] focus:border-[#7C5DFA] text-[#1E1B4B] placeholder-slate-500 rounded-xl px-4 py-3 text-sm outline-none transition-colors resize-none"
                   />
                 </div>
 
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-black font-black uppercase tracking-wider px-8 py-3.5 rounded-xl transition-all text-xs mt-2 shadow-lg shadow-amber-500/20 active:scale-98 cursor-pointer"
+                  className="flex items-center justify-center gap-2 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-black uppercase tracking-wider px-8 py-3.5 rounded-xl transition-all text-xs mt-2 shadow-lg shadow-violet-500/20 active:scale-98 cursor-pointer"
                 >
-                  <Send className="w-4 h-4 text-black" />
+                  <Send className="w-4 h-4 text-white" />
                   <span>Send Message via WhatsApp</span>
                 </button>
 
-                <p className="text-xs text-slate-400 text-center">
+                <p className="text-xs text-slate-500 text-center">
                   Submitting this form connects you directly to our WhatsApp support channel.
                 </p>
               </form>

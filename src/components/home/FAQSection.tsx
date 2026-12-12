@@ -45,20 +45,20 @@ export default function FAQSection() {
   };
 
   return (
-    <section className="w-full bg-[#0D111A] py-20 px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-white py-20 px-4 sm:px-6 lg:px-8">
       {/* Section Header */}
       <div className="max-w-3xl mx-auto text-center mb-14">
-        <div className="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 rounded-full px-4 py-1.5 mb-4">
-          <HelpCircle className="w-4 h-4 text-amber-400" />
-          <span className="text-amber-400 text-sm font-semibold tracking-widest uppercase">
+        <div className="inline-flex items-center gap-2 bg-[#F2EEFF] border border-violet-200 rounded-full px-4 py-1.5 mb-4">
+          <HelpCircle className="w-4 h-4 text-[#6D4AFF]" />
+          <span className="text-[#6D4AFF] text-sm font-semibold tracking-widest uppercase">
             FAQ
           </span>
         </div>
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E1B4B] mb-4 leading-tight">
           Frequently Asked{' '}
-          <span className="text-amber-400">Questions</span>
+          <span className="text-[#6D4AFF]">Questions</span>
         </h2>
-        <p className="text-slate-400 text-base sm:text-lg">
+        <p className="text-slate-500 text-base sm:text-lg">
           Clear answers to common questions about our systems, implementation timeline, and performance standards.
         </p>
       </div>
@@ -72,9 +72,9 @@ export default function FAQSection() {
               key={i}
               className={`border rounded-xl overflow-hidden transition-all duration-300 ${
                 isOpen
-                  ? 'border-amber-400 shadow-[0_0_16px_rgba(251,191,36,0.12)]'
-                  : 'border-amber-400/20 hover:border-amber-400/50'
-              } bg-[#07090E]`}
+                  ? 'border-[#7C5DFA] shadow-[0_0_16px_rgba(251,191,36,0.12)]'
+                  : 'border-[#7C5DFA]/20 hover:border-violet-300'
+              } bg-[#FAF7FF]`}
             >
               {/* Question Button */}
               <button
@@ -84,13 +84,13 @@ export default function FAQSection() {
               >
                 <span
                   className={`font-semibold text-sm sm:text-base leading-snug transition-colors duration-200 ${
-                    isOpen ? 'text-amber-400' : 'text-white group-hover:text-amber-300'
+                    isOpen ? 'text-[#6D4AFF]' : 'text-[#1E1B4B] group-hover:text-[#5B3DF5]'
                   }`}
                 >
                   {faq.q}
                 </span>
                 <ChevronDown
-                  className={`w-5 h-5 flex-shrink-0 text-amber-400 transition-transform duration-300 ${
+                  className={`w-5 h-5 flex-shrink-0 text-[#6D4AFF] transition-transform duration-300 ${
                     isOpen ? 'rotate-180' : 'rotate-0'
                   }`}
                 />
@@ -102,7 +102,7 @@ export default function FAQSection() {
                   isOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                 }`}
               >
-                <p className="px-6 pb-6 text-slate-300 text-sm sm:text-base leading-relaxed border-t border-amber-400/10 pt-4">
+                <p className="px-6 pb-6 text-slate-600 text-sm sm:text-base leading-relaxed border-t border-[#7C5DFA]/10 pt-4">
                   {faq.a}
                 </p>
               </div>
@@ -113,16 +113,16 @@ export default function FAQSection() {
 
       {/* Bottom CTA */}
       <div className="max-w-3xl mx-auto mt-12 text-center">
-        <p className="text-slate-400 text-sm mb-4">
+        <p className="text-slate-500 text-sm mb-4">
           Have a specific question about your workflow? We respond promptly.
         </p>
         <a
           href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20have%20a%20question%20about%20Rock%20Automations%20services"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold px-6 py-3.5 rounded-full text-sm transition-all duration-200 shadow-md hover:shadow-green-500/30 cursor-pointer"
+          className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold px-6 py-3.5 rounded-full text-sm transition-all duration-200 shadow-md hover:shadow-green-500/30 cursor-pointer"
         >
-          <MessageCircle className="w-4 h-4 fill-black" />
+          <MessageCircle className="w-4 h-4 fill-white" />
           Ask on WhatsApp &mdash; Free Consultation
         </a>
       </div>

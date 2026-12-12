@@ -26,21 +26,21 @@ export default function TrustStrip() {
   ];
 
   return (
-    <section className="w-full bg-[#0A0D15] border-y border-amber-500/20 py-8 px-4 sm:px-6 lg:px-8 text-white">
+    <section className="w-full bg-[#F5F2FF] border-y border-[#EAE3FA] py-8 px-4 sm:px-6 lg:px-8 text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           {items.map((item, idx) => {
             const Icon = item.icon;
             return (
               <div key={idx} className="flex items-center gap-3.5 group">
-                <div className="w-11 h-11 rounded-xl bg-[#0D111A] border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:border-amber-400 group-hover:bg-amber-500/10 transition-all shrink-0 shadow-md">
+                <div className="w-11 h-11 rounded-xl bg-white border border-[#EAE3FA] flex items-center justify-center text-[#6D4AFF] group-hover:border-[#7C5DFA] group-hover:bg-[#F2EEFF] transition-all shrink-0 shadow-md">
                   <Icon className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs sm:text-sm font-bold text-white leading-snug group-hover:text-amber-300 transition-colors">
+                  <h4 className="text-xs sm:text-sm font-bold text-[#1E1B4B] leading-snug group-hover:text-[#5B3DF5] transition-colors">
                     {item.title}
                   </h4>
-                  <p className="text-[11px] sm:text-xs text-slate-300 font-normal mt-0.5">
+                  <p className="text-[11px] sm:text-xs text-slate-600 font-normal mt-0.5">
                     {item.subtitle}
                   </p>
                 </div>

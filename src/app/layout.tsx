@@ -9,7 +9,7 @@ import WhatsAppFloat from '@/components/ui/WhatsAppFloat';
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#07090E',
+  themeColor: '#FAF7FF',
 };
 
 export const metadata: Metadata = {
@@ -66,7 +66,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-[#07090E] text-slate-100 antialiased selection:bg-amber-500/30 selection:text-amber-300">
+      <body className="min-h-full flex flex-col bg-[#FAF7FF] text-slate-700 antialiased selection:bg-violet-500/20 selection:text-violet-900">
         <AuthProvider>
           <CurrencyProvider>
             <Navbar />

@@ -42,12 +42,12 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#080B12]/95 backdrop-blur-md border-b border-amber-500/20 shadow-lg text-white">
+    <header className="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-[#EAE3FA] shadow-lg text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         
         {/* Brand Identity - ROCK AUTOMATIONS */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 shadow-md shadow-amber-500/20 group-hover:scale-105 transition-transform bg-black shrink-0">
+          <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-[#7C5DFA] shadow-md shadow-violet-500/20 group-hover:scale-105 transition-transform bg-[#F5F2FF] shrink-0">
             <Image
               src="/images/rock-automations-logo.png"
               alt="Rock Automations Logo"
@@ -58,14 +58,14 @@ export default function Navbar() {
           </div>
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
-              <span className="font-black text-xl tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-200 to-yellow-500">
+              <span className="font-black text-xl tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#7C5DFA] via-[#6366F1] to-[#EC4899]">
                 ROCK
               </span>
-              <span className="font-extrabold text-xl tracking-tight text-white">
+              <span className="font-extrabold text-xl tracking-tight text-[#1E1B4B]">
                 AUTOMATIONS
               </span>
             </div>
-            <span className="text-[10px] font-mono tracking-widest text-amber-400/80 font-semibold uppercase">
+            <span className="text-[10px] font-mono tracking-widest text-[#6D4AFF] font-semibold uppercase">
               By Abhishek Kumar
             </span>
           </div>
@@ -81,8 +81,8 @@ export default function Navbar() {
                 href={link.href}
                 className={`px-3 py-2 rounded-lg text-xs font-bold transition-all ${
                   isActive
-                    ? 'text-amber-400 bg-amber-500/10 border border-amber-500/20'
-                    : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
+                    ? 'text-[#6D4AFF] bg-[#F2EEFF] border border-[#EAE3FA]'
+                    : 'text-slate-600 hover:text-[#1E1B4B] hover:bg-[#F2EEFF]'
                 }`}
               >
                 {link.label}
@@ -97,9 +97,9 @@ export default function Navbar() {
           <button
             onClick={toggleCurrency}
             aria-label="Toggle currency"
-            className="px-2.5 py-1.5 rounded-lg border border-amber-500/30 bg-[#0D111A] text-xs font-mono font-bold text-amber-300 hover:border-amber-400 hover:bg-amber-500/10 transition-colors cursor-pointer flex items-center gap-1.5 shrink-0"
+            className="px-2.5 py-1.5 rounded-lg border border-violet-200 bg-white text-xs font-mono font-bold text-[#6D4AFF] hover:border-[#7C5DFA] hover:bg-[#F2EEFF] transition-colors cursor-pointer flex items-center gap-1.5 shrink-0"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#7C5DFA]"></span>
             <span>{currency === 'INR' ? '₹ INR' : '$ USD'}</span>
           </button>
 
@@ -108,9 +108,9 @@ export default function Navbar() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-3 py-1.5 rounded-lg bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold text-xs flex items-center gap-1.5 shadow-md shadow-green-500/20 transition-all active:scale-95 cursor-pointer shrink-0"
+            className="px-3 py-1.5 rounded-lg bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-xs flex items-center gap-1.5 shadow-md shadow-green-500/20 transition-all active:scale-95 cursor-pointer shrink-0"
           >
-            <MessageCircle className="w-3.5 h-3.5 fill-black" />
+            <MessageCircle className="w-3.5 h-3.5 fill-white" />
             <span>WhatsApp</span>
           </a>
 
@@ -119,14 +119,14 @@ export default function Navbar() {
             <div className="flex items-center space-x-2">
               <Link
                 href={getDashboardHref()}
-                className="px-3 py-1.5 rounded-lg bg-[#0D111A] border border-amber-500/30 text-xs font-bold text-slate-200 hover:text-amber-400 hover:border-amber-400 flex items-center gap-1.5 transition"
+                className="px-3 py-1.5 rounded-lg bg-white border border-violet-200 text-xs font-bold text-slate-700 hover:text-[#5B3DF5] hover:border-[#7C5DFA] flex items-center gap-1.5 transition"
               >
-                <LayoutDashboard className="w-3.5 h-3.5 text-amber-400" />
+                <LayoutDashboard className="w-3.5 h-3.5 text-[#6D4AFF]" />
                 <span>Dashboard</span>
               </Link>
               <button
                 onClick={logout}
-                className="p-1.5 rounded-lg text-slate-400 hover:text-rose-400 hover:bg-slate-800 transition-colors cursor-pointer"
+                className="p-1.5 rounded-lg text-slate-500 hover:text-rose-600 hover:bg-violet-50 transition-colors cursor-pointer"
                 title="Sign out"
               >
                 <LogOut className="w-4 h-4" />
@@ -136,19 +136,19 @@ export default function Navbar() {
             <div className="flex items-center space-x-2">
               <Link
                 href="/login"
-                className="px-2.5 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-colors"
+                className="px-2.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-[#1E1B4B] transition-colors"
               >
                 Sign In
               </Link>
               <Link
                 href="/register"
-                className="px-3 py-1.5 rounded-lg bg-[#0D111A] hover:bg-amber-500/10 text-amber-400 border border-amber-500/40 hover:border-amber-400 text-xs font-bold transition-all"
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#F2EEFF] text-[#6D4AFF] border border-violet-300 hover:border-[#7C5DFA] text-xs font-bold transition-all"
               >
                 Register
               </Link>
               <Link
                 href="/pricing"
-                className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black font-extrabold text-xs uppercase tracking-wider shadow-md shadow-amber-500/20 flex items-center gap-1 transition-all active:scale-95 shrink-0"
+                className="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-xs uppercase tracking-wider shadow-md shadow-violet-500/20 flex items-center gap-1 transition-all active:scale-95 shrink-0"
               >
                 <span>Pricing</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -163,17 +163,17 @@ export default function Navbar() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-2.5 rounded-xl bg-[#25D366] text-black font-bold shadow-md shadow-green-500/20"
+            className="p-2.5 rounded-xl bg-[#25D366] text-white font-bold shadow-md shadow-green-500/20"
             aria-label="WhatsApp Abhishek"
           >
-            <MessageCircle className="w-5 h-5 fill-black" />
+            <MessageCircle className="w-5 h-5 fill-white" />
           </a>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2.5 rounded-xl bg-[#0D111A] border border-slate-800 text-slate-200 hover:text-white transition-colors"
+            className="p-2.5 rounded-xl bg-white border border-[#EAE3FA] text-slate-700 hover:text-[#1E1B4B] transition-colors"
             aria-label="Toggle navigation menu"
           >
-            {mobileMenuOpen ? <X className="w-6 h-6 text-amber-400" /> : <Menu className="w-6 h-6" />}
+            {mobileMenuOpen ? <X className="w-6 h-6 text-[#6D4AFF]" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
 
@@ -181,22 +181,22 @@ export default function Navbar() {
 
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#07090E] border-b border-amber-500/20 px-4 pt-3 pb-6 space-y-3">
+        <div className="md:hidden bg-[#FAF7FF] border-b border-[#EAE3FA] px-4 pt-3 pb-6 space-y-3">
           {/* User Status in Mobile */}
           {user ? (
-            <div className="p-3 rounded-2xl bg-[#0D111A] border border-amber-500/30 flex items-center justify-between">
+            <div className="p-3 rounded-2xl bg-white border border-violet-200 flex items-center justify-between">
               <div className="min-w-0 pr-2">
                 <div className="flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                  <span className="text-xs font-bold text-white truncate block">{user.email}</span>
+                  <span className="text-xs font-bold text-[#1E1B4B] truncate block">{user.email}</span>
                 </div>
-                <span className="text-[10px] font-mono text-amber-400 uppercase tracking-wider">
+                <span className="text-[10px] font-mono text-[#6D4AFF] uppercase tracking-wider">
                   Role: {user.role}
                 </span>
               </div>
               <button
                 onClick={() => { setMobileMenuOpen(false); logout(); }}
-                className="px-3 py-1.5 rounded-lg bg-rose-950/50 border border-rose-500/40 text-rose-300 text-xs font-bold flex items-center gap-1"
+                className="px-3 py-1.5 rounded-lg bg-rose-950/50 border border-rose-500/40 text-rose-700 text-xs font-bold flex items-center gap-1"
               >
                 <LogOut className="w-3.5 h-3.5" />
                 <span>Logout</span>
@@ -207,14 +207,14 @@ export default function Navbar() {
               <Link
                 href="/login"
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-3 px-4 rounded-xl bg-[#0D111A] border border-amber-500/30 text-slate-200 font-extrabold text-xs text-center uppercase tracking-wider hover:border-amber-400"
+                className="py-3 px-4 rounded-xl bg-white border border-violet-200 text-slate-700 font-extrabold text-xs text-center uppercase tracking-wider hover:border-[#7C5DFA]"
               >
                 Sign In
               </Link>
               <Link
                 href="/register"
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-3 px-4 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 text-black font-black text-xs text-center uppercase tracking-wider shadow-md shadow-amber-500/20"
+                className="py-3 px-4 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] text-white font-black text-xs text-center uppercase tracking-wider shadow-md shadow-violet-500/20"
               >
                 Create Account
               </Link>
@@ -230,8 +230,8 @@ export default function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`block px-3 py-2.5 rounded-xl text-sm font-bold transition ${
                   pathname === link.href
-                    ? 'text-amber-400 bg-amber-500/10 border border-amber-500/20'
-                    : 'text-slate-200 hover:text-white hover:bg-slate-900'
+                    ? 'text-[#6D4AFF] bg-[#F2EEFF] border border-[#EAE3FA]'
+                    : 'text-slate-700 hover:text-[#1E1B4B] hover:bg-[#F6F3FF]'
                 }`}
               >
                 {link.label}
@@ -242,7 +242,7 @@ export default function Navbar() {
               <Link
                 href={getDashboardHref()}
                 onClick={() => setMobileMenuOpen(false)}
-                className="block px-3 py-2.5 rounded-xl text-sm font-extrabold text-amber-400 bg-amber-500/10 border border-amber-500/30 flex items-center justify-between"
+                className="block px-3 py-2.5 rounded-xl text-sm font-extrabold text-[#6D4AFF] bg-[#F2EEFF] border border-violet-200 flex items-center justify-between"
               >
                 <span>Open Dashboard</span>
                 <ArrowRight className="w-4 h-4" />
@@ -250,29 +250,29 @@ export default function Navbar() {
             )}
           </div>
 
-          <div className="pt-3 border-t border-slate-800 space-y-3">
+          <div className="pt-3 border-t border-[#EAE3FA] space-y-3">
             <a
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-3.5 rounded-xl bg-[#25D366] text-black font-black text-xs flex items-center justify-center gap-2 shadow-md shadow-green-500/20"
+              className="w-full py-3.5 rounded-xl bg-[#25D366] text-white font-black text-xs flex items-center justify-center gap-2 shadow-md shadow-green-500/20"
             >
-              <MessageCircle className="w-4 h-4 fill-black" />
+              <MessageCircle className="w-4 h-4 fill-white" />
               <span>Chat on WhatsApp</span>
             </a>
 
             <div className="flex items-center justify-between pt-1">
               <button
                 onClick={toggleCurrency}
-                className="px-3 py-2 rounded-xl border border-amber-500/30 bg-[#0D111A] text-xs font-mono font-bold text-amber-300 flex items-center gap-1.5"
+                className="px-3 py-2 rounded-xl border border-violet-200 bg-white text-xs font-mono font-bold text-[#6D4AFF] flex items-center gap-1.5"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                <span className="w-1.5 h-1.5 rounded-full bg-[#7C5DFA]"></span>
                 <span>Currency: {currency === 'INR' ? '₹ INR' : '$ USD'}</span>
               </button>
               <Link
                 href="/pricing"
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-black text-xs uppercase tracking-wider"
+                className="px-4 py-2 rounded-xl bg-[#7C5DFA] hover:bg-violet-400 text-white font-black text-xs uppercase tracking-wider"
               >
                 View Pricing &rarr;
               </Link>

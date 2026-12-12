@@ -30,7 +30,7 @@ export default function WhatsAppFloat() {
     >
       {/* Tooltip */}
       <div
-        className={`bg-[#0D111A] border border-green-500/40 text-white text-xs font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap transition-all duration-200 flex items-center gap-1.5 ${
+        className={`bg-white border border-green-500/40 text-[#1E1B4B] text-xs font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap transition-all duration-200 flex items-center gap-1.5 ${
           hovered ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-1 pointer-events-none'
         }`}
         role="tooltip"

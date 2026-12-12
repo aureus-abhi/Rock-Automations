@@ -134,19 +134,19 @@ export default function ProfessionalDashboard() {
   };
 
   return (
-    <div className="min-h-screen bg-[#07090E] text-white py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
+    <div className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-6">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#EAE3FA] pb-6">
         <div className="space-y-1">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-500/30 text-emerald-600 text-xs font-semibold">
             <ShieldCheck className="w-4 h-4 text-emerald-600" />
             <span>Verified Engineer Workspace</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#1E1B4B]">
             Professional Workspace
           </h1>
-          <p className="text-xs sm:text-sm text-slate-400">
-            Signed in as <span className="font-semibold text-slate-200">{user?.email || 'Active Professional'}</span>
+          <p className="text-xs sm:text-sm text-slate-500">
+            Signed in as <span className="font-semibold text-slate-700">{user?.email || 'Active Professional'}</span>
           </p>
         </div>
 
@@ -163,19 +163,19 @@ export default function ProfessionalDashboard() {
 
       {/* Guest Warning Banner if not logged in */}
       {!user && (
-        <div className="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg shadow-amber-500/5">
+        <div className="p-5 rounded-2xl bg-[#F2EEFF] border border-violet-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg shadow-violet-500/10">
           <div className="flex items-center gap-3.5">
-            <AlertCircle className="w-6 h-6 text-amber-400 flex-shrink-0" />
+            <AlertCircle className="w-6 h-6 text-[#6D4AFF] flex-shrink-0" />
             <div>
-              <div className="text-sm font-bold text-amber-400">Aap Abhi Logged In Nahi Hain (Guest Mode)</div>
-              <p className="text-xs text-slate-300 mt-0.5">
-                Client enquiries aur leads dekhne ke liye apne registered account (<strong className="text-white">abhishek@platform.com</strong>) se Log In karein.
+              <div className="text-sm font-bold text-[#6D4AFF]">Aap Abhi Logged In Nahi Hain (Guest Mode)</div>
+              <p className="text-xs text-slate-600 mt-0.5">
+                Client enquiries aur leads dekhne ke liye apne registered account (<strong className="text-[#1E1B4B]">abhishek@platform.com</strong>) se Log In karein.
               </p>
             </div>
           </div>
           <a
             href="/login"
-            className="btn-primary px-5 py-2.5 text-xs font-bold rounded-xl whitespace-nowrap shadow-md shadow-amber-500/20"
+            className="btn-primary px-5 py-2.5 text-xs font-bold rounded-xl whitespace-nowrap shadow-md shadow-violet-500/20"
           >
             Log In Now →
           </a>
@@ -184,46 +184,46 @@ export default function ProfessionalDashboard() {
 
       {/* Top Metric Cards Row */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="bg-[#0D111A] p-5 rounded-2xl border border-amber-500/20 shadow-sm space-y-2">
-          <div className="text-slate-400 text-xs font-semibold uppercase tracking-wider">Profile Integrity</div>
+        <div className="bg-white p-5 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-2">
+          <div className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Profile Integrity</div>
           <div className="flex items-baseline justify-between">
-            <span className="text-2xl font-extrabold text-white">{integrityScore}%</span>
-            <span className="text-xs font-semibold text-emerald-400">Verified</span>
+            <span className="text-2xl font-extrabold text-[#1E1B4B]">{integrityScore}%</span>
+            <span className="text-xs font-semibold text-emerald-600">Verified</span>
           </div>
-          <div className="w-full bg-slate-800/80 h-1.5 rounded-full overflow-hidden">
-            <div className="bg-amber-400 h-full transition-all duration-500" style={{ width: `${integrityScore}%` }} />
+          <div className="w-full bg-[#F2EEFF] h-1.5 rounded-full overflow-hidden">
+            <div className="bg-[#7C5DFA] h-full transition-all duration-500" style={{ width: `${integrityScore}%` }} />
           </div>
         </div>
 
-        <div className="bg-[#0D111A] p-5 rounded-2xl border border-amber-500/20 shadow-sm space-y-2">
-          <div className="text-slate-400 text-xs font-semibold uppercase tracking-wider">Membership Status</div>
+        <div className="bg-white p-5 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-2">
+          <div className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Membership Status</div>
           <div className="flex items-baseline justify-between">
-            <span className="text-2xl font-extrabold text-amber-400">ACTIVE</span>
-            <span className="text-xs text-slate-400">Verified Pro</span>
+            <span className="text-2xl font-extrabold text-[#6D4AFF]">ACTIVE</span>
+            <span className="text-xs text-slate-500">Verified Pro</span>
           </div>
-          <p className="text-xs text-slate-400">100% Escrow Protection active</p>
+          <p className="text-xs text-slate-500">100% Escrow Protection active</p>
         </div>
 
-        <div className="bg-[#0D111A] p-5 rounded-2xl border border-amber-500/20 shadow-sm space-y-2">
-          <div className="text-slate-400 text-xs font-semibold uppercase tracking-wider">Active Enquiries</div>
+        <div className="bg-white p-5 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-2">
+          <div className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Active Enquiries</div>
           <div className="flex items-baseline justify-between">
-            <span className="text-2xl font-extrabold text-white">{enquiries.length}</span>
-            <span className="text-xs font-semibold text-amber-400">Client Leads</span>
+            <span className="text-2xl font-extrabold text-[#1E1B4B]">{enquiries.length}</span>
+            <span className="text-xs font-semibold text-[#6D4AFF]">Client Leads</span>
           </div>
-          <p className="text-xs text-slate-400">Target response time: &lt; 2 hours</p>
+          <p className="text-xs text-slate-500">Target response time: &lt; 2 hours</p>
         </div>
 
-        <div className="bg-[#0D111A] p-5 rounded-2xl border border-amber-500/20 shadow-sm space-y-2">
-          <div className="text-slate-400 text-xs font-semibold uppercase tracking-wider">Total Earnings (Net)</div>
+        <div className="bg-white p-5 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-2">
+          <div className="text-slate-500 text-xs font-semibold uppercase tracking-wider">Total Earnings (Net)</div>
           <div className="flex items-baseline justify-between">
-            <span className="text-2xl font-extrabold text-white">
+            <span className="text-2xl font-extrabold text-[#1E1B4B]">
               {formatPrice(realNetEarnings, currency)}
             </span>
-            <span className="text-xs font-semibold text-emerald-400">
+            <span className="text-xs font-semibold text-emerald-600">
               {completedProjects.length > 0 ? `${completedProjects.length} Settled` : 'Real Balance'}
             </span>
           </div>
-          <p className="text-xs text-slate-400">80% net settled after milestone signoff</p>
+          <p className="text-xs text-slate-500">80% net settled after milestone signoff</p>
         </div>
       </div>
 
@@ -231,21 +231,21 @@ export default function ProfessionalDashboard() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left Column: Platform Fee & Payout Ledger (6 cols) */}
         <div className="lg:col-span-6 space-y-6">
-          <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-800/80">
-              <span className="text-white font-bold text-sm uppercase flex items-center gap-1.5">
-                <DollarSign className="w-4 h-4 text-amber-400" />
+          <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-4">
+            <div className="flex items-center justify-between pb-3 border-b border-[#EAE3FA]">
+              <span className="text-[#1E1B4B] font-bold text-sm uppercase flex items-center gap-1.5">
+                <DollarSign className="w-4 h-4 text-[#6D4AFF]" />
                 20% Platform Fee Transparency
               </span>
-              <span className="text-xs font-semibold text-amber-400">OFFICIAL POLICY</span>
+              <span className="text-xs font-semibold text-[#6D4AFF]">OFFICIAL POLICY</span>
             </div>
 
             {/* Fee Breakdown Calculator */}
-            <div className="p-4 rounded-xl bg-[#07090E] border border-slate-800 space-y-3 text-xs">
-              <div className="flex items-center justify-between text-slate-300">
+            <div className="p-4 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] space-y-3 text-xs">
+              <div className="flex items-center justify-between text-slate-600">
                 <span className="font-semibold">Simulate Project Budget ({currency}):</span>
                 <div className="relative flex items-center">
-                  <span className="absolute left-2.5 text-xs text-amber-400 font-semibold pointer-events-none select-none">
+                  <span className="absolute left-2.5 text-xs text-[#6D4AFF] font-semibold pointer-events-none select-none">
                     {currency === 'INR' ? '₹' : '$'}
                   </span>
                   <input
@@ -254,36 +254,36 @@ export default function ProfessionalDashboard() {
                     step={currency === 'USD' ? 10 : 1000}
                     value={calcBudget}
                     onChange={(e) => setCalcBudget(Math.max(0, parseFloat(e.target.value) || 0))}
-                    className="w-36 pl-6 pr-2.5 py-1 bg-[#0D111A] border border-slate-700 rounded-lg text-white text-right text-xs focus:outline-none focus:border-amber-400"
+                    className="w-36 pl-6 pr-2.5 py-1 bg-white border border-violet-200 rounded-lg text-[#1E1B4B] text-right text-xs focus:outline-none focus:border-[#7C5DFA]"
                   />
                 </div>
               </div>
-              <div className="h-[1px] bg-slate-800 my-1" />
-              <div className="flex justify-between items-center text-slate-300">
+              <div className="h-[1px] bg-[#F2EEFF] my-1" />
+              <div className="flex justify-between items-center text-slate-600">
                 <span>Project Value (Gross):</span>
-                <span className="font-semibold text-white">{formatPrice(calcBudget, currency)}</span>
+                <span className="font-semibold text-[#1E1B4B]">{formatPrice(calcBudget, currency)}</span>
               </div>
-              <div className="flex justify-between items-center text-amber-500 font-medium">
+              <div className="flex justify-between items-center text-[#6D4AFF] font-medium">
                 <span>Platform Success Fee (20%):</span>
                 <span className="font-bold">-{formatPrice(calcBudget * 0.2, currency)}</span>
               </div>
-              <div className="h-[1px] bg-slate-800 my-1" />
-              <div className="flex justify-between items-center text-amber-400 text-sm font-bold">
+              <div className="h-[1px] bg-[#F2EEFF] my-1" />
+              <div className="flex justify-between items-center text-[#6D4AFF] text-sm font-bold">
                 <span>Your Net Payout (80%):</span>
                 <span>{formatPrice(calcBudget * 0.8, currency)}</span>
               </div>
-              <div className="pt-1 text-[11px] text-slate-400">
+              <div className="pt-1 text-[11px] text-slate-500">
                 Settled automatically post-completion signoff. Zero upfront fee, zero hidden deductions.
               </div>
             </div>
 
             {/* Real Settlement Records */}
             <div className="space-y-2 pt-2">
-              <span className="text-xs uppercase font-semibold text-slate-400 block">Settlement History</span>
+              <span className="text-xs uppercase font-semibold text-slate-500 block">Settlement History</span>
               {completedProjects.length === 0 ? (
-                <div className="p-6 rounded-xl bg-[#07090E] border border-slate-800/80 text-center py-6 space-y-1.5">
+                <div className="p-6 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-center py-6 space-y-1.5">
                   <Clock className="w-5 h-5 text-slate-500 mx-auto" />
-                  <p className="text-xs font-semibold text-slate-300">No Settlement Records Yet</p>
+                  <p className="text-xs font-semibold text-slate-600">No Settlement Records Yet</p>
                   <p className="text-[11px] text-slate-500">
                     Completed client milestones and approved escrow releases will automatically generate payout settlement entries here.
                   </p>
@@ -295,14 +295,14 @@ export default function ProfessionalDashboard() {
                     const fee = gross * 0.2;
                     const net = gross * 0.8;
                     return (
-                      <div key={p.id} className="p-3.5 rounded-xl bg-[#07090E] border border-slate-800 flex items-center justify-between">
+                      <div key={p.id} className="p-3.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] flex items-center justify-between">
                         <div>
-                          <div className="text-white font-semibold">{p.title}</div>
-                          <div className="text-xs text-slate-400">Gross: {formatPrice(gross, currency)} | Fee (20%): -{formatPrice(fee, currency)}</div>
+                          <div className="text-[#1E1B4B] font-semibold">{p.title}</div>
+                          <div className="text-xs text-slate-500">Gross: {formatPrice(gross, currency)} | Fee (20%): -{formatPrice(fee, currency)}</div>
                         </div>
                         <div className="text-right">
-                          <div className="text-amber-400 font-bold">{formatPrice(net, currency)}</div>
-                          <div className="text-[10px] font-semibold text-emerald-400">SETTLED</div>
+                          <div className="text-[#6D4AFF] font-bold">{formatPrice(net, currency)}</div>
+                          <div className="text-[10px] font-semibold text-emerald-600">SETTLED</div>
                         </div>
                       </div>
                     );
@@ -313,9 +313,9 @@ export default function ProfessionalDashboard() {
           </div>
 
           {/* Portfolio Projects Manager */}
-          <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-800/80">
-              <span className="text-white font-bold text-sm uppercase">Portfolio Projects</span>
+          <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-4">
+            <div className="flex items-center justify-between pb-3 border-b border-[#EAE3FA]">
+              <span className="text-[#1E1B4B] font-bold text-sm uppercase">Portfolio Projects</span>
               <button
                 onClick={() => setModalOpen(true)}
                 className="btn-primary px-3 py-1.5 text-xs font-semibold rounded-lg flex items-center gap-1 cursor-pointer"
@@ -327,21 +327,21 @@ export default function ProfessionalDashboard() {
 
             <div className="space-y-3">
               {portfolio.length === 0 ? (
-                <p className="text-xs text-slate-400 py-6 text-center">No portfolio projects yet. Click Add Project to showcase your work.</p>
+                <p className="text-xs text-slate-500 py-6 text-center">No portfolio projects yet. Click Add Project to showcase your work.</p>
               ) : (
                 portfolio.map((proj) => (
                   <div
                     key={proj.id}
-                    className="p-3.5 rounded-xl bg-[#07090E] border border-slate-800 flex items-center justify-between gap-4 text-xs"
+                    className="p-3.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] flex items-center justify-between gap-4 text-xs"
                   >
                     <div>
-                      <h4 className="font-semibold text-white text-sm">{proj.title}</h4>
-                      <p className="text-xs text-amber-400">{proj.category_name || 'Engineering'}</p>
+                      <h4 className="font-semibold text-[#1E1B4B] text-sm">{proj.title}</h4>
+                      <p className="text-xs text-[#6D4AFF]">{proj.category_name || 'Engineering'}</p>
                     </div>
                     <div className="flex items-center gap-2">
                       <button
                         onClick={() => handleDeleteProject(proj.id)}
-                        className="p-1.5 text-slate-400 hover:text-red-500 cursor-pointer"
+                        className="p-1.5 text-slate-500 hover:text-red-500 cursor-pointer"
                         title="Delete Project"
                       >
                         <Trash2 className="w-4 h-4" />
@@ -356,39 +356,39 @@ export default function ProfessionalDashboard() {
 
         {/* Right Column: Client Enquiries Stream (6 cols) */}
         <div className="lg:col-span-6 space-y-6">
-          <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-800/80">
-              <span className="text-white font-bold text-sm uppercase flex items-center gap-1.5">
-                <Inbox className="w-4 h-4 text-amber-400" />
+          <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-4">
+            <div className="flex items-center justify-between pb-3 border-b border-[#EAE3FA]">
+              <span className="text-[#1E1B4B] font-bold text-sm uppercase flex items-center gap-1.5">
+                <Inbox className="w-4 h-4 text-[#6D4AFF]" />
                 Client Enquiries Inbox ({enquiries.length})
               </span>
-              <span className="text-xs text-slate-400">DIRECT CLIENT LEADS</span>
+              <span className="text-xs text-slate-500">DIRECT CLIENT LEADS</span>
             </div>
 
             <div className="space-y-4">
               {enquiries.length === 0 ? (
-                <p className="text-xs text-slate-400 py-8 text-center">No new client enquiries received yet.</p>
+                <p className="text-xs text-slate-500 py-8 text-center">No new client enquiries received yet.</p>
               ) : (
                 enquiries.map((enq) => (
                   <div
                     key={enq.id}
-                    className="p-5 rounded-2xl bg-[#07090E] border border-slate-800 space-y-3 text-xs"
+                    className="p-5 rounded-2xl bg-[#FAF7FF] border border-[#EAE3FA] space-y-3 text-xs"
                   >
                     <div className="flex items-start justify-between">
                       <div>
-                        <span className="px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-[10px] font-semibold text-amber-400 uppercase">{enq.status}</span>
-                        <h4 className="font-bold text-white text-sm mt-1.5">{enq.project_title}</h4>
-                        <p className="text-xs text-slate-400">{enq.client_name} ({enq.client_email})</p>
+                        <span className="px-2 py-0.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[10px] font-semibold text-[#6D4AFF] uppercase">{enq.status}</span>
+                        <h4 className="font-bold text-[#1E1B4B] text-sm mt-1.5">{enq.project_title}</h4>
+                        <p className="text-xs text-slate-500">{enq.client_name} ({enq.client_email})</p>
                       </div>
                       <div className="text-right">
-                        <span className="text-sm font-bold text-white block">
+                        <span className="text-sm font-bold text-[#1E1B4B] block">
                           {formatPrice(enq.budget, enq.currency)}
                         </span>
-                        <span className="text-xs text-slate-400">{enq.timeline}</span>
+                        <span className="text-xs text-slate-500">{enq.timeline}</span>
                       </div>
                     </div>
 
-                    <p className="text-xs text-slate-300 leading-relaxed bg-[#0D111A] p-3 rounded-xl border border-amber-500/20">
+                    <p className="text-xs text-slate-600 leading-relaxed bg-white p-3 rounded-xl border border-[#EAE3FA]">
                       "{enq.message}"
                     </p>
 
@@ -403,15 +403,15 @@ export default function ProfessionalDashboard() {
                           </button>
                           <button
                             onClick={() => handleStatusChange(enq.id, 'DECLINED')}
-                            className="px-3 py-1.5 rounded-lg bg-slate-800/80 border border-slate-800 text-slate-300 hover:bg-slate-200 text-xs font-medium cursor-pointer"
+                            className="px-3 py-1.5 rounded-lg bg-[#F2EEFF] border border-[#EAE3FA] text-slate-600 hover:bg-slate-200 text-xs font-medium cursor-pointer"
                           >
                             Decline
                           </button>
                         </>
                       )}
                       {enq.status !== 'NEW' && (
-                        <span className="text-xs text-slate-400">
-                          Status: <span className="text-amber-400 font-semibold">{enq.status}</span>
+                        <span className="text-xs text-slate-500">
+                          Status: <span className="text-[#6D4AFF] font-semibold">{enq.status}</span>
                         </span>
                       )}
                     </div>
@@ -425,57 +425,57 @@ export default function ProfessionalDashboard() {
 
       {/* Add Project Modal */}
       {modalOpen && (
-        <div className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#0D111A] p-6 sm:p-8 rounded-3xl border border-slate-800 shadow-xl max-w-lg w-full space-y-4 text-xs">
-            <h3 className="text-base font-bold text-white uppercase">Add New Portfolio Project</h3>
+        <div className="fixed inset-0 z-50 bg-[#F6F3FF]/40 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white p-6 sm:p-8 rounded-3xl border border-[#EAE3FA] shadow-xl max-w-lg w-full space-y-4 text-xs">
+            <h3 className="text-base font-bold text-[#1E1B4B] uppercase">Add New Portfolio Project</h3>
             <form onSubmit={handleAddProject} className="space-y-4">
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Project Title *</label>
+                <label className="block text-slate-600 font-semibold mb-1">Project Title *</label>
                 <input
                   type="text"
                   required
                   placeholder="e.g. Autonomous Multi-Agent Research Swarm"
                   value={newProject.title}
                   onChange={(e) => setNewProject({ ...newProject, title: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white text-xs focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
                 />
               </div>
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Description *</label>
+                <label className="block text-slate-600 font-semibold mb-1">Description *</label>
                 <textarea
                   required
                   rows={3}
                   placeholder="Describe architecture, features, and results..."
                   value={newProject.description}
                   onChange={(e) => setNewProject({ ...newProject, description: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white text-xs focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 leading-relaxed"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 leading-relaxed"
                 />
               </div>
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Technologies (comma separated)</label>
+                <label className="block text-slate-600 font-semibold mb-1">Technologies (comma separated)</label>
                 <input
                   type="text"
                   placeholder="Python, FastAPI, Docker, LangGraph"
                   value={newProject.technologies}
                   onChange={(e) => setNewProject({ ...newProject, technologies: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white text-xs focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
                 />
               </div>
               <div>
-                <label className="block text-slate-300 font-semibold mb-1">Live Demo URL</label>
+                <label className="block text-slate-600 font-semibold mb-1">Live Demo URL</label>
                 <input
                   type="url"
                   placeholder="https://..."
                   value={newProject.liveUrl}
                   onChange={(e) => setNewProject({ ...newProject, liveUrl: e.target.value })}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white text-xs focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600"
                 />
               </div>
               <div className="flex items-center justify-end gap-3 pt-3">
                 <button
                   type="button"
                   onClick={() => setModalOpen(false)}
-                  className="px-4 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-200 text-slate-300 text-xs font-semibold cursor-pointer"
+                  className="px-4 py-2 rounded-xl bg-[#F2EEFF] hover:bg-slate-200 text-slate-600 text-xs font-semibold cursor-pointer"
                 >
                   Cancel
                 </button>

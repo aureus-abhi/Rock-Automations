@@ -29,15 +29,15 @@ export default function TechStackStrip() {
   ];
 
   return (
-    <section className="w-full bg-[#080B12] py-14 px-4 sm:px-6 lg:px-8 border-t border-amber-500/20 text-white">
+    <section className="w-full bg-[#FAF7FF] py-14 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto space-y-6">
         
         {/* Header */}
         <div className="text-center max-w-xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+          <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E1B4B] tracking-tight">
             Enterprise Automation Stacks
           </h2>
-          <p className="text-xs text-slate-300 font-normal mt-1">
+          <p className="text-xs text-slate-600 font-normal mt-1">
             Deterministic tools, scrapers & frameworks deployed by Abhishek Kumar.
           </p>
         </div>
@@ -49,12 +49,12 @@ export default function TechStackStrip() {
             return (
               <div
                 key={idx}
-                className="bg-[#0D111A] rounded-xl border border-slate-800 hover:border-amber-500/50 p-3.5 shadow-md flex flex-col items-center justify-center gap-2.5 group hover:scale-105 transition-all text-center"
+                className="bg-white rounded-xl border border-[#EAE3FA] hover:border-violet-300 p-3.5 shadow-md flex flex-col items-center justify-center gap-2.5 group hover:scale-105 transition-all text-center"
               >
-                <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:bg-amber-400 group-hover:text-black transition-colors shadow-sm">
+                <div className="w-10 h-10 rounded-xl bg-[#F2EEFF] border border-violet-200 flex items-center justify-center text-[#6D4AFF] group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors shadow-sm">
                   <Icon className="w-5 h-5" />
                 </div>
-                <span className="text-[11px] font-semibold text-slate-200 group-hover:text-amber-300 transition-colors">
+                <span className="text-[11px] font-semibold text-slate-700 group-hover:text-[#5B3DF5] transition-colors">
                   {tech.name}
                 </span>
               </div>

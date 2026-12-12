@@ -55,24 +55,24 @@ const standards = [
 
 export default function TestimonialsSection() {
   return (
-    <section className="w-full bg-[#07090E] py-20 px-4 sm:px-6 lg:px-8 border-t border-amber-500/20 text-white">
+    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto space-y-14">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-amber-500/10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-violet-500/10">
             <Sparkles className="w-3.5 h-3.5" />
             <span>OPERATIONAL STANDARDS</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E1B4B] tracking-tight leading-tight">
             Why Growing Businesses Partner with{' '}
-            <span className="bg-gradient-to-r from-amber-300 to-yellow-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#7C5DFA] via-[#6366F1] to-[#FB7185] bg-clip-text text-transparent">
               ROCK AUTOMATIONS
             </span>
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
             Reliable engineering, transparent communication, and deterministic automation pipelines built for sustainable business scaling.
           </p>
         </div>
@@ -84,29 +84,29 @@ export default function TestimonialsSection() {
             return (
               <div
                 key={idx}
-                className="bg-[#0D111A] rounded-2xl border border-slate-800 hover:border-amber-500/40 p-7 flex flex-col justify-between transition-all group shadow-xl hover:shadow-amber-500/10"
+                className="bg-white rounded-2xl border border-[#EAE3FA] hover:border-violet-300 p-7 flex flex-col justify-between transition-all group shadow-xl hover:shadow-violet-500/10"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center group-hover:bg-amber-400 group-hover:text-black transition-colors">
+                    <div className="w-12 h-12 rounded-xl bg-[#F2EEFF] border border-[#EAE3FA] text-[#6D4AFF] flex items-center justify-center group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors">
                       <Icon className="w-6 h-6" />
                     </div>
-                    <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded bg-[#131826] border border-slate-800 text-amber-400">
+                    <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded bg-[#F4F0FF] border border-[#EAE3FA] text-[#6D4AFF]">
                       {std.badge}
                     </span>
                   </div>
 
                   <div>
-                    <h3 className="text-lg font-extrabold text-white group-hover:text-amber-300 transition-colors leading-snug">
+                    <h3 className="text-lg font-extrabold text-[#1E1B4B] group-hover:text-[#5B3DF5] transition-colors leading-snug">
                       {std.title}
                     </h3>
-                    <p className="text-xs text-slate-300 font-normal mt-2 leading-relaxed">
+                    <p className="text-xs text-slate-600 font-normal mt-2 leading-relaxed">
                       {std.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center gap-2 text-[11px] font-mono text-emerald-400">
+                <div className="pt-4 mt-4 border-t border-[#EAE3FA] flex items-center gap-2 text-[11px] font-mono text-emerald-600">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   <span>Guaranteed System Reliability</span>
                 </div>
@@ -121,9 +121,9 @@ export default function TestimonialsSection() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20would%20like%20to%20consult%20on%20automation%20systems%20for%20my%20business"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
           >
-            <MessageCircle className="w-4 h-4 fill-black" />
+            <MessageCircle className="w-4 h-4 fill-white" />
             <span>Consult Directly on WhatsApp</span>
             <ArrowRight className="w-4 h-4" />
           </a>

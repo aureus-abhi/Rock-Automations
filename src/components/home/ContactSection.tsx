@@ -155,7 +155,7 @@ export default function ContactSection() {
               <span>{submitting ? 'Submitting Brief...' : 'Submit Project Brief'}</span>
             </button>
 
-            <p className="text-center text-[11px] text-slate-400">
+            <p className="text-center text-[11px] text-slate-500">
               Encrypted channel. Zero spam. Direct review by Abhishek Kumar.
             </p>
 

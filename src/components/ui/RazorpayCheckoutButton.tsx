@@ -147,19 +147,19 @@ export default function RazorpayCheckoutButton({
 
   if (paymentSuccess) {
     return (
-      <div className="p-4 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 text-center space-y-2">
+      <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-500/40 text-emerald-700 text-center space-y-2">
         <div className="flex items-center justify-center gap-2 font-bold text-sm">
-          <CheckCircle2 className="w-5 h-5 text-emerald-400" />
+          <CheckCircle2 className="w-5 h-5 text-emerald-600" />
           <span>Payment Successful!</span>
         </div>
-        <p className="text-xs text-emerald-400/80 font-mono">
+        <p className="text-xs text-emerald-600 font-mono">
           Ref ID: {paymentSuccess}
         </p>
         <a
           href={`https://wa.me/917323953042?text=${encodeURIComponent(`Hi Abhishek! I just paid ₹${amount.toLocaleString('en-IN')} for ${planName}. Payment Ref: ${paymentSuccess}. Let's get started!`)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block mt-2 px-4 py-1.5 rounded-lg bg-[#25D366] text-black font-extrabold text-xs hover:bg-[#20bd5a] transition"
+          className="inline-block mt-2 px-4 py-1.5 rounded-lg bg-[#25D366] text-white font-extrabold text-xs hover:bg-[#20bd5a] transition"
         >
           Confirm Onboarding on WhatsApp &rarr;
         </a>
@@ -174,23 +174,23 @@ export default function RazorpayCheckoutButton({
         disabled={loading}
         className={
           className ||
-          'w-full py-3 px-5 rounded-xl font-bold text-sm bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2 transition active:scale-[0.99] disabled:opacity-50'
+          'w-full py-3 px-5 rounded-xl font-bold text-sm bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-lg shadow-violet-500/20 flex items-center justify-center gap-2 transition active:scale-[0.99] disabled:opacity-50'
         }
       >
         {loading ? (
           <>
-            <Loader2 className="w-4 h-4 animate-spin text-black" />
+            <Loader2 className="w-4 h-4 animate-spin text-white" />
             <span>Processing...</span>
           </>
         ) : (
           <>
-            <ShieldCheck className="w-4 h-4 text-black" />
+            <ShieldCheck className="w-4 h-4 text-white" />
             <span>{buttonText || `Pay ₹${amount.toLocaleString('en-IN')} Securely`}</span>
           </>
         )}
       </button>
       {errorMsg && (
-        <p className="text-xs text-rose-400 text-center">{errorMsg}</p>
+        <p className="text-xs text-rose-600 text-center">{errorMsg}</p>
       )}
     </div>
   );

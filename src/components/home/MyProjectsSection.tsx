@@ -162,27 +162,27 @@ export default function MyProjectsSection() {
   };
 
   return (
-    <section className="w-full bg-[#07090E] py-16 px-4 sm:px-6 lg:px-8 border-t border-amber-500/20 text-white">
+    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* Header with Title and View All */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-800 pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#EAE3FA] pb-4">
           <div>
-            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-amber-400 uppercase tracking-wider mb-1">
-              <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#6D4AFF] uppercase tracking-wider mb-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#6D4AFF]" />
               <span>ROCK AUTOMATIONS &bull; FEATURED PRODUCTIONS</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E1B4B] tracking-tight">
               Flagship Built Systems &amp; Live Apps
             </h2>
-            <p className="text-xs sm:text-sm text-slate-400 font-normal mt-1">
+            <p className="text-xs sm:text-sm text-slate-500 font-normal mt-1">
               Engineered by Abhishek Kumar — click any thumbnail to inspect real in-app production screenshots and side-scrolling galleries.
             </p>
           </div>
 
           <Link
             href="/work"
-            className="text-xs sm:text-sm font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1 group whitespace-nowrap"
+            className="text-xs sm:text-sm font-bold text-[#6D4AFF] hover:text-[#5B3DF5] flex items-center gap-1 group whitespace-nowrap"
           >
             <span>View All Architectures</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -194,12 +194,12 @@ export default function MyProjectsSection() {
           {projects.map((project) => (
             <div
               key={project.id}
-              className="group bg-[#0D111A] rounded-2xl border border-slate-800 hover:border-amber-500/40 overflow-hidden shadow-lg hover:shadow-amber-500/10 transition-all flex flex-col justify-between"
+              className="group bg-white rounded-2xl border border-[#EAE3FA] hover:border-violet-300 overflow-hidden shadow-lg hover:shadow-violet-500/10 transition-all flex flex-col justify-between"
             >
               {/* Interactive Thumbnail Container: Clicking opens the side-scrolling drawer */}
               <div
                 onClick={() => handleOpenScreens(project)}
-                className="relative aspect-16/10 w-full overflow-hidden bg-black cursor-pointer"
+                className="relative aspect-16/10 w-full overflow-hidden bg-[#F5F2FF] cursor-pointer"
                 title="Click to view real in-app screenshots"
               >
                 <Image
@@ -211,7 +211,7 @@ export default function MyProjectsSection() {
 
                 {/* Badge (Top Left) */}
                 {project.badge && (
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-black/80 backdrop-blur-md border border-amber-500/40 text-[10px] font-bold font-mono text-amber-400 uppercase tracking-wider flex items-center gap-1 shadow">
+                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md border border-violet-200 text-[10px] font-bold font-mono text-[#6D4AFF] uppercase tracking-wider flex items-center gap-1 shadow-sm">
                     <Sparkles className="w-2.5 h-2.5" />
                     <span>{project.badge}</span>
                   </div>
@@ -224,7 +224,7 @@ export default function MyProjectsSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="absolute top-2.5 right-2.5 p-1.5 rounded-md bg-amber-500 hover:bg-amber-400 text-black shadow transition-transform hover:scale-110"
+                    className="absolute top-2.5 right-2.5 p-1.5 rounded-md bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white shadow transition-transform hover:scale-110"
                     title={project.isTelegram ? 'Launch Telegram Bot' : 'Visit Live URL'}
                   >
                     {project.isTelegram ? (
@@ -237,13 +237,13 @@ export default function MyProjectsSection() {
 
                 {/* Hover Overlay Prompt: "Click to View Screenshots (Side Scroll)" */}
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2 p-4 text-center backdrop-blur-[2px]">
-                  <div className="p-2.5 rounded-full bg-amber-500 text-black shadow-lg shadow-amber-500/30 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                  <div className="p-2.5 rounded-full bg-[#7C5DFA] text-white shadow-lg shadow-violet-500/25 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
                     <Eye className="w-5 h-5" />
                   </div>
-                  <span className="text-xs font-extrabold text-white drop-shadow">
+                  <span className="text-xs font-extrabold text-[#1E1B4B] drop-shadow">
                     View In-App Screenshots
                   </span>
-                  <span className="text-[10px] text-amber-300 bg-black/70 px-2.5 py-0.5 rounded-full border border-amber-500/40 flex items-center gap-1">
+                  <span className="text-[10px] text-[#6D4AFF] font-semibold bg-white/95 px-2.5 py-0.5 rounded-full border border-violet-200 flex items-center gap-1 shadow">
                     <Layers className="w-3 h-3" />
                     <span>{project.screens.length} Screen{project.screens.length > 1 ? 's' : ''} • Side Scroll</span>
                   </span>
@@ -255,23 +255,23 @@ export default function MyProjectsSection() {
                 <div className="space-y-1.5">
                   <h3
                     onClick={() => handleOpenScreens(project)}
-                    className="text-sm sm:text-base font-bold text-white leading-snug group-hover:text-amber-300 transition-colors cursor-pointer"
+                    className="text-sm sm:text-base font-bold text-[#1E1B4B] leading-snug group-hover:text-[#5B3DF5] transition-colors cursor-pointer"
                   >
                     {project.title}
                   </h3>
-                  <span className="inline-block text-[10px] font-semibold text-amber-400/90 bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/20">
+                  <span className="inline-block text-[10px] font-semibold text-[#6D4AFF] bg-[#F2EEFF] px-2 py-0.5 rounded border border-[#EAE3FA]">
                     {project.category}
                   </span>
-                  <p className="text-xs text-slate-400 line-clamp-2 leading-relaxed">
+                  <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
                     {project.subtitle}
                   </p>
                 </div>
 
                 {/* Bottom Action Row */}
-                <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2">
+                <div className="pt-2 border-t border-[#EAE3FA] flex items-center justify-between gap-2">
                   <button
                     onClick={() => handleOpenScreens(project)}
-                    className="flex items-center gap-1 text-[11px] font-bold text-amber-400 hover:text-amber-300 cursor-pointer"
+                    className="flex items-center gap-1 text-[11px] font-bold text-[#6D4AFF] hover:text-[#5B3DF5] cursor-pointer"
                   >
                     <Eye className="w-3.5 h-3.5" />
                     <span>View Screenshots</span>
@@ -282,7 +282,7 @@ export default function MyProjectsSection() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[11px] font-bold text-slate-400 hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1 text-[11px] font-bold text-slate-500 hover:text-[#1E1B4B] transition-colors"
                     >
                       <span>{project.isTelegram ? 'Open Bot' : 'Open App'}</span>
                       <ExternalLink className="w-3 h-3" />
@@ -290,7 +290,7 @@ export default function MyProjectsSection() {
                   ) : (
                     <Link
                       href={project.liveUrl || '/work'}
-                      className="inline-flex items-center gap-1 text-[11px] font-bold text-slate-400 hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1 text-[11px] font-bold text-slate-500 hover:text-[#1E1B4B] transition-colors"
                     >
                       <span>Details</span>
                       <ArrowRight className="w-3 h-3" />

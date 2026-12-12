@@ -231,40 +231,40 @@ export default function BlastTerminalPage() {
   // -------------------------------------------------------------
   if (!isAuthorized) {
     return (
-      <div className="min-h-screen bg-[#07090E] text-white flex items-center justify-center px-4 py-16">
+      <div className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] flex items-center justify-center px-4 py-16">
         <div className="w-full max-w-md space-y-6">
           <div className="text-center space-y-3">
-            <div className="inline-flex p-3 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-400 shadow-lg shadow-amber-500/10">
-              <Lock className="w-8 h-8 text-amber-400" />
+            <div className="inline-flex p-3 rounded-2xl bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] shadow-lg shadow-violet-500/10">
+              <Lock className="w-8 h-8 text-[#6D4AFF]" />
             </div>
             <div>
-              <span className="inline-block px-3 py-1 rounded-full bg-red-950/60 border border-red-500/40 text-[10px] font-mono font-black uppercase tracking-widest text-red-400 mb-2">
+              <span className="inline-block px-3 py-1 rounded-full bg-rose-50 border border-red-500/40 text-[10px] font-mono font-black uppercase tracking-widest text-rose-600 mb-2">
                 RESTRICTED TERMINAL • LEVEL-5
               </span>
-              <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight uppercase">
+              <h1 className="text-2xl sm:text-3xl font-black text-[#1E1B4B] tracking-tight uppercase">
                 Blast Control Access
               </h1>
-              <p className="text-xs text-slate-400 mt-1 max-w-xs mx-auto">
+              <p className="text-xs text-slate-500 mt-1 max-w-xs mx-auto">
                 Access key enter karne ke baad hi Blast dashboard open hoga.
               </p>
             </div>
           </div>
 
-          <div className="bg-[#0D111A] border border-amber-500/30 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+          <div className="bg-white border border-violet-200 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
             {authError && (
-              <div className="p-3.5 rounded-xl bg-red-950/50 border border-red-500/40 text-red-300 text-xs flex items-center gap-2.5">
-                <AlertCircle className="w-4 h-4 shrink-0 text-red-400" />
+              <div className="p-3.5 rounded-xl bg-rose-50 border border-red-500/40 text-rose-700 text-xs flex items-center gap-2.5">
+                <AlertCircle className="w-4 h-4 shrink-0 text-rose-600" />
                 <span>{authError}</span>
               </div>
             )}
 
             <form onSubmit={handleUnlockWithKey} className="space-y-4">
               <div>
-                <label className="block text-xs font-mono font-bold uppercase text-slate-300 mb-2">
+                <label className="block text-xs font-mono font-bold uppercase text-slate-600 mb-2">
                   Blast Access Key
                 </label>
                 <div className="relative">
-                  <KeyRound className="w-4 h-4 text-amber-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  <KeyRound className="w-4 h-4 text-[#6D4AFF] absolute left-3.5 top-1/2 -translate-y-1/2" />
                   <input
                     type="password"
                     autoFocus
@@ -272,7 +272,7 @@ export default function BlastTerminalPage() {
                     value={blastKeyInput}
                     onChange={(e) => setBlastKeyInput(e.target.value)}
                     placeholder="Enter Blast Access Key"
-                    className="w-full bg-[#07090E] border border-slate-800 rounded-xl pl-10 pr-4 py-3 text-sm text-white focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-500/20 font-mono transition"
+                    className="w-full bg-[#FAF7FF] border border-[#EAE3FA] rounded-xl pl-10 pr-4 py-3 text-sm text-[#1E1B4B] focus:outline-none focus:border-[#7C5DFA] focus:ring-2 focus:ring-violet-500/20 font-mono transition"
                   />
                 </div>
               </div>
@@ -280,7 +280,7 @@ export default function BlastTerminalPage() {
               <button
                 type="submit"
                 disabled={authLoading}
-                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20 active:scale-98 cursor-pointer disabled:opacity-50 transition"
+                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-violet-500/20 active:scale-98 cursor-pointer disabled:opacity-50 transition"
               >
                 {authLoading ? (
                   <RefreshCw className="w-4 h-4 animate-spin" />
@@ -306,18 +306,18 @@ export default function BlastTerminalPage() {
   // RENDER: Full Blast Control Console (Authorized)
   // -------------------------------------------------------------
   return (
-    <div className="min-h-screen bg-[#07090E] text-white py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-12">
+    <div className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-12">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-800 pb-8">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#EAE3FA] pb-8">
         <div className="space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-bold uppercase tracking-wider">
-            <Zap className="w-4 h-4 text-amber-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs font-mono font-bold uppercase tracking-wider">
+            <Zap className="w-4 h-4 text-[#6D4AFF]" />
             <span>BLAST CONTROL ENGINE &bull; LEVEL-5 PRIVILEGES</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#1E1B4B] tracking-tight">
             Blast Terminal Console
           </h1>
-          <p className="text-sm text-slate-400 font-sans leading-relaxed max-w-2xl">
+          <p className="text-sm text-slate-500 font-sans leading-relaxed max-w-2xl">
             Identity vetting queue, platform financial levers, real-time lead pipeline, and immutable security audit trails.
           </p>
         </div>
@@ -326,15 +326,15 @@ export default function BlastTerminalPage() {
           <button
             onClick={loadAllBlastData}
             disabled={loading}
-            className="px-4 py-2.5 text-xs font-semibold rounded-xl bg-[#0D111A] border border-slate-800 hover:border-amber-400 text-slate-200 hover:text-white transition flex items-center gap-2 cursor-pointer"
+            className="px-4 py-2.5 text-xs font-semibold rounded-xl bg-white border border-[#EAE3FA] hover:border-[#7C5DFA] text-slate-700 hover:text-[#1E1B4B] transition flex items-center gap-2 cursor-pointer"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-amber-400" : ""}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${loading ? "animate-spin text-[#6D4AFF]" : ""}`} />
             <span>Refresh</span>
           </button>
 
           <button
             onClick={handleLockTerminal}
-            className="px-4 py-2.5 text-xs font-bold rounded-xl bg-red-950/40 border border-red-500/40 text-red-300 hover:bg-red-900/60 hover:text-white transition flex items-center gap-2 cursor-pointer shadow-sm"
+            className="px-4 py-2.5 text-xs font-bold rounded-xl bg-rose-50 border border-red-500/40 text-rose-700 hover:bg-rose-100 hover:text-[#1E1B4B] transition flex items-center gap-2 cursor-pointer shadow-sm"
           >
             <LogOut className="w-3.5 h-3.5" />
             <span>Lock Terminal</span>
@@ -344,27 +344,27 @@ export default function BlastTerminalPage() {
 
       {/* Alerts */}
       {message && (
-        <div className="p-4 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-400 text-xs flex items-center gap-3">
+        <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-500/30 text-emerald-600 text-xs flex items-center gap-3">
           <CheckCircle2 className="w-4 h-4 flex-shrink-0" />
           <span>{message}</span>
         </div>
       )}
 
       {error && (
-        <div className="p-4 rounded-xl bg-rose-950/40 border border-rose-500/40 text-rose-300 text-xs flex items-center gap-3">
+        <div className="p-4 rounded-xl bg-rose-50 border border-rose-500/40 text-rose-700 text-xs flex items-center gap-3">
           <AlertCircle className="w-4 h-4 flex-shrink-0" />
           <span>{error}</span>
         </div>
       )}
 
       {/* Tabs */}
-      <div className="flex gap-6 border-b border-slate-800 overflow-x-auto pb-1">
+      <div className="flex gap-6 border-b border-[#EAE3FA] overflow-x-auto pb-1">
         <button
           onClick={() => setActiveTab("stats")}
           className={`pb-3 text-sm font-semibold transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
             activeTab === "stats"
-              ? "border-amber-400 text-amber-400"
-              : "border-transparent text-slate-400 hover:text-white"
+              ? "border-[#7C5DFA] text-[#6D4AFF]"
+              : "border-transparent text-slate-500 hover:text-[#1E1B4B]"
           }`}
         >
           <Activity className="w-4 h-4" />
@@ -375,8 +375,8 @@ export default function BlastTerminalPage() {
           onClick={() => setActiveTab("verifications")}
           className={`pb-3 text-sm font-semibold transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
             activeTab === "verifications"
-              ? "border-amber-400 text-amber-400"
-              : "border-transparent text-slate-400 hover:text-white"
+              ? "border-[#7C5DFA] text-[#6D4AFF]"
+              : "border-transparent text-slate-500 hover:text-[#1E1B4B]"
           }`}
         >
           <FileCheck className="w-4 h-4" />
@@ -389,8 +389,8 @@ export default function BlastTerminalPage() {
           onClick={() => setActiveTab("settings")}
           className={`pb-3 text-sm font-semibold transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
             activeTab === "settings"
-              ? "border-amber-400 text-amber-400"
-              : "border-transparent text-slate-400 hover:text-white"
+              ? "border-[#7C5DFA] text-[#6D4AFF]"
+              : "border-transparent text-slate-500 hover:text-[#1E1B4B]"
           }`}
         >
           <Settings className="w-4 h-4" />
@@ -401,8 +401,8 @@ export default function BlastTerminalPage() {
           onClick={() => setActiveTab("audit")}
           className={`pb-3 text-sm font-semibold transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
             activeTab === "audit"
-              ? "border-amber-400 text-amber-400"
-              : "border-transparent text-slate-400 hover:text-white"
+              ? "border-[#7C5DFA] text-[#6D4AFF]"
+              : "border-transparent text-slate-500 hover:text-[#1E1B4B]"
           }`}
         >
           <Lock className="w-4 h-4" />
@@ -413,8 +413,8 @@ export default function BlastTerminalPage() {
           onClick={() => setActiveTab("enquiries")}
           className={`pb-3 text-sm font-semibold transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
             activeTab === "enquiries"
-              ? "border-amber-400 text-amber-400"
-              : "border-transparent text-slate-400 hover:text-white"
+              ? "border-[#7C5DFA] text-[#6D4AFF]"
+              : "border-transparent text-slate-500 hover:text-[#1E1B4B]"
           }`}
         >
           <Inbox className="w-4 h-4" />
@@ -426,62 +426,62 @@ export default function BlastTerminalPage() {
       {activeTab === "stats" && (
         <div className="space-y-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Total Clients</span>
-              <div className="text-3xl font-extrabold text-white mt-2">
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Total Clients</span>
+              <div className="text-3xl font-extrabold text-[#1E1B4B] mt-2">
                 {stats?.clients || 0}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Registered business clients</p>
+              <p className="text-xs text-slate-500 mt-1">Registered business clients</p>
             </div>
 
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Verified Professionals</span>
-              <div className="text-3xl font-extrabold text-emerald-400 mt-2">
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Verified Professionals</span>
+              <div className="text-3xl font-extrabold text-emerald-600 mt-2">
                 {stats?.verifiedProfessionals || 0}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Active talent in marketplace</p>
+              <p className="text-xs text-slate-500 mt-1">Active talent in marketplace</p>
             </div>
 
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Pending Reviews</span>
-              <div className="text-3xl font-extrabold text-amber-400 mt-2">
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Pending Reviews</span>
+              <div className="text-3xl font-extrabold text-[#6D4AFF] mt-2">
                 {verifications.filter((v) => v.status === "PENDING").length}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Awaiting identity review</p>
+              <p className="text-xs text-slate-500 mt-1">Awaiting identity review</p>
             </div>
 
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Platform Take Rate</span>
-              <div className="text-3xl font-extrabold text-amber-400 mt-2">
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Platform Take Rate</span>
+              <div className="text-3xl font-extrabold text-[#6D4AFF] mt-2">
                 {settings.platform_fee_percent || 20}%
               </div>
-              <p className="text-xs text-slate-400 mt-1">Gross - {settings.platform_fee_percent || 20}% = Net payout</p>
+              <p className="text-xs text-slate-500 mt-1">Gross - {settings.platform_fee_percent || 20}% = Net payout</p>
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Active Projects</span>
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Active Projects</span>
               <div className="text-3xl font-extrabold text-cyan-400 mt-2">
                 {stats?.totalProjects || 0}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Client projects currently active or completed</p>
+              <p className="text-xs text-slate-500 mt-1">Client projects currently active or completed</p>
             </div>
 
-            <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-              <span className="text-xs font-semibold uppercase text-slate-400">Client Inquiries</span>
+            <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+              <span className="text-xs font-semibold uppercase text-slate-500">Client Inquiries</span>
               <div className="text-3xl font-extrabold text-yellow-400 mt-2">
                 {enquiries.length}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Total incoming lead submissions</p>
+              <p className="text-xs text-slate-500 mt-1">Total incoming lead submissions</p>
             </div>
           </div>
 
-          <div className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm">
-            <h3 className="text-base font-bold text-white mb-2 flex items-center gap-2">
-              <ShieldCheck className="w-5 h-5 text-amber-400" /> Founder Spotlight Architecture
+          <div className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm">
+            <h3 className="text-base font-bold text-[#1E1B4B] mb-2 flex items-center gap-2">
+              <ShieldCheck className="w-5 h-5 text-[#6D4AFF]" /> Founder Spotlight Architecture
             </h3>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-3xl">
+            <p className="text-sm text-slate-500 leading-relaxed max-w-3xl">
               Abhishek Kumar is featured as the Founder &amp; Principal Automation Architect with a verified spotlight across the homepage and services routes. The Blast terminal controls all marketplace activities and platform configurations.
             </p>
           </div>
@@ -492,10 +492,10 @@ export default function BlastTerminalPage() {
       {activeTab === "verifications" && (
         <div className="space-y-4">
           {verifications.length === 0 ? (
-            <div className="bg-[#0D111A] p-12 rounded-3xl border border-amber-500/20 text-center shadow-sm">
+            <div className="bg-white p-12 rounded-3xl border border-[#EAE3FA] text-center shadow-sm">
               <FileCheck className="w-10 h-10 text-slate-500 mx-auto mb-2" />
-              <p className="text-base font-bold text-white">No Pending Verifications</p>
-              <p className="text-xs text-slate-400 mt-1">
+              <p className="text-base font-bold text-[#1E1B4B]">No Pending Verifications</p>
+              <p className="text-xs text-slate-500 mt-1">
                 All professional applications have been reviewed and resolved.
               </p>
             </div>
@@ -503,27 +503,27 @@ export default function BlastTerminalPage() {
             verifications.map((v) => (
               <div
                 key={v.id}
-                className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm space-y-4"
+                className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-4"
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800/80 pb-3">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#EAE3FA] pb-3">
                   <div>
                     <div className="flex items-center gap-2">
-                      <h3 className="text-base font-bold text-white">
+                      <h3 className="text-base font-bold text-[#1E1B4B]">
                         {v.professional_name || "Applicant"}
                       </h3>
                       <span
                         className={`px-2.5 py-0.5 rounded-full text-xs font-semibold ${
                           v.status === "VERIFIED"
-                            ? "bg-emerald-950/40 text-emerald-400 border border-emerald-500/30"
+                            ? "bg-emerald-50 text-emerald-600 border border-emerald-500/30"
                             : v.status === "REJECTED"
-                            ? "bg-rose-950/40 text-rose-300 border border-rose-500/40"
-                            : "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                            ? "bg-rose-50 text-rose-700 border border-rose-500/40"
+                            : "bg-violet-100 text-[#6D4AFF] border border-violet-300"
                         }`}
                       >
                         {v.status}
                       </span>
                     </div>
-                    <p className="text-xs text-slate-400 mt-0.5">
+                    <p className="text-xs text-slate-500 mt-0.5">
                       Submitted: {new Date(v.created_at).toLocaleString()} &bull; ID: {v.id.slice(0, 8)}
                     </p>
                   </div>
@@ -541,7 +541,7 @@ export default function BlastTerminalPage() {
                         <button
                           disabled={actionLoading}
                           onClick={() => handleVerificationDecision(v.id, "REJECTED", "Did not meet technical criteria.")}
-                          className="px-3.5 py-1.5 rounded-xl bg-rose-950/40 hover:bg-rose-900/60 text-rose-300 border border-rose-500/40 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+                          className="px-3.5 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-900/60 text-rose-700 border border-rose-500/40 text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
                         >
                           <XCircle className="w-3.5 h-3.5" /> Reject
                         </button>
@@ -551,14 +551,14 @@ export default function BlastTerminalPage() {
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-                  <div className="p-3.5 rounded-xl bg-[#07090E] border border-slate-800">
-                    <p className="text-slate-400 font-semibold text-[10px] uppercase font-mono">LinkedIn Profile</p>
+                  <div className="p-3.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA]">
+                    <p className="text-slate-500 font-semibold text-[10px] uppercase font-mono">LinkedIn Profile</p>
                     {v.linkedin_url ? (
                       <a
                         href={v.linkedin_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-amber-400 hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
+                        className="text-[#6D4AFF] hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
                       >
                         <span>View LinkedIn</span>
                         <ExternalLink className="w-3 h-3 shrink-0" />
@@ -568,14 +568,14 @@ export default function BlastTerminalPage() {
                     )}
                   </div>
 
-                  <div className="p-3.5 rounded-xl bg-[#07090E] border border-slate-800">
-                    <p className="text-slate-400 font-semibold text-[10px] uppercase font-mono">GitHub / Portfolio</p>
+                  <div className="p-3.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA]">
+                    <p className="text-slate-500 font-semibold text-[10px] uppercase font-mono">GitHub / Portfolio</p>
                     {v.portfolio_url ? (
                       <a
                         href={v.portfolio_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-amber-400 hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
+                        className="text-[#6D4AFF] hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
                       >
                         <span>Inspect Repositories</span>
                         <ExternalLink className="w-3 h-3 shrink-0" />
@@ -585,14 +585,14 @@ export default function BlastTerminalPage() {
                     )}
                   </div>
 
-                  <div className="p-3.5 rounded-xl bg-[#07090E] border border-slate-800">
-                    <p className="text-slate-400 font-semibold text-[10px] uppercase font-mono">ID Proof Document</p>
+                  <div className="p-3.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA]">
+                    <p className="text-slate-500 font-semibold text-[10px] uppercase font-mono">ID Proof Document</p>
                     {v.id_document_url ? (
                       <a
                         href={v.id_document_url}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-amber-400 hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
+                        className="text-[#6D4AFF] hover:underline flex items-center gap-1 mt-1 font-semibold truncate"
                       >
                         <span>Inspect Document</span>
                         <ExternalLink className="w-3 h-3 shrink-0" />
@@ -610,45 +610,45 @@ export default function BlastTerminalPage() {
 
       {/* TAB 3: DYNAMIC SETTINGS & POLICIES */}
       {activeTab === "settings" && (
-        <form onSubmit={handleSaveSettings} className="bg-[#0D111A] p-8 rounded-3xl border border-amber-500/20 shadow-sm space-y-6 max-w-3xl">
-          <div className="border-b border-slate-800/80 pb-4">
-            <h3 className="text-lg font-bold text-white flex items-center gap-2">
-              <Settings className="w-5 h-5 text-amber-400" /> Platform Financial &amp; Policy Controls
+        <form onSubmit={handleSaveSettings} className="bg-white p-8 rounded-3xl border border-[#EAE3FA] shadow-sm space-y-6 max-w-3xl">
+          <div className="border-b border-[#EAE3FA] pb-4">
+            <h3 className="text-lg font-bold text-[#1E1B4B] flex items-center gap-2">
+              <Settings className="w-5 h-5 text-[#6D4AFF]" /> Platform Financial &amp; Policy Controls
             </h3>
-            <p className="text-xs text-slate-400 mt-1">
+            <p className="text-xs text-slate-500 mt-1">
               Changes update immediately across checkout endpoints, fee ledger calculators, and terms acceptance prompts.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+              <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">
                 Annual Membership Fee (INR ₹)
               </label>
               <input
                 type="number"
                 value={settings.membership_fee_inr || 7000}
                 onChange={(e) => setSettings({ ...settings, membership_fee_inr: Number(e.target.value) })}
-                className="w-full bg-[#07090E] border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-400 transition"
+                className="w-full bg-[#FAF7FF] border border-[#EAE3FA] rounded-xl px-4 py-2.5 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-violet-500/20 focus:border-[#7C5DFA] transition"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+              <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">
                 Annual Membership Fee (USD $)
               </label>
               <input
                 type="number"
                 value={settings.membership_fee_usd || 70}
                 onChange={(e) => setSettings({ ...settings, membership_fee_usd: Number(e.target.value) })}
-                className="w-full bg-[#07090E] border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-400 transition"
+                className="w-full bg-[#FAF7FF] border border-[#EAE3FA] rounded-xl px-4 py-2.5 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-violet-500/20 focus:border-[#7C5DFA] transition"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+              <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">
                 Platform Success Fee (% of Gross)
               </label>
               <input
@@ -657,28 +657,28 @@ export default function BlastTerminalPage() {
                 max={50}
                 value={settings.platform_fee_percent || 20}
                 onChange={(e) => setSettings({ ...settings, platform_fee_percent: Number(e.target.value) })}
-                className="w-full bg-[#07090E] border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-400 transition"
+                className="w-full bg-[#FAF7FF] border border-[#EAE3FA] rounded-xl px-4 py-2.5 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-violet-500/20 focus:border-[#7C5DFA] transition"
               />
-              <p className="text-xs text-slate-400 mt-1">Rule: Gross - {settings.platform_fee_percent || 20}% = Net Professional Payout</p>
+              <p className="text-xs text-slate-500 mt-1">Rule: Gross - {settings.platform_fee_percent || 20}% = Net Professional Payout</p>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+              <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-2">
                 Membership Agreement Version
               </label>
               <input
                 type="text"
                 value={settings.membership_terms_version || "v1.0"}
                 onChange={(e) => setSettings({ ...settings, membership_terms_version: e.target.value })}
-                className="w-full bg-[#07090E] border border-slate-800 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-amber-500/20 focus:border-amber-400 transition"
+                className="w-full bg-[#FAF7FF] border border-[#EAE3FA] rounded-xl px-4 py-2.5 text-sm text-[#1E1B4B] focus:outline-none focus:ring-2 focus:ring-violet-500/20 focus:border-[#7C5DFA] transition"
               />
-              <p className="text-xs text-slate-400 mt-1">Stored in audit logs upon onboarding acceptance</p>
+              <p className="text-xs text-slate-500 mt-1">Stored in audit logs upon onboarding acceptance</p>
             </div>
           </div>
 
-          <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs text-amber-300 space-y-1.5">
-            <p className="font-semibold text-amber-400 flex items-center gap-1.5">
-              <AlertCircle className="w-4 h-4 text-amber-400" /> Mandatory Earning Disclosure Enforced
+          <div className="p-4 rounded-xl bg-[#F2EEFF] border border-violet-200 text-xs text-[#6D4AFF] space-y-1.5">
+            <p className="font-semibold text-[#6D4AFF] flex items-center gap-1.5">
+              <AlertCircle className="w-4 h-4 text-[#6D4AFF]" /> Mandatory Earning Disclosure Enforced
             </p>
             <p className="leading-relaxed">
               Platform onboarding mandates explicit active consent: <em>"Membership fee covers identity verification &amp; portfolio hosting; does not guarantee work or income."</em> This disclosure is permanently locked.
@@ -688,7 +688,7 @@ export default function BlastTerminalPage() {
           <button
             type="submit"
             disabled={actionLoading}
-            className="px-6 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-400 hover:to-yellow-400 text-black transition flex items-center gap-2 cursor-pointer disabled:opacity-50 shadow-md shadow-amber-500/20"
+            className="px-6 py-2.5 rounded-xl text-sm font-bold bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white transition flex items-center gap-2 cursor-pointer disabled:opacity-50 shadow-md shadow-violet-500/20"
           >
             <Save className="w-4 h-4" />
             <span>{actionLoading ? "Saving..." : "Save Platform Configuration"}</span>
@@ -698,37 +698,37 @@ export default function BlastTerminalPage() {
 
       {/* TAB 4: AUDIT LOGS */}
       {activeTab === "audit" && (
-        <div className="bg-[#0D111A] rounded-3xl border border-slate-800 shadow-sm overflow-hidden">
-          <div className="p-4 border-b border-slate-800/80 bg-[#07090E] flex items-center justify-between">
-            <h3 className="text-sm font-bold text-white flex items-center gap-2">
-              <Lock className="w-4 h-4 text-amber-400" /> Immutable Security &amp; Action Log
+        <div className="bg-white rounded-3xl border border-[#EAE3FA] shadow-sm overflow-hidden">
+          <div className="p-4 border-b border-[#EAE3FA] bg-[#FAF7FF] flex items-center justify-between">
+            <h3 className="text-sm font-bold text-[#1E1B4B] flex items-center gap-2">
+              <Lock className="w-4 h-4 text-[#6D4AFF]" /> Immutable Security &amp; Action Log
             </h3>
-            <span className="text-xs text-slate-400 font-medium">Total Events: {auditLogs.length}</span>
+            <span className="text-xs text-slate-500 font-medium">Total Events: {auditLogs.length}</span>
           </div>
 
-          <div className="divide-y divide-slate-800/80 max-h-[500px] overflow-y-auto">
+          <div className="divide-y divide-[#EAE3FA] max-h-[500px] overflow-y-auto">
             {auditLogs.length === 0 ? (
-              <div className="p-8 text-center text-xs text-slate-400">
+              <div className="p-8 text-center text-xs text-slate-500">
                 No audit records found.
               </div>
             ) : (
               auditLogs.map((log) => (
-                <div key={log.id} className="p-4 hover:bg-[#07090E]/70 transition text-xs flex items-start justify-between gap-4">
+                <div key={log.id} className="p-4 hover:bg-[#FAF7FF]/70 transition text-xs flex items-start justify-between gap-4">
                   <div className="space-y-1 min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="px-2 py-0.5 rounded-md bg-amber-500/10 border border-amber-500/30 text-xs text-amber-400 font-semibold font-mono">
+                      <span className="px-2 py-0.5 rounded-md bg-[#F2EEFF] border border-violet-200 text-xs text-[#6D4AFF] font-semibold font-mono">
                         {log.action}
                       </span>
-                      <span className="text-slate-400 text-xs">
+                      <span className="text-slate-500 text-xs">
                         Actor: {log.actor_id || "SYSTEM"}
                       </span>
                     </div>
-                    <p className="text-slate-300 text-xs truncate">
+                    <p className="text-slate-600 text-xs truncate">
                       Entity: {log.entity_type} ({log.entity_id})
                     </p>
                   </div>
                   <div className="text-right shrink-0">
-                    <span className="text-slate-400 text-xs flex items-center gap-1 justify-end">
+                    <span className="text-slate-500 text-xs flex items-center gap-1 justify-end">
                       <Clock className="w-3 h-3" />
                       {new Date(log.created_at).toLocaleString()}
                     </span>
@@ -744,50 +744,50 @@ export default function BlastTerminalPage() {
       {activeTab === "enquiries" && (
         <div className="space-y-6">
           <div className="flex items-center justify-between">
-            <h3 className="text-lg font-bold text-white uppercase flex items-center gap-2">
-              <Inbox className="w-5 h-5 text-amber-400" />
+            <h3 className="text-lg font-bold text-[#1E1B4B] uppercase flex items-center gap-2">
+              <Inbox className="w-5 h-5 text-[#6D4AFF]" />
               All Client Project Enquiries ({enquiries.length})
             </h3>
-            <span className="text-xs text-slate-400">Incoming Direct Leads Across Platform</span>
+            <span className="text-xs text-slate-500">Incoming Direct Leads Across Platform</span>
           </div>
 
           <div className="space-y-4">
             {enquiries.length === 0 ? (
-              <div className="p-12 text-center bg-[#0D111A] rounded-2xl border border-slate-800 text-slate-400 text-xs">
+              <div className="p-12 text-center bg-white rounded-2xl border border-[#EAE3FA] text-slate-500 text-xs">
                 No client enquiries have been submitted yet.
               </div>
             ) : (
               enquiries.map((enq) => (
                 <div
                   key={enq.id}
-                  className="p-6 rounded-2xl bg-[#0D111A] border border-amber-500/20 shadow-md space-y-4 text-xs"
+                  className="p-6 rounded-2xl bg-white border border-[#EAE3FA] shadow-md space-y-4 text-xs"
                 >
-                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#EAE3FA] pb-3">
                     <div>
                       <div className="flex items-center gap-2">
-                        <span className="px-2.5 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 font-bold text-[10px] uppercase font-mono">
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] font-bold text-[10px] uppercase font-mono">
                           {enq.status}
                         </span>
-                        <h4 className="text-sm font-extrabold text-white">{enq.project_title}</h4>
+                        <h4 className="text-sm font-extrabold text-[#1E1B4B]">{enq.project_title}</h4>
                       </div>
-                      <p className="text-slate-400 text-xs mt-1">
-                        Client: <span className="text-white font-semibold">{enq.client_name}</span> ({enq.client_email}) &bull; Target: <span className="text-amber-400 font-semibold">{enq.professional_name || enq.professional_id}</span>
+                      <p className="text-slate-500 text-xs mt-1">
+                        Client: <span className="text-[#1E1B4B] font-semibold">{enq.client_name}</span> ({enq.client_email}) &bull; Target: <span className="text-[#6D4AFF] font-semibold">{enq.professional_name || enq.professional_id}</span>
                       </p>
                     </div>
 
                     <div className="text-right shrink-0">
-                      <span className="text-sm font-bold text-white block">
+                      <span className="text-sm font-bold text-[#1E1B4B] block">
                         {formatPrice(enq.budget, enq.currency)}
                       </span>
-                      <span className="text-[11px] text-slate-400">Timeline: {enq.timeline}</span>
+                      <span className="text-[11px] text-slate-500">Timeline: {enq.timeline}</span>
                     </div>
                   </div>
 
-                  <div className="p-4 rounded-xl bg-[#07090E] border border-slate-800/90 text-slate-300 leading-relaxed font-mono text-xs">
+                  <div className="p-4 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA]/90 text-slate-600 leading-relaxed font-mono text-xs">
                     "{enq.message}"
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-[11px] text-slate-400">
+                  <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-[11px] text-slate-500">
                     <span className="flex items-center gap-1.5">
                       <Clock className="w-3.5 h-3.5 text-slate-500" />
                       Received: {new Date(enq.created_at).toLocaleString()}
@@ -797,13 +797,13 @@ export default function BlastTerminalPage() {
                         href={`https://wa.me/917323953042?text=${encodeURIComponent(`Client Lead (${enq.project_title}): ${enq.client_name} - Email: ${enq.client_email} - Budget: ${enq.currency} ${enq.budget} - Message: ${enq.message}`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-3 py-1.5 rounded-lg bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 hover:bg-emerald-600 hover:text-white transition font-semibold flex items-center gap-1"
+                        className="px-3 py-1.5 rounded-lg bg-emerald-600/20 border border-emerald-500/40 text-emerald-600 hover:bg-emerald-600 hover:text-white transition font-semibold flex items-center gap-1"
                       >
                         Forward to WhatsApp
                       </a>
                       <a
                         href={`mailto:${enq.client_email}?subject=${encodeURIComponent(`Response to your inquiry: ${enq.project_title}`)}`}
-                        className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition font-semibold"
+                        className="px-3 py-1.5 rounded-lg bg-[#F2EEFF] hover:bg-violet-200 text-slate-700 transition font-semibold"
                       >
                         Reply via Email
                       </a>

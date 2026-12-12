@@ -42,19 +42,19 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="w-full bg-[#07090E] py-16 px-4 sm:px-6 lg:px-8 border-t border-amber-500/20 text-white">
+    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto space-y-10">
         
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto space-y-2">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-xs font-mono font-bold text-amber-400 uppercase tracking-widest">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2EEFF] border border-violet-200 text-xs font-mono font-bold text-[#6D4AFF] uppercase tracking-widest">
+            <Sparkles className="w-3.5 h-3.5 text-[#6D4AFF]" />
             <span>HOW ROCK AUTOMATIONS WORKS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1E1B4B] tracking-tight">
             Find • Message • Build • Grow
           </h2>
-          <p className="text-xs sm:text-sm text-slate-400 font-normal">
+          <p className="text-xs sm:text-sm text-slate-500 font-normal">
             Our 4-step autonomous acquisition pipeline designed for modern enterprise scaling.
           </p>
         </div>
@@ -66,30 +66,30 @@ export default function HowItWorks() {
             return (
               <div
                 key={idx}
-                className="bg-gradient-to-b from-[#0D121F] to-[#0A0E18] rounded-2xl border border-slate-800 hover:border-amber-500/40 p-6 shadow-lg hover:shadow-amber-500/10 flex flex-col justify-between transition-all group"
+                className="bg-gradient-to-b from-[#0D121F] to-[#0A0E18] rounded-2xl border border-[#EAE3FA] hover:border-violet-300 p-6 shadow-lg hover:shadow-violet-500/10 flex flex-col justify-between transition-all group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center font-bold text-sm group-hover:bg-amber-500 group-hover:text-black transition-colors">
+                    <div className="w-11 h-11 rounded-xl bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] flex items-center justify-center font-bold text-sm group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-mono font-extrabold text-amber-400/70">
+                    <span className="text-xs font-mono font-extrabold text-[#6D4AFF]/70">
                       STEP 0{step.num}
                     </span>
                   </div>
 
-                  <span className="text-[10px] font-mono font-bold text-amber-400 tracking-widest uppercase block mb-1">
+                  <span className="text-[10px] font-mono font-bold text-[#6D4AFF] tracking-widest uppercase block mb-1">
                     {step.word}
                   </span>
-                  <h3 className="text-base font-bold text-white leading-snug">
+                  <h3 className="text-base font-bold text-[#1E1B4B] leading-snug">
                     {step.title}
                   </h3>
-                  <p className="text-xs text-slate-400 font-normal mt-2 leading-relaxed">
+                  <p className="text-xs text-slate-500 font-normal mt-2 leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center gap-1.5 text-[11px] font-mono text-emerald-400">
+                <div className="pt-4 mt-4 border-t border-[#EAE3FA] flex items-center gap-1.5 text-[11px] font-mono text-emerald-600">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
                   <span>100% Automated Workflow</span>
                 </div>

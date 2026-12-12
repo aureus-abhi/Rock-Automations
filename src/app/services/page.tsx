@@ -38,7 +38,7 @@ const services = [
     period: "/month",
     priceNote: "Configured to your target cities and sectors",
     tag: "DISCOVERY",
-    tagColor: "bg-amber-400 text-black",
+    tagColor: "bg-[#7C5DFA] text-white",
   },
   {
     id: "ai-outreach",
@@ -60,7 +60,7 @@ const services = [
     period: "/month",
     priceNote: "Controlled, compliant & personalized cadences",
     tag: "OUTREACH",
-    tagColor: "bg-emerald-400 text-black",
+    tagColor: "bg-emerald-500 text-white",
   },
   {
     id: "web-development",
@@ -82,7 +82,7 @@ const services = [
     period: " one-time",
     priceNote: "High-performance Next.js architecture",
     tag: "DIGITAL",
-    tagColor: "bg-cyan-400 text-black",
+    tagColor: "bg-sky-500 text-white",
   },
   {
     id: "business-automation",
@@ -104,7 +104,7 @@ const services = [
     period: "/month",
     priceNote: "Custom integrations and webhook triggers",
     tag: "WORKFLOW",
-    tagColor: "bg-yellow-400 text-black",
+    tagColor: "bg-amber-500 text-white",
   },
   {
     id: "analytics-retention",
@@ -126,7 +126,7 @@ const services = [
     period: "/month",
     priceNote: "Ongoing performance reviews and reviews flow",
     tag: "RETENTION",
-    tagColor: "bg-purple-400 text-black",
+    tagColor: "bg-rose-500 text-white",
   },
 ];
 
@@ -177,21 +177,21 @@ export default function ServicesPage() {
   const { formatPrice } = useCurrency();
 
   return (
-    <div className="w-full bg-[#07090E] text-white min-h-screen py-16 px-4 sm:px-6 lg:px-8">
+    <div className="w-full bg-[#FAF7FF] text-[#1E1B4B] min-h-screen py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto space-y-20">
         
         {/* Header Section */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-amber-500/10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-violet-500/10">
             <Sparkles className="w-3.5 h-3.5" />
             <span>ROCK AUTOMATIONS PORTFOLIO</span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-[#1E1B4B]">
             Our Services
           </h1>
 
-          <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
             Automation systems designed to help businesses find opportunities, engage prospects, build a stronger digital presence and grow.
           </p>
 
@@ -200,9 +200,9 @@ export default function ServicesPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20learn%20more%20about%20your%20services"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95"
+              className="px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95"
             >
-              <MessageCircle className="w-4 h-4 fill-black" />
+              <MessageCircle className="w-4 h-4 fill-white" />
               <span>Discuss Requirements on WhatsApp</span>
               <ArrowRight className="w-4 h-4" />
             </a>
@@ -217,13 +217,13 @@ export default function ServicesPage() {
               return (
                 <div
                   key={svc.id}
-                  className="bg-[#0D111A] rounded-2xl border border-slate-800 hover:border-amber-500/40 p-7 flex flex-col justify-between transition-all group shadow-xl hover:shadow-amber-500/10"
+                  className="bg-white rounded-2xl border border-[#EAE3FA] hover:border-violet-300 p-7 flex flex-col justify-between transition-all group shadow-xl hover:shadow-violet-500/10"
                 >
                   <div className="space-y-4">
                     
                     {/* Top Row: Icon + Step Badge */}
                     <div className="flex items-center justify-between">
-                      <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center group-hover:bg-amber-400 group-hover:text-black transition-colors">
+                      <div className="w-12 h-12 rounded-xl bg-[#F2EEFF] border border-[#EAE3FA] text-[#6D4AFF] flex items-center justify-center group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors">
                         <Icon className="w-6 h-6" />
                       </div>
                       <span className={`text-[11px] font-bold px-2.5 py-1 rounded-md font-mono ${svc.tagColor}`}>
@@ -233,26 +233,26 @@ export default function ServicesPage() {
 
                     {/* Title and Short Description */}
                     <div>
-                      <span className="text-[11px] font-mono font-bold text-amber-400 uppercase tracking-widest block mb-1">
+                      <span className="text-[11px] font-mono font-bold text-[#6D4AFF] uppercase tracking-widest block mb-1">
                         SERVICE {svc.number} &bull; {svc.action}
                       </span>
-                      <h2 className="text-xl font-extrabold text-white group-hover:text-amber-300 transition-colors leading-snug">
+                      <h2 className="text-xl font-extrabold text-[#1E1B4B] group-hover:text-[#5B3DF5] transition-colors leading-snug">
                         {svc.title}
                       </h2>
-                      <p className="text-xs text-slate-300 font-normal mt-2 leading-relaxed">
+                      <p className="text-xs text-slate-600 font-normal mt-2 leading-relaxed">
                         {svc.description}
                       </p>
                     </div>
 
                     {/* Features List */}
-                    <div className="space-y-2 pt-2 border-t border-slate-800/80">
-                      <span className="text-[10px] font-mono uppercase text-slate-400 font-bold block">
+                    <div className="space-y-2 pt-2 border-t border-[#EAE3FA]">
+                      <span className="text-[10px] font-mono uppercase text-slate-500 font-bold block">
                         Included Features
                       </span>
                       <ul className="space-y-1.5">
                         {svc.features.map((feat, i) => (
-                          <li key={i} className="flex items-center gap-2 text-xs text-slate-300">
-                            <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                          <li key={i} className="flex items-center gap-2 text-xs text-slate-600">
+                            <CheckCircle2 className="w-3.5 h-3.5 text-[#6D4AFF] shrink-0" />
                             <span>{feat}</span>
                           </li>
                         ))}
@@ -262,12 +262,12 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Pricing and Action Links */}
-                  <div className="pt-6 mt-6 border-t border-slate-800 space-y-3">
+                  <div className="pt-6 mt-6 border-t border-[#EAE3FA] space-y-3">
                     <div>
-                      <div className="text-base font-bold text-amber-300 font-mono">
+                      <div className="text-base font-bold text-[#6D4AFF] font-mono">
                         Starting {formatPrice(svc.startingPriceInr, 'INR')}{svc.period}
                       </div>
-                      <div className="text-[11px] text-slate-400">
+                      <div className="text-[11px] text-slate-500">
                         {svc.priceNote}
                       </div>
                     </div>
@@ -275,7 +275,7 @@ export default function ServicesPage() {
                     <div className="grid grid-cols-2 gap-2 pt-1">
                       <Link
                         href={svc.slug}
-                        className="py-2 px-3 rounded-lg bg-[#131826] hover:bg-amber-500/10 border border-slate-700 hover:border-amber-400 text-amber-300 text-xs font-bold text-center transition-all flex items-center justify-center gap-1"
+                        className="py-2 px-3 rounded-lg bg-[#F4F0FF] hover:bg-[#F2EEFF] border border-violet-200 hover:border-[#7C5DFA] text-[#6D4AFF] text-xs font-bold text-center transition-all flex items-center justify-center gap-1"
                       >
                         <span>Explore</span>
                         <ArrowRight className="w-3 h-3" />
@@ -301,13 +301,13 @@ export default function ServicesPage() {
         {/* 4-Step Process Section */}
         <div className="space-y-8 pt-6">
           <div className="text-center max-w-xl mx-auto space-y-2">
-            <span className="text-xs font-mono font-bold text-amber-400 uppercase tracking-widest block">
+            <span className="text-xs font-mono font-bold text-[#6D4AFF] uppercase tracking-widest block">
               DELIVERY PROCESS
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E1B4B]">
               How We Deploy Your Systems
             </h2>
-            <p className="text-xs text-slate-400">
+            <p className="text-xs text-slate-500">
               Clear timelines, collaborative setup, and transparent milestones.
             </p>
           </div>
@@ -316,15 +316,15 @@ export default function ServicesPage() {
             {processSteps.map((p, idx) => (
               <div
                 key={idx}
-                className="bg-[#0D111A] rounded-xl border border-slate-800 p-5 space-y-2 relative group hover:border-amber-500/40 transition-all"
+                className="bg-white rounded-xl border border-[#EAE3FA] p-5 space-y-2 relative group hover:border-violet-300 transition-all"
               >
-                <span className="text-2xl font-mono font-black text-amber-500/30 group-hover:text-amber-400/60 transition-colors">
+                <span className="text-2xl font-mono font-black text-[#6D4AFF]/30 group-hover:text-[#5B3DF5]/60 transition-colors">
                   {p.step}
                 </span>
-                <h3 className="text-sm font-bold text-white">
+                <h3 className="text-sm font-bold text-[#1E1B4B]">
                   {p.title}
                 </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
+                <p className="text-xs text-slate-500 leading-relaxed">
                   {p.desc}
                 </p>
               </div>
@@ -335,10 +335,10 @@ export default function ServicesPage() {
         {/* FAQs */}
         <div className="space-y-6 max-w-3xl mx-auto pt-6">
           <div className="text-center space-y-2">
-            <span className="text-xs font-mono font-bold text-amber-400 uppercase tracking-widest block">
+            <span className="text-xs font-mono font-bold text-[#6D4AFF] uppercase tracking-widest block">
               QUESTIONS & ANSWERS
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E1B4B]">
               Service Questions
             </h2>
           </div>
@@ -349,17 +349,17 @@ export default function ServicesPage() {
               return (
                 <div
                   key={idx}
-                  className="bg-[#0D111A] rounded-xl border border-slate-800 overflow-hidden transition-all"
+                  className="bg-white rounded-xl border border-[#EAE3FA] overflow-hidden transition-all"
                 >
                   <button
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="w-full p-4 text-left flex items-center justify-between text-xs sm:text-sm font-bold text-white hover:text-amber-300 transition-colors cursor-pointer"
+                    className="w-full p-4 text-left flex items-center justify-between text-xs sm:text-sm font-bold text-[#1E1B4B] hover:text-[#5B3DF5] transition-colors cursor-pointer"
                   >
                     <span>{faq.q}</span>
-                    {isOpen ? <Minus className="w-4 h-4 text-amber-400 shrink-0" /> : <Plus className="w-4 h-4 text-slate-500 shrink-0" />}
+                    {isOpen ? <Minus className="w-4 h-4 text-[#6D4AFF] shrink-0" /> : <Plus className="w-4 h-4 text-slate-500 shrink-0" />}
                   </button>
                   {isOpen && (
-                    <div className="px-4 pb-4 text-xs text-slate-300 leading-relaxed border-t border-slate-800/80 pt-3">
+                    <div className="px-4 pb-4 text-xs text-slate-600 leading-relaxed border-t border-[#EAE3FA] pt-3">
                       {faq.a}
                     </div>
                   )}
@@ -370,11 +370,11 @@ export default function ServicesPage() {
         </div>
 
         {/* Bottom Callout */}
-        <div className="bg-gradient-to-r from-[#0D111A] via-[#131826] to-[#0D111A] border-2 border-amber-500/30 rounded-3xl p-8 sm:p-12 text-center space-y-5 shadow-2xl">
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-white">
+        <div className="bg-gradient-to-r from-[#F5F1FF] via-white to-[#FFF4F6] border-2 border-violet-200 rounded-3xl p-8 sm:p-12 text-center space-y-5 shadow-2xl">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-[#1E1B4B]">
             Ready to deploy an automation engine for your business?
           </h2>
-          <p className="text-sm text-slate-300 max-w-2xl mx-auto">
+          <p className="text-sm text-slate-600 max-w-2xl mx-auto">
             Schedule a brief conversation with Founder Abhishek Kumar to audit your customer journey and build a deterministic automation pipeline.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
@@ -382,16 +382,16 @@ export default function ServicesPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20discuss%20an%20automation%20project"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
             >
-              <MessageCircle className="w-4 h-4 fill-black" />
+              <MessageCircle className="w-4 h-4 fill-white" />
               <span>Chat on WhatsApp</span>
               <ArrowRight className="w-4 h-4" />
             </a>
 
             <Link
               href="/pricing"
-              className="px-6 py-3.5 rounded-xl bg-[#0D111A] hover:bg-slate-800 border border-amber-500/40 text-amber-300 font-bold text-sm transition-all"
+              className="px-6 py-3.5 rounded-xl bg-white hover:bg-violet-50 border border-violet-300 text-[#6D4AFF] font-bold text-sm transition-all"
             >
               <span>Explore Pricing Plans</span>
             </Link>

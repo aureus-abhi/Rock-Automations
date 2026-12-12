@@ -173,7 +173,7 @@ export default function ProfessionalProfilePage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center text-slate-400 text-sm">
+      <div className="min-h-screen flex flex-col items-center justify-center text-slate-500 text-sm">
         <div className="w-8 h-8 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin mb-3" />
         <p>Loading professional profile...</p>
       </div>
@@ -182,10 +182,10 @@ export default function ProfessionalProfilePage() {
 
   if (!data) {
     return (
-      <div className="min-h-[70vh] bg-[#07090E] text-white flex flex-col items-center justify-center px-4">
-        <div className="max-w-md mx-auto my-auto text-center p-8 bg-[#0D111A] border border-slate-800 rounded-3xl shadow-sm space-y-4">
-          <h2 className="text-2xl font-bold text-white">Professional Not Found</h2>
-          <p className="text-sm text-slate-400">No verified engineer matching @{username} was found in the network.</p>
+      <div className="min-h-[70vh] bg-[#FAF7FF] text-[#1E1B4B] flex flex-col items-center justify-center px-4">
+        <div className="max-w-md mx-auto my-auto text-center p-8 bg-white border border-[#EAE3FA] rounded-3xl shadow-sm space-y-4">
+          <h2 className="text-2xl font-bold text-[#1E1B4B]">Professional Not Found</h2>
+          <p className="text-sm text-slate-500">No verified engineer matching @{username} was found in the network.</p>
           <Link href="/talent" className="btn-primary px-5 py-2.5 text-sm font-semibold rounded-xl inline-block">
             Return to Directory
           </Link>
@@ -195,16 +195,16 @@ export default function ProfessionalProfilePage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#07090E] text-white flex flex-col">
+    <div className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] flex flex-col">
       {/* Breadcrumb Strip */}
-      <div className="border-b border-slate-800 bg-[#0D111A]/80 py-3 px-4 sm:px-6 lg:px-8 text-xs">
+      <div className="border-b border-[#EAE3FA] bg-white/80 py-3 px-4 sm:px-6 lg:px-8 text-xs">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-2 text-slate-400">
-            <Link href="/talent" className="hover:text-white transition">Talent Network</Link>
+          <div className="flex items-center gap-2 text-slate-500">
+            <Link href="/talent" className="hover:text-[#1E1B4B] transition">Talent Network</Link>
             <span>/</span>
-            <span className="text-amber-400 font-semibold">{data.full_name}</span>
+            <span className="text-[#6D4AFF] font-semibold">{data.full_name}</span>
           </div>
-          <span className="text-xs text-slate-400 hidden sm:inline-block">
+          <span className="text-xs text-slate-500 hidden sm:inline-block">
             Verified Escrow Solvency Active
           </span>
         </div>
@@ -212,11 +212,11 @@ export default function ProfessionalProfilePage() {
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-1 space-y-10">
         {/* Profile Hero Section */}
-        <div className="bg-[#0D111A] p-8 rounded-3xl border border-amber-500/20 shadow-sm relative overflow-hidden">
+        <div className="bg-white p-8 rounded-3xl border border-[#EAE3FA] shadow-sm relative overflow-hidden">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             {/* Avatar Column */}
             <div className="md:col-span-3 flex flex-col items-center text-center">
-              <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-amber-500/30 shadow-md mb-4">
+              <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-violet-200 shadow-md mb-4">
                 <img
                   src={data.avatar_url || '/images/abhishek-kumar.png'}
                   alt={data.full_name}
@@ -228,7 +228,7 @@ export default function ProfessionalProfilePage() {
               </div>
 
               {/* Status Pill */}
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-xs font-semibold text-emerald-400">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-500/30 text-xs font-semibold text-emerald-600">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
                 <span>Verified Engineer</span>
               </div>
@@ -237,23 +237,23 @@ export default function ProfessionalProfilePage() {
             {/* Core Info Column */}
             <div className="md:col-span-6 space-y-4">
               <div>
-                <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight flex items-center gap-2">
+                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#1E1B4B] tracking-tight flex items-center gap-2">
                   <span>{data.full_name}</span>
                 </h1>
-                <p className="text-sm sm:text-base text-amber-400 font-semibold mt-1">{data.title}</p>
+                <p className="text-sm sm:text-base text-[#6D4AFF] font-semibold mt-1">{data.title}</p>
               </div>
 
-              <p className="text-sm text-slate-400 leading-relaxed">
+              <p className="text-sm text-slate-500 leading-relaxed">
                 {data.bio}
               </p>
 
               {/* Metadata chips */}
-              <div className="flex flex-wrap gap-3 text-xs text-slate-400 pt-1">
+              <div className="flex flex-wrap gap-3 text-xs text-slate-500 pt-1">
                 <span>📍 {data.country}</span>
                 <span>&bull;</span>
                 <span>⏱ {data.experience_years}+ Years Experience</span>
                 <span>&bull;</span>
-                <span className="flex items-center gap-1 text-amber-600 font-semibold">
+                <span className="flex items-center gap-1 text-[#6D4AFF] font-semibold">
                   <Star className="w-3.5 h-3.5 fill-current" />
                   {data.rating_avg} ({data.review_count} Reviews)
                 </span>
@@ -264,7 +264,7 @@ export default function ProfessionalProfilePage() {
                 {(data.skills || []).map((sk: any) => (
                   <span
                     key={sk.id}
-                    className="px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/30 text-xs text-amber-400 font-medium"
+                    className="px-2.5 py-1 rounded-lg bg-[#F2EEFF] border border-violet-200 text-xs text-[#6D4AFF] font-medium"
                   >
                     {sk.name}
                   </span>
@@ -273,13 +273,13 @@ export default function ProfessionalProfilePage() {
             </div>
 
             {/* Pricing & Quick Action Column */}
-            <div className="md:col-span-3 p-6 rounded-2xl bg-[#07090E] border border-slate-800 flex flex-col justify-between space-y-6 text-center md:text-left">
+            <div className="md:col-span-3 p-6 rounded-2xl bg-[#FAF7FF] border border-[#EAE3FA] flex flex-col justify-between space-y-6 text-center md:text-left">
               <div>
-                <span className="text-xs text-slate-400 uppercase font-semibold block">Hourly Valuation</span>
-                <div className="text-2xl font-extrabold text-white mt-1">
-                  {formatPrice(data.hourly_rate, data.currency)}<span className="text-xs text-slate-400 font-normal"> / hour</span>
+                <span className="text-xs text-slate-500 uppercase font-semibold block">Hourly Valuation</span>
+                <div className="text-2xl font-extrabold text-[#1E1B4B] mt-1">
+                  {formatPrice(data.hourly_rate, data.currency)}<span className="text-xs text-slate-500 font-normal"> / hour</span>
                 </div>
-                <span className="text-xs text-amber-400 font-medium block mt-1">
+                <span className="text-xs text-[#6D4AFF] font-medium block mt-1">
                   Zero client markup on talent rate
                 </span>
               </div>
@@ -311,13 +311,13 @@ export default function ProfessionalProfilePage() {
           {/* Left Column: Tabs & Content (8 cols) */}
           <div className="lg:col-span-8 space-y-6">
             {/* Tab Bar */}
-            <div className="flex border-b border-slate-800 text-sm gap-6">
+            <div className="flex border-b border-[#EAE3FA] text-sm gap-6">
               <button
                 onClick={() => setActiveTab('portfolio')}
                 className={`pb-3 border-b-2 font-semibold transition-colors cursor-pointer ${
                   activeTab === 'portfolio'
-                    ? 'border-indigo-600 text-amber-400'
-                    : 'border-transparent text-slate-400 hover:text-white'
+                    ? 'border-indigo-600 text-[#6D4AFF]'
+                    : 'border-transparent text-slate-500 hover:text-[#1E1B4B]'
                 }`}
               >
                 Portfolio Projects ({(data.portfolio || []).length})
@@ -326,8 +326,8 @@ export default function ProfessionalProfilePage() {
                 onClick={() => setActiveTab('services')}
                 className={`pb-3 border-b-2 font-semibold transition-colors cursor-pointer ${
                   activeTab === 'services'
-                    ? 'border-indigo-600 text-amber-400'
-                    : 'border-transparent text-slate-400 hover:text-white'
+                    ? 'border-indigo-600 text-[#6D4AFF]'
+                    : 'border-transparent text-slate-500 hover:text-[#1E1B4B]'
                 }`}
               >
                 Services & Packages ({(data.services || []).length})
@@ -336,8 +336,8 @@ export default function ProfessionalProfilePage() {
                 onClick={() => setActiveTab('reviews')}
                 className={`pb-3 border-b-2 font-semibold transition-colors cursor-pointer ${
                   activeTab === 'reviews'
-                    ? 'border-indigo-600 text-amber-400'
-                    : 'border-transparent text-slate-400 hover:text-white'
+                    ? 'border-indigo-600 text-[#6D4AFF]'
+                    : 'border-transparent text-slate-500 hover:text-[#1E1B4B]'
                 }`}
               >
                 Verified Reviews ({(data.reviews || []).length || data.review_count || 0})
@@ -348,17 +348,17 @@ export default function ProfessionalProfilePage() {
             {activeTab === 'portfolio' && (
               <div className="space-y-6">
                 {(data.portfolio || []).length === 0 ? (
-                  <div className="p-8 text-center text-slate-400 text-sm">No portfolio projects uploaded yet.</div>
+                  <div className="p-8 text-center text-slate-500 text-sm">No portfolio projects uploaded yet.</div>
                 ) : (
                   data.portfolio.map((proj: any) => (
                     <div
                       key={proj.id}
-                      className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm space-y-4 hover:border-amber-500/30 hover:shadow-md transition-all"
+                      className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-4 hover:border-violet-200 hover:shadow-md transition-all"
                     >
                       {proj.images && proj.images.length === 1 && (
                         <div
                           onClick={() => handleOpenScreens(proj)}
-                          className="relative aspect-16/9 w-full rounded-xl overflow-hidden border border-slate-800 bg-black cursor-pointer group"
+                          className="relative aspect-16/9 w-full rounded-xl overflow-hidden border border-[#EAE3FA] bg-[#F5F2FF] cursor-pointer group"
                           title="Click to inspect full screenshots"
                         >
                           <img
@@ -367,10 +367,10 @@ export default function ProfessionalProfilePage() {
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                           />
                           <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 backdrop-blur-[2px]">
-                            <div className="p-2 rounded-full bg-amber-500 text-black shadow">
+                            <div className="p-2 rounded-full bg-[#7C5DFA] text-white shadow">
                               <Eye className="w-4 h-4" />
                             </div>
-                            <span className="text-xs font-bold text-white">Inspect Screenshots</span>
+                            <span className="text-xs font-bold text-[#1E1B4B]">Inspect Screenshots</span>
                           </div>
                         </div>
                       )}
@@ -381,7 +381,7 @@ export default function ProfessionalProfilePage() {
                             <div
                               key={idx}
                               onClick={() => handleOpenScreens(proj)}
-                              className="relative aspect-16/9 w-full rounded-xl overflow-hidden border border-slate-800 bg-black group cursor-pointer"
+                              className="relative aspect-16/9 w-full rounded-xl overflow-hidden border border-[#EAE3FA] bg-[#F5F2FF] group cursor-pointer"
                               title="Click to inspect in side-scrolling drawer"
                             >
                               <img
@@ -389,12 +389,12 @@ export default function ProfessionalProfilePage() {
                                 alt={`${proj.title} preview ${idx + 1}`}
                                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                               />
-                              <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-black/80 backdrop-blur text-[10px] text-amber-300 border border-amber-500/30">
+                              <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-white/95 backdrop-blur text-[10px] font-semibold text-[#6D4AFF] border border-violet-200 shadow-sm">
                                 {idx === 0 ? 'Featured 3D Cover' : 'In-App Live Screen'}
                               </span>
                               <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5 backdrop-blur-[1px]">
-                                <Eye className="w-3.5 h-3.5 text-amber-400" />
-                                <span className="text-xs font-semibold text-white">Side-Scroll Gallery</span>
+                                <Eye className="w-3.5 h-3.5 text-[#6D4AFF]" />
+                                <span className="text-xs font-semibold text-[#1E1B4B]">Side-Scroll Gallery</span>
                               </div>
                             </div>
                           ))}
@@ -405,18 +405,18 @@ export default function ProfessionalProfilePage() {
                         <div>
                           <h3
                             onClick={() => handleOpenScreens(proj)}
-                            className="text-lg font-bold text-white hover:text-amber-300 transition-colors cursor-pointer"
+                            className="text-lg font-bold text-[#1E1B4B] hover:text-[#5B3DF5] transition-colors cursor-pointer"
                           >
                             {proj.title}
                           </h3>
-                          <p className="text-xs text-amber-400 font-semibold mt-0.5">{proj.category_name || 'AI Engineering'}</p>
+                          <p className="text-xs text-[#6D4AFF] font-semibold mt-0.5">{proj.category_name || 'AI Engineering'}</p>
                         </div>
                         {proj.live_url && (
                           <a
                             href={proj.live_url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="p-2 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-400 transition flex items-center gap-1.5 text-xs font-semibold"
+                            className="p-2 rounded-xl bg-[#F2EEFF] hover:bg-violet-100 border border-violet-200 text-[#6D4AFF] transition flex items-center gap-1.5 text-xs font-semibold"
                             title="Open live link"
                           >
                             <span>{proj.live_url.includes('t.me') ? 'Telegram Bot' : 'Live App'}</span>
@@ -425,22 +425,22 @@ export default function ProfessionalProfilePage() {
                         )}
                       </div>
 
-                      <p className="text-sm text-slate-400 leading-relaxed">
+                      <p className="text-sm text-slate-500 leading-relaxed">
                         {proj.description}
                       </p>
 
                       {/* Workflow Steps if present */}
                       {proj.workflow_steps && proj.workflow_steps.length > 0 && (
-                        <div className="p-4 rounded-xl bg-[#07090E] border border-slate-800 space-y-2">
-                          <span className="text-xs uppercase font-semibold text-amber-400 block">
+                        <div className="p-4 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] space-y-2">
+                          <span className="text-xs uppercase font-semibold text-[#6D4AFF] block">
                             System Architecture Pipeline
                           </span>
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                             {proj.workflow_steps.map((st: any) => (
-                              <div key={st.step} className="p-2.5 rounded-lg bg-[#0D111A] border border-slate-800 text-xs">
-                                <span className="text-amber-400 font-bold mr-1.5">0{st.step}.</span>
-                                <span className="text-white font-semibold">{st.label}:</span>{' '}
-                                <span className="text-slate-400">{st.description}</span>
+                              <div key={st.step} className="p-2.5 rounded-lg bg-white border border-[#EAE3FA] text-xs">
+                                <span className="text-[#6D4AFF] font-bold mr-1.5">0{st.step}.</span>
+                                <span className="text-[#1E1B4B] font-semibold">{st.label}:</span>{' '}
+                                <span className="text-slate-500">{st.description}</span>
                               </div>
                             ))}
                           </div>
@@ -453,7 +453,7 @@ export default function ProfessionalProfilePage() {
                           {(proj.technologies || []).map((t: string) => (
                             <span
                               key={t}
-                              className="px-2.5 py-0.5 rounded-md bg-slate-800/80 text-xs text-slate-300 font-medium border border-slate-800"
+                              className="px-2.5 py-0.5 rounded-md bg-[#F2EEFF] text-xs text-slate-600 font-medium border border-[#EAE3FA]"
                             >
                               {t}
                             </span>
@@ -464,7 +464,7 @@ export default function ProfessionalProfilePage() {
                           <button
                             type="button"
                             onClick={() => handleOpenScreens(proj)}
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 border border-slate-700 text-amber-400 hover:text-white text-xs font-semibold transition cursor-pointer"
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#F2EEFF] hover:bg-violet-200 border border-violet-200 text-[#6D4AFF] hover:text-[#1E1B4B] text-xs font-semibold transition cursor-pointer"
                           >
                             <Eye className="w-3.5 h-3.5" />
                             <span>Screenshots</span>
@@ -475,7 +475,7 @@ export default function ProfessionalProfilePage() {
                               href={proj.live_url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-black font-bold text-xs shadow transition-all"
+                              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-xs shadow transition-all"
                             >
                               <span>{proj.live_url.includes('t.me') ? 'Launch Bot' : 'Launch App'}</span>
                               <ExternalLink className="w-3 h-3" />
@@ -493,21 +493,21 @@ export default function ProfessionalProfilePage() {
             {activeTab === 'services' && (
               <div className="space-y-4">
                 {(data.services || []).length === 0 ? (
-                  <div className="p-8 text-center text-slate-400 text-sm">No service packages configured yet.</div>
+                  <div className="p-8 text-center text-slate-500 text-sm">No service packages configured yet.</div>
                 ) : (
                   data.services.map((srv: any) => (
-                    <div key={srv.id} className="bg-[#0D111A] p-6 rounded-2xl border border-amber-500/20 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div key={srv.id} className="bg-white p-6 rounded-2xl border border-[#EAE3FA] shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                       <div className="space-y-1">
-                        <h4 className="text-base font-bold text-white">{srv.title}</h4>
-                        <p className="text-sm text-slate-400">{srv.description}</p>
-                        <div className="flex items-center gap-4 text-xs text-slate-400 pt-1">
+                        <h4 className="text-base font-bold text-[#1E1B4B]">{srv.title}</h4>
+                        <p className="text-sm text-slate-500">{srv.description}</p>
+                        <div className="flex items-center gap-4 text-xs text-slate-500 pt-1">
                           <span>⏱ {srv.delivery_days} Days Delivery</span>
                           <span>&bull;</span>
                           <span>↺ {srv.revisions} Revisions Included</span>
                         </div>
                       </div>
                       <div className="text-right sm:shrink-0">
-                        <div className="text-xl font-extrabold text-white">
+                        <div className="text-xl font-extrabold text-[#1E1B4B]">
                           {formatPrice(srv.starting_price, srv.currency)}
                         </div>
                         <a
@@ -527,22 +527,22 @@ export default function ProfessionalProfilePage() {
             {activeTab === 'reviews' && (
               <div className="space-y-4">
                 {(data.reviews || []).length === 0 ? (
-                  <div className="p-8 text-center text-slate-400 text-sm">No reviews submitted yet. Reviews are verified upon completed platform milestone releases.</div>
+                  <div className="p-8 text-center text-slate-500 text-sm">No reviews submitted yet. Reviews are verified upon completed platform milestone releases.</div>
                 ) : (
                   data.reviews.map((rev: any) => (
-                    <div key={rev.id} className="bg-[#0D111A] p-5 rounded-2xl border border-amber-500/20 shadow-sm space-y-2">
+                    <div key={rev.id} className="bg-white p-5 rounded-2xl border border-[#EAE3FA] shadow-sm space-y-2">
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-2">
-                          <span className="font-bold text-white text-sm">{rev.client_name || 'Verified Client'}</span>
-                          {rev.company_name && <span className="text-slate-400 text-xs">({rev.company_name})</span>}
+                          <span className="font-bold text-[#1E1B4B] text-sm">{rev.client_name || 'Verified Client'}</span>
+                          {rev.company_name && <span className="text-slate-500 text-xs">({rev.company_name})</span>}
                         </div>
-                        <div className="flex items-center gap-1 text-amber-600 text-xs font-semibold">
+                        <div className="flex items-center gap-1 text-[#6D4AFF] text-xs font-semibold">
                           <Star className="w-3.5 h-3.5 fill-current" />
                           <span>{rev.rating}.0</span>
                         </div>
                       </div>
-                      <p className="text-sm text-slate-400 leading-relaxed">"{rev.written_review}"</p>
-                      <span className="text-xs text-slate-400 block">
+                      <p className="text-sm text-slate-500 leading-relaxed">"{rev.written_review}"</p>
+                      <span className="text-xs text-slate-500 block">
                         Verified Platform Milestone Delivery &bull; {new Date(rev.created_at).toLocaleDateString()}
                       </span>
                     </div>
@@ -553,22 +553,22 @@ export default function ProfessionalProfilePage() {
           </div>
 
           {/* Right Column: Direct Enquiry Card (4 cols) */}
-          <div id="enquiry" className="lg:col-span-4 bg-[#0D111A] p-6 rounded-3xl border border-amber-500/20 shadow-sm space-y-6 sticky top-28">
-            <div className="border-b border-slate-800/80 pb-3">
-              <h3 className="text-base font-bold text-white flex items-center gap-2">
-                <Send className="w-4 h-4 text-amber-400" />
+          <div id="enquiry" className="lg:col-span-4 bg-white p-6 rounded-3xl border border-[#EAE3FA] shadow-sm space-y-6 sticky top-28">
+            <div className="border-b border-[#EAE3FA] pb-3">
+              <h3 className="text-base font-bold text-[#1E1B4B] flex items-center gap-2">
+                <Send className="w-4 h-4 text-[#6D4AFF]" />
                 Direct Project Enquiry
               </h3>
-              <p className="text-xs text-slate-400 mt-0.5">
+              <p className="text-xs text-slate-500 mt-0.5">
                 Send a project brief directly to {data.full_name}.
               </p>
             </div>
 
             {enquirySent ? (
-              <div className="p-6 rounded-2xl bg-emerald-950/40 border border-emerald-500/30 text-center space-y-3">
+              <div className="p-6 rounded-2xl bg-emerald-50 border border-emerald-500/30 text-center space-y-3">
                 <CheckCircle2 className="w-10 h-10 text-emerald-500 mx-auto" />
-                <h4 className="font-bold text-white text-base">Enquiry Sent!</h4>
-                <p className="text-sm text-slate-400 leading-relaxed">
+                <h4 className="font-bold text-[#1E1B4B] text-base">Enquiry Sent!</h4>
+                <p className="text-sm text-slate-500 leading-relaxed">
                   Your enquiry has been delivered. {data.full_name} will review and respond directly.
                 </p>
                 <div className="pt-2 flex flex-col gap-2">
@@ -591,59 +591,59 @@ export default function ProfessionalProfilePage() {
             ) : (
               <form onSubmit={handleEnquirySubmit} className="space-y-4">
                 <div>
-                  <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Your Name *</label>
+                  <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Your Name *</label>
                   <input
                     type="text"
                     required
                     placeholder="e.g. Acme Corp"
                     value={enquiryForm.clientName}
                     onChange={(e) => setEnquiryForm({ ...enquiryForm, clientName: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white placeholder-slate-400 focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Email Address *</label>
+                  <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Email Address *</label>
                   <input
                     type="email"
                     required
                     placeholder="contact@company.com"
                     value={enquiryForm.clientEmail}
                     onChange={(e) => setEnquiryForm({ ...enquiryForm, clientEmail: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white placeholder-slate-400 focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Project Scope / Title *</label>
+                  <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Project Scope / Title *</label>
                   <input
                     type="text"
                     required
                     placeholder="e.g. AI Customer Support Agent"
                     value={enquiryForm.projectTitle}
                     onChange={(e) => setEnquiryForm({ ...enquiryForm, projectTitle: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white placeholder-slate-400 focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
                   />
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Budget ({currency}) *</label>
+                    <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Budget ({currency}) *</label>
                     <input
                       type="number"
                       required
                       placeholder={currency === 'INR' ? '50000' : '1000'}
                       value={enquiryForm.budget}
                       onChange={(e) => setEnquiryForm({ ...enquiryForm, budget: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white placeholder-slate-400 focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
                     />
                   </div>
                   <div>
-                    <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Timeline</label>
+                    <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Timeline</label>
                     <select
                       value={enquiryForm.timeline}
                       onChange={(e) => setEnquiryForm({ ...enquiryForm, timeline: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs"
                     >
                       <option value="1-2 weeks">1-2 weeks</option>
                       <option value="2-4 weeks">2-4 weeks</option>
@@ -653,14 +653,14 @@ export default function ProfessionalProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-slate-300 mb-1 text-xs font-semibold uppercase tracking-wider">Message / Requirements *</label>
+                  <label className="block text-slate-600 mb-1 text-xs font-semibold uppercase tracking-wider">Message / Requirements *</label>
                   <textarea
                     required
                     rows={3}
                     placeholder="Briefly describe what you are looking to build..."
                     value={enquiryForm.message}
                     onChange={(e) => setEnquiryForm({ ...enquiryForm, message: e.target.value })}
-                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#07090E] border border-slate-800 text-white placeholder-slate-400 focus:bg-[#0D111A] focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs leading-relaxed"
+                    className="w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7FF] border border-[#EAE3FA] text-[#1E1B4B] placeholder-slate-400 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 text-xs leading-relaxed"
                   />
                 </div>
 
@@ -673,7 +673,7 @@ export default function ProfessionalProfilePage() {
                   <span>{enquirySubmitting ? 'Sending Enquiry...' : 'Send Project Enquiry'}</span>
                 </button>
 
-                <p className="text-xs text-slate-400 text-center leading-relaxed">
+                <p className="text-xs text-slate-500 text-center leading-relaxed">
                   Direct client enquiry. Zero markup. Escrow protection active.
                 </p>
               </form>

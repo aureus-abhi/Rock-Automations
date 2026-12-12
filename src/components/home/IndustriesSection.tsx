@@ -67,21 +67,21 @@ export default function IndustriesSection() {
   ];
 
   return (
-    <section className="w-full bg-[#080B12] py-20 px-4 sm:px-6 lg:px-8 border-t border-amber-500/20 text-white">
+    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
       <div className="max-w-7xl mx-auto space-y-12">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-amber-500/10">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs font-mono font-bold tracking-wider uppercase shadow-md shadow-violet-500/10">
             <Sparkles className="w-3.5 h-3.5" />
             <span>INDUSTRY-SPECIFIC ARCHITECTURES</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E1B4B] tracking-tight leading-tight">
             Built for Businesses That Want to Grow
           </h2>
 
-          <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
             Specialized automation, websites and growth systems for local and service-based businesses.
           </p>
         </div>
@@ -96,13 +96,13 @@ export default function IndustriesSection() {
                 key={idx}
                 className={`rounded-2xl p-6 flex flex-col justify-between transition-all group ${
                   isLast
-                    ? 'bg-gradient-to-b from-[#131826] to-[#0D111A] border-2 border-amber-500/40 shadow-lg shadow-amber-500/10'
-                    : 'bg-[#0D111A] border border-slate-800 hover:border-amber-500/40'
+                    ? 'bg-gradient-to-b from-[#F4F0FF] to-white border-2 border-violet-300 shadow-lg shadow-violet-500/10'
+                    : 'bg-white border border-[#EAE3FA] hover:border-violet-300'
                 }`}
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center group-hover:bg-amber-400 group-hover:text-black transition-colors">
+                    <div className="w-10 h-10 rounded-xl bg-[#F2EEFF] border border-[#EAE3FA] text-[#6D4AFF] flex items-center justify-center group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors">
                       <Icon className="w-5 h-5" />
                     </div>
                     <span className="text-[10px] font-mono text-slate-500 font-bold">
@@ -111,20 +111,20 @@ export default function IndustriesSection() {
                   </div>
 
                   <div>
-                    <h3 className="text-sm font-extrabold text-white tracking-wide group-hover:text-amber-300 transition-colors">
+                    <h3 className="text-sm font-extrabold text-[#1E1B4B] tracking-wide group-hover:text-[#5B3DF5] transition-colors">
                       {ind.title}
                     </h3>
-                    <p className="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                    <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
                       {ind.description}
                     </p>
                   </div>
 
-                  <div className="pt-2 border-t border-slate-800/80">
+                  <div className="pt-2 border-t border-[#EAE3FA]">
                     <div className="flex flex-wrap gap-1.5">
                       {ind.subtypes.map((sub, sIdx) => (
                         <span
                           key={sIdx}
-                          className="px-2 py-0.5 rounded-md bg-[#131826] border border-slate-700/80 text-[10px] font-semibold text-slate-300"
+                          className="px-2 py-0.5 rounded-md bg-[#F4F0FF] border border-violet-200/80 text-[10px] font-semibold text-slate-600"
                         >
                           {sub}
                         </span>
@@ -133,12 +133,12 @@ export default function IndustriesSection() {
                   </div>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-slate-800">
+                <div className="pt-4 mt-4 border-t border-[#EAE3FA]">
                   <a
                     href={`https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20run%20a%20business%20in%20${encodeURIComponent(ind.title)}%20and%20want%20to%20learn%20about%20your%20systems`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-400 hover:text-amber-300 transition-colors"
+                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#6D4AFF] hover:text-[#5B3DF5] transition-colors"
                   >
                     <span>Configure for your business</span>
                     <ArrowRight className="w-3 h-3" />
@@ -155,9 +155,9 @@ export default function IndustriesSection() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20let's%20discuss%20automation%20for%20my%20industry"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-black font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
           >
-            <MessageCircle className="w-4 h-4 fill-black" />
+            <MessageCircle className="w-4 h-4 fill-white" />
             <span>Chat with Abhishek about Your Industry on WhatsApp</span>
             <ArrowRight className="w-4 h-4" />
           </a>

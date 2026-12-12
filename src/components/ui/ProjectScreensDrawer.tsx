@@ -121,26 +121,26 @@ export default function ProjectScreensDrawer({
       />
 
       {/* Slide-over Drawer Panel */}
-      <div className="relative z-10 w-full max-w-4xl bg-[#080B12] border-l border-amber-500/30 text-white flex flex-col h-full shadow-2xl animate-slideInRight overflow-hidden">
+      <div className="relative z-10 w-full max-w-4xl bg-[#FAF7FF] border-l border-violet-200 text-[#1E1B4B] flex flex-col h-full shadow-2xl animate-slideInRight overflow-hidden">
         
         {/* Drawer Header */}
-        <div className="p-5 sm:p-6 border-b border-slate-800 bg-[#0B0F19] flex items-center justify-between gap-4 shrink-0">
+        <div className="p-5 sm:p-6 border-b border-[#EAE3FA] bg-[#F8F5FF] flex items-center justify-between gap-4 shrink-0">
           <div className="space-y-1 pr-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-[11px] font-mono font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#7C5DFA]/15 border border-violet-200 text-[11px] font-mono font-bold text-[#6D4AFF] uppercase tracking-wider flex items-center gap-1">
                 <Sparkles className="w-3 h-3" />
                 <span>{project.category}</span>
               </span>
               {project.screens.length > 1 && (
-                <span className="px-2 py-0.5 rounded bg-slate-800 text-[11px] text-slate-300 font-mono">
+                <span className="px-2 py-0.5 rounded bg-[#F2EEFF] text-[11px] text-slate-600 font-mono">
                   {activeScreenIndex + 1} of {project.screens.length} Screens • Side Scrollable
                 </span>
               )}
             </div>
-            <h2 className="text-lg sm:text-xl font-extrabold text-white tracking-tight">
+            <h2 className="text-lg sm:text-xl font-extrabold text-[#1E1B4B] tracking-tight">
               {project.title}
             </h2>
-            <p className="text-xs text-slate-400 line-clamp-1">
+            <p className="text-xs text-slate-500 line-clamp-1">
               {project.subtitle}
             </p>
           </div>
@@ -148,7 +148,7 @@ export default function ProjectScreensDrawer({
           {/* Close Button */}
           <button
             onClick={onClose}
-            className="p-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-400 hover:text-white border border-slate-700 transition cursor-pointer shrink-0"
+            className="p-2.5 rounded-xl bg-[#F2EEFF] hover:bg-violet-200 text-slate-500 hover:text-[#1E1B4B] border border-violet-200 transition cursor-pointer shrink-0"
             title="Close Drawer (Esc)"
           >
             <X className="w-5 h-5" />
@@ -160,8 +160,8 @@ export default function ProjectScreensDrawer({
           
           {/* Side-by-Side Horizontal Scroll Strip Container */}
           <div className="space-y-3">
-            <div className="flex items-center justify-between text-xs text-slate-400">
-              <span className="flex items-center gap-1.5 font-medium text-amber-400">
+            <div className="flex items-center justify-between text-xs text-slate-500">
+              <span className="flex items-center gap-1.5 font-medium text-[#6D4AFF]">
                 <Eye className="w-3.5 h-3.5" />
                 <span>In-App Real Production Screenshots</span>
               </span>
@@ -173,14 +173,14 @@ export default function ProjectScreensDrawer({
                   <div className="flex items-center gap-1">
                     <button
                       onClick={prevScreen}
-                      className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition"
+                      className="p-1.5 rounded-lg bg-[#F2EEFF] hover:bg-violet-200 text-slate-600 hover:text-[#1E1B4B] border border-violet-200 transition"
                       title="Previous screen"
                     >
                       <ChevronLeft className="w-4 h-4" />
                     </button>
                     <button
                       onClick={nextScreen}
-                      className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition"
+                      className="p-1.5 rounded-lg bg-[#F2EEFF] hover:bg-violet-200 text-slate-600 hover:text-[#1E1B4B] border border-violet-200 transition"
                       title="Next screen"
                     >
                       <ChevronRight className="w-4 h-4" />
@@ -202,27 +202,27 @@ export default function ProjectScreensDrawer({
                   <div
                     key={sIdx}
                     onClick={() => setActiveScreenIndex(sIdx)}
-                    className={`shrink-0 w-[85%] sm:w-[92%] snap-center rounded-2xl overflow-hidden border transition-all duration-300 flex flex-col bg-[#05070B] cursor-pointer group ${
+                    className={`shrink-0 w-[85%] sm:w-[92%] snap-center rounded-2xl overflow-hidden border transition-all duration-300 flex flex-col bg-[#F5F2FF] cursor-pointer group ${
                       isActive
-                        ? 'border-amber-500 shadow-xl shadow-amber-500/10 ring-1 ring-amber-500/40'
-                        : 'border-slate-800/80 opacity-70 hover:opacity-100 hover:border-slate-700'
+                        ? 'border-[#7C5DFA] shadow-xl shadow-violet-500/10 ring-1 ring-[#7C5DFA]/40'
+                        : 'border-[#EAE3FA] opacity-70 hover:opacity-100 hover:border-violet-200'
                     }`}
                   >
                     {/* Top Bar for Each Screen */}
-                    <div className="px-4 py-2.5 bg-[#0B0F19] border-b border-slate-800/80 flex items-center justify-between text-xs">
+                    <div className="px-4 py-2.5 bg-[#F8F5FF] border-b border-[#EAE3FA] flex items-center justify-between text-xs">
                       <div className="flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-                        <span className="font-semibold text-white">{screen.title}</span>
+                        <span className="w-2 h-2 rounded-full bg-[#7C5DFA] animate-pulse" />
+                        <span className="font-semibold text-[#1E1B4B]">{screen.title}</span>
                       </div>
                       {screen.tag && (
-                        <span className="px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-[10px] text-amber-300 font-mono">
+                        <span className="px-2 py-0.5 rounded bg-[#F2EEFF] border border-violet-200 text-[10px] text-[#6D4AFF] font-mono">
                           {screen.tag}
                         </span>
                       )}
                     </div>
 
                     {/* Screenshot Preview Image Container */}
-                    <div className="relative w-full aspect-16/10 sm:aspect-16/9 bg-black flex items-center justify-center overflow-hidden">
+                    <div className="relative w-full aspect-16/10 sm:aspect-16/9 bg-[#F5F2FF] flex items-center justify-center overflow-hidden">
                       <img
                         src={screen.url}
                         alt={screen.title}
@@ -234,7 +234,7 @@ export default function ProjectScreensDrawer({
                           setActiveScreenIndex(sIdx);
                           setIsZoomed(true);
                         }}
-                        className="absolute bottom-3 right-3 p-2 rounded-xl bg-black/80 hover:bg-amber-500 text-white hover:text-black border border-white/20 transition backdrop-blur-md flex items-center gap-1.5 text-xs font-semibold shadow-lg"
+                        className="absolute bottom-3 right-3 p-2 rounded-xl bg-black/80 hover:bg-[#7C5DFA] text-white hover:text-white border border-white/20 transition backdrop-blur-md flex items-center gap-1.5 text-xs font-semibold shadow-lg"
                         title="Zoom In / Full View"
                       >
                         <ZoomIn className="w-3.5 h-3.5" />
@@ -243,7 +243,7 @@ export default function ProjectScreensDrawer({
                     </div>
 
                     {/* Caption / Description */}
-                    <div className="p-3.5 bg-[#0A0D15] border-t border-slate-800/80 text-xs text-slate-300 leading-relaxed">
+                    <div className="p-3.5 bg-[#F5F2FF] border-t border-[#EAE3FA] text-xs text-slate-600 leading-relaxed">
                       {screen.caption}
                     </div>
                   </div>
@@ -263,8 +263,8 @@ export default function ProjectScreensDrawer({
                     }}
                     className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 cursor-pointer ${
                       activeScreenIndex === scIdx
-                        ? 'bg-amber-500 text-black font-bold shadow-md shadow-amber-500/20'
-                        : 'bg-slate-800/80 text-slate-400 hover:text-white border border-slate-700'
+                        ? 'bg-[#7C5DFA] text-white font-bold shadow-md shadow-violet-500/20'
+                        : 'bg-[#F2EEFF] text-slate-500 hover:text-[#1E1B4B] border border-violet-200'
                     }`}
                   >
                     <span>{sc.tag || `Screen 0${scIdx + 1}`}</span>
@@ -275,27 +275,27 @@ export default function ProjectScreensDrawer({
           </div>
 
           {/* Project Overview Card */}
-          <div className="p-5 rounded-2xl bg-[#0B0F19] border border-slate-800 space-y-4">
+          <div className="p-5 rounded-2xl bg-[#F8F5FF] border border-[#EAE3FA] space-y-4">
             <div>
-              <h3 className="text-xs uppercase font-bold tracking-wider text-amber-400 font-mono mb-1">
+              <h3 className="text-xs uppercase font-bold tracking-wider text-[#6D4AFF] font-mono mb-1">
                 Architectural Summary
               </h3>
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-sm text-slate-600 leading-relaxed">
                 {project.description}
               </p>
             </div>
 
             {/* Tech Stack Pills */}
             {project.technologies && project.technologies.length > 0 && (
-              <div className="space-y-1.5 pt-2 border-t border-slate-800/80">
-                <span className="text-[11px] uppercase font-bold text-slate-400 font-mono block">
+              <div className="space-y-1.5 pt-2 border-t border-[#EAE3FA]">
+                <span className="text-[11px] uppercase font-bold text-slate-500 font-mono block">
                   Core Technologies &amp; Architecture:
                 </span>
                 <div className="flex flex-wrap gap-1.5">
                   {project.technologies.map((t, tidx) => (
                     <span
                       key={tidx}
-                      className="px-2.5 py-0.5 rounded-md bg-slate-800/90 text-xs text-slate-200 border border-slate-700"
+                      className="px-2.5 py-0.5 rounded-md bg-[#F2EEFF]/90 text-xs text-slate-700 border border-violet-200"
                     >
                       {t}
                     </span>
@@ -308,16 +308,16 @@ export default function ProjectScreensDrawer({
         </div>
 
         {/* Drawer Footer Actions */}
-        <div className="p-4 sm:p-5 border-t border-slate-800 bg-[#0B0F19] flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
-          <div className="text-xs text-slate-400 flex items-center gap-1.5 self-start sm:self-auto">
-            <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+        <div className="p-4 sm:p-5 border-t border-[#EAE3FA] bg-[#F8F5FF] flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+          <div className="text-xs text-slate-500 flex items-center gap-1.5 self-start sm:self-auto">
+            <CheckCircle2 className="w-4 h-4 text-[#6D4AFF] shrink-0" />
             <span>Built &amp; Verified by Abhishek Kumar (Rock Automations)</span>
           </div>
 
           <div className="flex items-center gap-2.5 w-full sm:w-auto">
             <button
               onClick={onClose}
-              className="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition"
+              className="flex-1 sm:flex-none px-4 py-2.5 rounded-xl bg-[#F2EEFF] hover:bg-violet-200 text-slate-600 text-xs font-semibold transition"
             >
               Close
             </button>
@@ -326,7 +326,7 @@ export default function ProjectScreensDrawer({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-black font-bold text-xs shadow-lg shadow-amber-500/20 transition-all hover:scale-[1.02]"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-xs shadow-lg shadow-violet-500/20 transition-all hover:scale-[1.02]"
               >
                 {project.isTelegram ? (
                   <>
@@ -353,12 +353,12 @@ export default function ProjectScreensDrawer({
           onClick={() => setIsZoomed(false)}
         >
           <div className="absolute top-5 right-5 flex items-center gap-3 z-70">
-            <span className="text-xs text-slate-400 bg-slate-900/80 px-3 py-1.5 rounded-lg border border-slate-800">
+            <span className="text-xs text-slate-500 bg-[#F6F3FF] px-3 py-1.5 rounded-lg border border-[#EAE3FA]">
               Press ESC or click anywhere to exit zoom
             </span>
             <button
               onClick={() => setIsZoomed(false)}
-              className="p-2 rounded-xl bg-amber-500 text-black font-bold hover:bg-amber-400 transition"
+              className="p-2 rounded-xl bg-[#7C5DFA] text-white font-bold hover:bg-[#6D4AFF] transition"
               title="Close Zoom"
             >
               <X className="w-5 h-5" />
@@ -370,16 +370,16 @@ export default function ProjectScreensDrawer({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="mb-2 text-center">
-              <span className="text-xs font-bold text-amber-400 uppercase tracking-wider font-mono">
+              <span className="text-xs font-bold text-[#6D4AFF] uppercase tracking-wider font-mono">
                 {currentScreen.title}
               </span>
             </div>
             <img
               src={currentScreen.url}
               alt={currentScreen.title}
-              className="max-w-full max-h-[80vh] object-contain rounded-xl border border-amber-500/40 shadow-2xl"
+              className="max-w-full max-h-[80vh] object-contain rounded-xl border border-violet-300 shadow-2xl"
             />
-            <p className="mt-3 text-xs text-slate-400 text-center max-w-xl">
+            <p className="mt-3 text-xs text-slate-500 text-center max-w-xl">
               {currentScreen.caption}
             </p>
           </div>

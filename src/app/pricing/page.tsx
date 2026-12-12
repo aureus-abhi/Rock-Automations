@@ -128,28 +128,28 @@ export default function PricingPage() {
   const { currency, formatPrice } = useCurrency();
 
   return (
-    <main className="min-h-screen bg-[#07090E] text-white">
+    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B]">
       {/* Hero */}
       <section className="relative pt-24 pb-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-amber-500/8 rounded-full blur-3xl" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-violet-400/15 rounded-full blur-3xl" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] text-amber-400 uppercase border border-amber-400/30 px-4 py-1.5 rounded-full bg-amber-500/10">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+          <div className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] text-[#6D4AFF] uppercase border border-violet-200 px-4 py-1.5 rounded-full bg-[#F2EEFF]">
+            <Sparkles className="w-3.5 h-3.5 text-[#6D4AFF]" />
             <span>TRANSPARENT VALUE ARCHITECTURES</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black uppercase tracking-tight mt-2">
             Explore{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7C5DFA] via-[#6366F1] to-[#FB7185]">
               Growth Plans
             </span>
           </h1>
-          <p className="text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-slate-600 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
             Deterministic, scalable automation systems engineered to remove repetitive manual work and drive steady business growth.
           </p>
-          <div className="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-bold px-5 py-2 rounded-full shadow-sm">
-            <Sparkles className="w-4 h-4 text-amber-400" />
+          <div className="inline-flex items-center gap-2 bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] text-xs sm:text-sm font-bold px-5 py-2 rounded-full shadow-sm">
+            <Sparkles className="w-4 h-4 text-[#6D4AFF]" />
             <span>Month-to-month plans &bull; Direct WhatsApp founder support</span>
           </div>
         </div>
@@ -172,8 +172,8 @@ export default function PricingPage() {
                 key={plan.id}
                 className={`relative flex flex-col justify-between rounded-2xl overflow-hidden transition-all duration-300 h-full ${
                   plan.highlight
-                    ? 'border-2 border-amber-400 shadow-[0_0_50px_rgba(251,191,36,0.2)] lg:-translate-y-2 bg-[#0D111A]'
-                    : 'border border-slate-800 bg-[#0D111A] hover:border-amber-500/30'
+                    ? 'border-2 border-[#7C5DFA] shadow-[0_18px_45px_rgba(124,93,250,0.18)] lg:-translate-y-2 bg-white'
+                    : 'border border-[#EAE3FA] bg-white hover:border-violet-200'
                 }`}
               >
                 {/* Badges */}
@@ -181,8 +181,8 @@ export default function PricingPage() {
                   <div
                     className={`absolute top-3 right-3 text-[10px] font-black tracking-widest uppercase px-3 py-1 rounded-full shadow-md ${
                       plan.highlight
-                        ? 'bg-amber-400 text-black border border-amber-300'
-                        : 'bg-slate-800 text-slate-200 border border-slate-700'
+                        ? 'bg-[#7C5DFA] text-white border border-violet-400'
+                        : 'bg-[#F2EEFF] text-slate-700 border border-violet-200'
                     }`}
                   >
                     {plan.badge}
@@ -191,39 +191,39 @@ export default function PricingPage() {
 
                 <div className="p-6 space-y-5">
                   <div>
-                    <h3 className="text-xl font-black tracking-tight text-white">
+                    <h3 className="text-xl font-black tracking-tight text-[#1E1B4B]">
                       {plan.name}
                     </h3>
-                    <p className="text-xs text-slate-300 font-normal mt-1 leading-relaxed min-h-[40px]">
+                    <p className="text-xs text-slate-600 font-normal mt-1 leading-relaxed min-h-[40px]">
                       {plan.tagline}
                     </p>
                   </div>
 
-                  <div className="pt-2 border-t border-slate-800">
+                  <div className="pt-2 border-t border-[#EAE3FA]">
                     <div className="flex items-baseline gap-1">
-                      <span className="text-3xl font-black text-white font-mono">
+                      <span className="text-3xl font-black text-[#1E1B4B] font-mono">
                         {displayPrice}
                       </span>
-                      <span className="text-xs font-mono text-slate-400">
+                      <span className="text-xs font-mono text-slate-500">
                         {plan.period}
                       </span>
                     </div>
                   </div>
 
                   {/* Features List */}
-                  <ul className="space-y-2.5 pt-2 border-t border-slate-800">
+                  <ul className="space-y-2.5 pt-2 border-t border-[#EAE3FA]">
                     {plan.features.map((feature, i) => (
                       <li key={i} className="flex items-start gap-2.5 text-xs">
                         {feature.included ? (
-                          <div className="w-4 h-4 rounded-full bg-amber-400/20 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                          <div className="w-4 h-4 rounded-full bg-violet-100 text-[#6D4AFF] flex items-center justify-center shrink-0 mt-0.5">
                             <Check className="w-3 h-3 stroke-[3]" />
                           </div>
                         ) : (
-                          <div className="w-4 h-4 rounded-full bg-slate-800 text-slate-500 flex items-center justify-center shrink-0 mt-0.5">
+                          <div className="w-4 h-4 rounded-full bg-[#F2EEFF] text-slate-500 flex items-center justify-center shrink-0 mt-0.5">
                             <X className="w-3 h-3" />
                           </div>
                         )}
-                        <span className={feature.included ? 'text-slate-200 font-medium' : 'text-slate-500 line-through'}>
+                        <span className={feature.included ? 'text-slate-700 font-medium' : 'text-slate-500 line-through'}>
                           {feature.text}
                         </span>
                       </li>
@@ -240,8 +240,8 @@ export default function PricingPage() {
                       buttonText={payButtonLabel}
                       className={`w-full py-3 px-4 rounded-xl font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer ${
                         plan.highlight
-                          ? 'bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 text-black shadow-md shadow-amber-500/20 active:scale-98'
-                          : 'bg-amber-400 hover:bg-amber-300 text-black font-extrabold active:scale-98'
+                          ? 'bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-md shadow-violet-500/20 active:scale-98'
+                          : 'bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white font-extrabold active:scale-98'
                       }`}
                     />
                   ) : null}
@@ -252,8 +252,8 @@ export default function PricingPage() {
                     rel="noopener noreferrer"
                     className={`w-full py-3 px-4 rounded-xl text-xs font-bold transition flex items-center justify-center gap-2 cursor-pointer ${
                       plan.amount === 0
-                        ? 'bg-gradient-to-r from-amber-400 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 text-black font-extrabold shadow-md shadow-amber-500/20'
-                        : 'bg-[#131826] hover:bg-[#1a2133] text-slate-200 hover:text-white border border-slate-700 hover:border-amber-400'
+                        ? 'bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold shadow-md shadow-violet-500/20'
+                        : 'bg-[#F4F0FF] hover:bg-[#1a2133] text-slate-700 hover:text-[#1E1B4B] border border-violet-200 hover:border-[#7C5DFA]'
                     }`}
                   >
                     <MessageCircle className="w-4 h-4 text-[#25D366]" />
@@ -269,28 +269,28 @@ export default function PricingPage() {
 
       {/* FAQ Section */}
       <section className="max-w-3xl mx-auto px-4 pb-24">
-        <h2 className="text-2xl md:text-3xl font-black text-white text-center mb-8">
+        <h2 className="text-2xl md:text-3xl font-black text-[#1E1B4B] text-center mb-8">
           Frequently Asked{' '}
-          <span className="text-amber-400">Questions</span>
+          <span className="text-[#6D4AFF]">Questions</span>
         </h2>
 
         <div className="flex flex-col gap-3">
           {faqs.map((faq, i) => (
             <div
               key={i}
-              className="bg-[#0D111A] border border-slate-800 hover:border-amber-500/30 rounded-xl overflow-hidden transition-colors"
+              className="bg-white border border-[#EAE3FA] hover:border-violet-200 rounded-xl overflow-hidden transition-colors"
             >
               <button
                 onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                className="w-full text-left p-5 flex items-center justify-between text-sm sm:text-base font-bold text-white hover:text-amber-300 transition-colors cursor-pointer"
+                className="w-full text-left p-5 flex items-center justify-between text-sm sm:text-base font-bold text-[#1E1B4B] hover:text-[#5B3DF5] transition-colors cursor-pointer"
               >
                 <span>{faq.q}</span>
-                <span className="text-amber-400 text-lg font-mono ml-4">
+                <span className="text-[#6D4AFF] text-lg font-mono ml-4">
                   {openFaq === i ? '−' : '+'}
                 </span>
               </button>
               {openFaq === i && (
-                <div className="px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/80 pt-4">
+                <div className="px-5 pb-5 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-[#EAE3FA] pt-4">
                   {faq.a}
                 </div>
               )}
