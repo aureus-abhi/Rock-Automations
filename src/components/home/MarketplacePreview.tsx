@@ -86,7 +86,7 @@ export default function MarketplacePreview() {
   });
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* Section Header */}
@@ -157,7 +157,7 @@ export default function MarketplacePreview() {
                   </div>
 
                   {/* Avatar Photo */}
-                  <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-violet-200 mb-3 group-hover:scale-105 transition-transform bg-white">
+                  <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-violet-200 mb-3 group- transition-transform bg-white">
                     <Image
                       src={talent.avatar}
                       alt={talent.name}

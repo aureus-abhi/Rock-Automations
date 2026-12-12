@@ -20,28 +20,28 @@ export default function RefundPolicyPage() {
       </div>
 
       <div className="bg-white border border-[#EAE3FA] p-8 rounded-2xl shadow-xl space-y-8 text-sm text-slate-600 leading-relaxed font-normal">
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">1. Client Milestone Escrow Refunds</h2>
           <p>
             Client funds held in platform escrow remain refundable prior to milestone approval. If a commissioned professional fails to deliver the agreed technical scope or breaches deadlines, the client may initiate a dispute to return funds to their original payment method.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">2. Released Milestone Funds</h2>
           <p>
             Once a client explicitly inspects delivered code and clicks "Approve & Release Milestone", the funds (less the 20% platform fee) are disbursed to the professional. Released milestone funds are non-refundable through the platform.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">3. Professional Membership Fees</h2>
           <p>
             The annual professional verification fee covers manual review by senior engineers and KYC verification costs incurred immediately upon submission. Consequently, membership fees are non-refundable once administrative review commences, regardless of whether the application is verified or rejected.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">4. Chargeback Prevention</h2>
           <p>
             Initiating a bank chargeback without first exhausting platform mediation triggers an immediate suspension of account privileges and referral to collections.

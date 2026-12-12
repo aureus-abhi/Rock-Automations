@@ -56,7 +56,7 @@ export default function ContactPage() {
   };
 
   return (
-    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B]">
+    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] overflow-x-clip">
       {/* Hero */}
       <section className="relative pt-24 pb-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
@@ -81,7 +81,7 @@ export default function ContactPage() {
       </section>
 
       {/* Main Content */}
-      <section className="max-w-6xl mx-auto px-4 pb-24 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-16">
+      <section className="max-w-6xl mx-auto px-4 pb-24 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-16 overflow-x-clip">
         {/* LEFT: Contact Info */}
         <div className="lg:col-span-2 flex flex-col gap-5">
           <h2 className="text-xl font-extrabold text-[#1E1B4B] mb-1">Contact Information</h2>
@@ -89,7 +89,7 @@ export default function ContactPage() {
           {contactInfo.map((item, i) => (
             <div
               key={i}
-              className={`flex items-start gap-4 p-5 rounded-2xl border ${item.bg} transition-all duration-200 hover:scale-[1.01]`}
+              className={`flex items-start gap-4 p-5 rounded-2xl border ${item.bg} transition-all duration-200`}
             >
               <div className="mt-1 flex-shrink-0">{item.icon}</div>
               <div>
@@ -115,7 +115,7 @@ export default function ContactPage() {
             href="https://wa.me/917323953042?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20automation%20services."
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-black px-6 py-4 rounded-xl transition-all text-xs uppercase tracking-wider mt-2 shadow-lg shadow-green-500/20 active:scale-98 cursor-pointer"
+            className="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-black px-6 py-4 rounded-xl transition-all text-xs uppercase tracking-wider mt-2 shadow-lg shadow-green-500/20 cursor-pointer"
           >
             <MessageCircle className="w-5 h-5 fill-white" />
             <span>Chat on WhatsApp Now</span>
@@ -230,7 +230,7 @@ export default function ContactPage() {
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="flex items-center justify-center gap-2 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-black uppercase tracking-wider px-8 py-3.5 rounded-xl transition-all text-xs mt-2 shadow-lg shadow-violet-500/20 active:scale-98 cursor-pointer"
+                  className="flex items-center justify-center gap-2 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-black uppercase tracking-wider px-8 py-3.5 rounded-xl transition-all text-xs mt-2 shadow-lg shadow-violet-500/20 cursor-pointer"
                 >
                   <Send className="w-4 h-4 text-white" />
                   <span>Send Message via WhatsApp</span>

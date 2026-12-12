@@ -132,7 +132,7 @@ export default function AboutPage() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20know%20more%20about%20Rock%20Automations"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold rounded-xl transition-all text-sm uppercase tracking-wider shadow-lg shadow-violet-500/20 active:scale-95"
+            className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold rounded-xl transition-all text-sm uppercase tracking-wider shadow-lg shadow-violet-500/20"
           >
             <MessageCircle className="w-5 h-5 fill-white" />
             <span>Chat with Abhishek on WhatsApp</span>
@@ -141,7 +141,7 @@ export default function AboutPage() {
       </section>
 
       {/* Founder Story */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 overflow-x-clip">
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             {/* Photo */}
@@ -210,7 +210,7 @@ export default function AboutPage() {
       </section>
 
       {/* Mission Statement */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 overflow-x-clip">
         <div className="max-w-4xl mx-auto">
           <div className="relative p-8 sm:p-12 rounded-2xl bg-gradient-to-br from-[#F5F1FF] via-white to-[#FFF4F6] border border-violet-200 text-center overflow-hidden shadow-xl">
             <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-violet-400/50 to-transparent" />
@@ -228,7 +228,7 @@ export default function AboutPage() {
       </section>
 
       {/* 4 Pillars */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 overflow-x-clip">
         <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center space-y-3">
             <p className="text-[#6D4AFF] text-xs font-bold uppercase tracking-widest">
@@ -275,7 +275,7 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white border-y border-[#EAE3FA]">
+      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white border-y border-[#EAE3FA] overflow-x-clip">
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
             {stats.map((s) => (
@@ -293,7 +293,7 @@ export default function AboutPage() {
       </section>
 
       {/* Team Culture */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 overflow-x-clip">
         <div className="max-w-5xl mx-auto space-y-12">
           <div className="text-center space-y-3">
             <p className="text-[#6D4AFF] text-xs font-bold uppercase tracking-widest">
@@ -331,7 +331,7 @@ export default function AboutPage() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-t border-[#EAE3FA]">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-t border-[#EAE3FA] overflow-x-clip">
         <div className="max-w-3xl mx-auto text-center space-y-6">
           <h2 className="text-3xl sm:text-5xl font-black text-[#1E1B4B]">
             Ready to{" "}
@@ -346,7 +346,7 @@ export default function AboutPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
               target="_blank"
               rel="noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold rounded-xl transition-all text-sm uppercase tracking-wider shadow-lg shadow-violet-500/20 active:scale-95"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold rounded-xl transition-all text-sm uppercase tracking-wider shadow-lg shadow-violet-500/20"
             >
               <MessageCircle className="w-5 h-5 fill-white" />
               <span>Start on WhatsApp &mdash; Free Consultation</span>

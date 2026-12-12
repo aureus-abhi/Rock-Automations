@@ -210,7 +210,7 @@ export default function ProfessionalProfilePage() {
         </div>
       </div>
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-1 space-y-10">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-1 space-y-10 overflow-x-clip">
         {/* Profile Hero Section */}
         <div className="bg-white p-8 rounded-3xl border border-[#EAE3FA] shadow-sm relative overflow-hidden">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
@@ -364,7 +364,7 @@ export default function ProfessionalProfilePage() {
                           <img
                             src={proj.images[0]}
                             alt={proj.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            className="w-full h-full object-cover group- transition-transform duration-300"
                           />
                           <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2 backdrop-blur-[2px]">
                             <div className="p-2 rounded-full bg-[#7C5DFA] text-white shadow">
@@ -387,7 +387,7 @@ export default function ProfessionalProfilePage() {
                               <img
                                 src={img}
                                 alt={`${proj.title} preview ${idx + 1}`}
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                className="w-full h-full object-cover group- transition-transform duration-300"
                               />
                               <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-white/95 backdrop-blur text-[10px] font-semibold text-[#6D4AFF] border border-violet-200 shadow-sm">
                                 {idx === 0 ? 'Featured 3D Cover' : 'In-App Live Screen'}

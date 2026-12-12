@@ -280,7 +280,7 @@ export default function BlastTerminalPage() {
               <button
                 type="submit"
                 disabled={authLoading}
-                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-violet-500/20 active:scale-98 cursor-pointer disabled:opacity-50 transition"
+                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-violet-500/20 cursor-pointer disabled:opacity-50 transition"
               >
                 {authLoading ? (
                   <RefreshCw className="w-4 h-4 animate-spin" />

@@ -114,7 +114,7 @@ export default function TalentMarketplace() {
             />
             <button
               type="submit"
-              className="absolute right-2 px-5 py-2 text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white rounded-lg shadow-sm cursor-pointer transition active:scale-95"
+              className="absolute right-2 px-5 py-2 text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white rounded-lg shadow-sm cursor-pointer transition"
             >
               Search
             </button>
@@ -221,7 +221,7 @@ export default function TalentMarketplace() {
           </aside>
 
           {/* Results Stream */}
-          <section className="lg:col-span-9 space-y-6">
+          <section className="lg:col-span-9 space-y-6 overflow-x-clip">
             <div className="flex items-center justify-between text-xs text-slate-500 pb-2 border-b border-[#EAE3FA]">
               <span>Showing {professionals.length} Vetted Specialists</span>
               <span className="font-mono text-[#6D4AFF]">Rates in {currency}</span>

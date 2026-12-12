@@ -45,7 +45,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section className="w-full bg-white py-20 px-4 sm:px-6 lg:px-8">
+    <section className="w-full bg-white py-20 px-4 sm:px-6 lg:px-8 overflow-x-clip">
       {/* Section Header */}
       <div className="max-w-3xl mx-auto text-center mb-14">
         <div className="inline-flex items-center gap-2 bg-[#F2EEFF] border border-violet-200 rounded-full px-4 py-1.5 mb-4">

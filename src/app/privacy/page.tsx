@@ -20,28 +20,28 @@ export default function PrivacyPage() {
       </div>
 
       <div className="bg-white border border-[#EAE3FA] p-8 rounded-2xl shadow-xl space-y-8 text-sm text-slate-600 leading-relaxed font-normal">
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">1. Information We Collect</h2>
           <p>
             We collect personal information necessary to deliver marketplace services: account credentials (email, bcrypt password hashes), professional profiles (bio, skills, public repository URLs), verification documents (government ID proofs stored in encrypted object storage), and transactional metadata.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">2. Immutable Audit Logging</h2>
           <p>
             To prevent fraud and maintain security integrity, administrative actions, login attempts, verification status changes, and settings revisions are recorded in an immutable audit ledger with timestamps and actor identifiers.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">3. Zero Data Monetization</h2>
           <p>
             We do not sell user data, personal dossiers, or contact information to third-party data brokers or advertising networks. Your data is used strictly to power matching, client messaging, and secure payouts.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">4. Data Retention & Deletion</h2>
           <p>
             Users may request full account deletion and purging of public profile dossiers at any time by contacting administration. Financial and regulatory audit records are retained as required by relevant tax and financial compliance regulations.

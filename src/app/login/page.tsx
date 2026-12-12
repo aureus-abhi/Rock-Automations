@@ -163,7 +163,7 @@ function LoginForm() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full mt-3 py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-violet-500/20 transition active:scale-98 disabled:opacity-50 cursor-pointer"
+            className="w-full mt-3 py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg shadow-violet-500/20 transition disabled:opacity-50 cursor-pointer"
           >
             {loading ? (
               <>

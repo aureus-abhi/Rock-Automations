@@ -393,7 +393,7 @@ export default function StartProjectPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-4 text-xs font-black uppercase tracking-wider rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-lg shadow-violet-500/20 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 transition active:scale-98"
+                className="w-full py-4 text-xs font-black uppercase tracking-wider rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-lg shadow-violet-500/20 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 transition"
               >
                 {loading ? (
                   <Loader2 className="w-5 h-5 animate-spin text-white" />

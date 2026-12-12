@@ -67,7 +67,7 @@ export default function IndustriesSection() {
   ];
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-12">
         
         {/* Section Header */}
@@ -155,7 +155,7 @@ export default function IndustriesSection() {
             href="https://wa.me/917323953042?text=Hi%20Abhishek,%20let's%20discuss%20automation%20for%20my%20industry"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm shadow-lg shadow-green-500/20 transition-all cursor-pointer"
           >
             <MessageCircle className="w-4 h-4 fill-white" />
             <span>Chat with Abhishek about Your Industry on WhatsApp</span>

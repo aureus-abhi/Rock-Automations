@@ -7,7 +7,7 @@ import { ArrowRight, MessageCircle, Sparkles } from 'lucide-react';
 
 export default function CtaBanner() {
   return (
-    <section className="w-full bg-[#FAF7FF] py-14 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-14 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto">
         <div className="relative rounded-3xl overflow-hidden bg-gradient-to-r from-[#F4EEFF] via-[#FFF6F2] to-[#EEFBF6] border-2 border-violet-300 p-8 sm:p-14 shadow-2xl shadow-violet-500/10">
           
@@ -37,7 +37,7 @@ export default function CtaBanner() {
                   href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2.5 shadow-lg shadow-green-500/20 transition-all hover:scale-105"
+                  className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2.5 shadow-lg shadow-green-500/20 transition-all"
                 >
                   <MessageCircle className="w-5 h-5 fill-white" />
                   <span>Let's Grow Together &bull; Chat on WhatsApp</span>
@@ -46,7 +46,7 @@ export default function CtaBanner() {
 
                 <Link
                   href="/start-project"
-                  className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-sm flex items-center gap-2 transition-all hover:scale-105 shadow-md shadow-violet-500/20"
+                  className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-sm flex items-center gap-2 transition-all shadow-md shadow-violet-500/20"
                 >
                   <span>Start a Project</span>
                 </Link>

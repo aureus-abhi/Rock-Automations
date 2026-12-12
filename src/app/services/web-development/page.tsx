@@ -78,7 +78,7 @@ export default function WebDevelopmentPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20build%20a%20website%20for%20my%20business"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95"
+              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
               <span>Discuss on WhatsApp</span>

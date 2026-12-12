@@ -54,7 +54,7 @@ export default function WorkflowPipelines() {
   ];
 
   return (
-    <section className="w-full py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10">
+    <section className="w-full py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10 overflow-x-clip">
       
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto space-y-3">

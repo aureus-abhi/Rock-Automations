@@ -20,21 +20,21 @@ export default function TermsPage() {
       </div>
 
       <div className="bg-white border border-[#EAE3FA] p-8 rounded-2xl shadow-xl space-y-8 text-sm text-slate-600 leading-relaxed font-normal">
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">1. Dual Platform Structure</h2>
           <p>
             This web platform serves a dual purpose: (a) It functions as the flagship engineering portfolio and architectural showcase of Founder Abhishek Kumar, and (b) it operates as a curated professional services marketplace where verified independent professionals may list vetted portfolios and receive project commissions from registered clients.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">2. Vetting & Verification Protocols</h2>
           <p>
             Professionals applying to the marketplace submit to rigorous manual inspection of identity, public code repositories, and work credentials. Verification is an administrative assessment of submitted technical history and does not constitute an employer-employee or agency relationship.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">3. Platform Economic Architecture</h2>
           <p>
             All client contracts facilitated through the platform are governed by our dynamic fee schedule:
@@ -54,21 +54,21 @@ export default function TermsPage() {
           </p>
         </div>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">5. Anti-Circumvention Policy</h2>
           <p>
             Users agree to conduct all negotiations, contracting, and payments for introduced engagements through the platform. Bypassing platform escrow systems to evade service fees will result in immediate termination of account privileges, forfeiture of verified credentials, and potential damages.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">6. Intellectual Property</h2>
           <p>
             Upon full release of milestone escrow payments, complete ownership and intellectual property rights for delivered custom code, architectures, and assets transfer unconditionally to the commissioning client.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">7. Governing Law</h2>
           <p>
             These terms are governed by the laws of India. Any disputes arising hereunder shall be subject to the exclusive jurisdiction of the competent courts in Bangalore, Karnataka, India.

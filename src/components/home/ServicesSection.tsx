@@ -113,7 +113,7 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-20 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-12">
         
         {/* Section Header */}
@@ -143,7 +143,7 @@ export default function ServicesSection() {
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center transition-transform group-hover:scale-105 ${svc.iconStyle}`}>
+                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center transition-transform group- ${svc.iconStyle}`}>
                       <Icon className="w-6 h-6" />
                     </div>
                     <span className={`text-[11px] font-mono font-bold px-2.5 py-1 rounded-full border ${svc.pillStyle}`}>
@@ -178,7 +178,7 @@ export default function ServicesSection() {
                 <div className="pt-6 mt-6 border-t border-[#EAE3FA]">
                   <Link
                     href={svc.slug}
-                    className="w-full py-2.5 px-4 rounded-xl bg-[#F4F0FF] hover:bg-[#F2EEFF] border border-violet-200 hover:border-[#7C5DFA] text-[#6D4AFF] text-xs font-bold text-center transition-all flex items-center justify-center gap-1.5 group-hover:translate-x-0.5"
+                    className="w-full py-2.5 px-4 rounded-xl bg-[#F4F0FF] hover:bg-[#F2EEFF] border border-violet-200 hover:border-[#7C5DFA] text-[#6D4AFF] text-xs font-bold text-center transition-all flex items-center justify-center gap-1.5"
                   >
                     <span>Explore Service</span>
                     <ArrowRight className="w-3.5 h-3.5" />

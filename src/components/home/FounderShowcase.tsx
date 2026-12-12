@@ -62,13 +62,13 @@ export default function FounderShowcase() {
   ];
 
   return (
-    <section className="w-full bg-[#FAF7FF] text-[#1E1B4B] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA]">
+    <section className="w-full bg-[#FAF7FF] text-[#1E1B4B] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* Section Pre-header */}
         <div className="flex items-center justify-between border-b border-[#EAE3FA] pb-4">
           <div className="flex items-center gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#7C5DFA] animate-ping" />
+            <span className="w-2.5 h-2.5 rounded-full bg-[#7C5DFA]" />
             <span className="text-xs font-mono font-bold text-[#6D4AFF] uppercase tracking-wider">
               FOUNDER SPOTLIGHT // CHIEF SYSTEMS ARCHITECT
             </span>
@@ -93,7 +93,7 @@ export default function FounderShowcase() {
                   src="/images/abhishek-kumar.png"
                   alt="Abhishek Kumar - Founder of Rock Automations"
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover group- transition-transform duration-500"
                   priority
                 />
                 
@@ -201,7 +201,7 @@ export default function FounderShowcase() {
                       className="group flex items-center justify-between p-2.5 rounded-xl bg-white hover:bg-[#F4F0FF] border border-[#EAE3FA] hover:border-violet-300 transition-all"
                     >
                       <div className="flex items-center gap-3 min-w-0">
-                        <div className="w-8 h-8 rounded-lg bg-[#F2EEFF] text-[#6D4AFF] flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                        <div className="w-8 h-8 rounded-lg bg-[#F2EEFF] text-[#6D4AFF] flex items-center justify-center shrink-0 group- transition-transform">
                           <Icon className="w-4 h-4" />
                         </div>
                         <div className="min-w-0">

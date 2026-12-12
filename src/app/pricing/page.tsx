@@ -128,7 +128,7 @@ export default function PricingPage() {
   const { currency, formatPrice } = useCurrency();
 
   return (
-    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B]">
+    <main className="min-h-screen bg-[#FAF7FF] text-[#1E1B4B] overflow-x-clip">
       {/* Hero */}
       <section className="relative pt-24 pb-16 px-4 text-center overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
@@ -156,7 +156,7 @@ export default function PricingPage() {
       </section>
 
       {/* Pricing Cards */}
-      <section className="max-w-7xl mx-auto px-4 pb-20">
+      <section className="max-w-7xl mx-auto px-4 pb-20 overflow-x-clip">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
           {plans.map((plan) => {
             const displayPrice = plan.amount > 0 ? formatPrice(plan.amount, 'INR') : 'Custom';
@@ -172,7 +172,7 @@ export default function PricingPage() {
                 key={plan.id}
                 className={`relative flex flex-col justify-between rounded-2xl overflow-hidden transition-all duration-300 h-full ${
                   plan.highlight
-                    ? 'border-2 border-[#7C5DFA] shadow-[0_18px_45px_rgba(124,93,250,0.18)] lg:-translate-y-2 bg-white'
+                    ? 'border-2 border-[#7C5DFA] shadow-[0_18px_45px_rgba(124,93,250,0.18)] bg-white'
                     : 'border border-[#EAE3FA] bg-white hover:border-violet-200'
                 }`}
               >
@@ -240,8 +240,8 @@ export default function PricingPage() {
                       buttonText={payButtonLabel}
                       className={`w-full py-3 px-4 rounded-xl font-black text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer ${
                         plan.highlight
-                          ? 'bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-md shadow-violet-500/20 active:scale-98'
-                          : 'bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white font-extrabold active:scale-98'
+                          ? 'bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-md shadow-violet-500/20'
+                          : 'bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white font-extrabold'
                       }`}
                     />
                   ) : null}
@@ -268,7 +268,7 @@ export default function PricingPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="max-w-3xl mx-auto px-4 pb-24">
+      <section className="max-w-3xl mx-auto px-4 pb-24 overflow-x-clip">
         <h2 className="text-2xl md:text-3xl font-black text-[#1E1B4B] text-center mb-8">
           Frequently Asked{' '}
           <span className="text-[#6D4AFF]">Questions</span>

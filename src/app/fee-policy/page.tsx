@@ -23,7 +23,7 @@ export default function FeePolicyPage() {
       </div>
 
       <div className="bg-white border border-[#EAE3FA] p-8 rounded-2xl shadow-xl space-y-8 text-sm text-slate-600 leading-relaxed font-normal">
-        <section className="space-y-4">
+        <section className="space-y-4 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">1. The 20% Success Fee Formula</h2>
           <p>
             Unlike opaque marketplace commissions with hidden tier multipliers, our fee schedule is simple, deterministic, and auditable on every milestone:
@@ -39,7 +39,7 @@ export default function FeePolicyPage() {
           </div>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">2. What the 20% Success Fee Funds</h2>
           <ul className="list-disc pl-5 space-y-2 text-slate-600">
             <li>Escrow fund custody, fraud prevention, and anti-chargeback guarantees.</li>
@@ -49,7 +49,7 @@ export default function FeePolicyPage() {
           </ul>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">3. Annual Professional Membership Fee</h2>
           <p>
             An annual fee of <code className="text-[#6D4AFF] font-mono bg-[#F2EEFF] px-1.5 py-0.5 rounded">{formatPrice(4999, 'INR')}</code> is billed upon verification submission. This directly subsidizes the senior engineering time required to inspect applicant source repositories and verify personal credentials.
@@ -59,7 +59,7 @@ export default function FeePolicyPage() {
           </div>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">4. Client Payment Processing</h2>
           <p>
             Clients fund milestones using standard international credit/debit cards, UPI, or NetBanking through our integrated payment gateways (Stripe, Razorpay, or platform sandbox). Third-party interchange fees are displayed transparently at checkout.

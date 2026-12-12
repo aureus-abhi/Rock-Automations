@@ -16,6 +16,11 @@
     --color-emerald: #10B981;
   }
 
+  html, body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   body {
     background-color: #FAF7FF;
     background-image:
@@ -23,10 +28,8 @@
       radial-gradient(at 100% 0%, rgba(251, 113, 133, 0.09) 0px, transparent 48%),
       radial-gradient(at 100% 100%, rgba(52, 211, 153, 0.08) 0px, transparent 50%),
       radial-gradient(at 0% 100%, rgba(251, 191, 36, 0.07) 0px, transparent 50%);
-    background-attachment: fixed;
     color: #334155;
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -84,7 +87,6 @@
   box-shadow:
     0 18px 38px -10px rgba(124, 93, 250, 0.16),
     0 4px 12px -2px rgba(30, 27, 75, 0.06);
-  transform: translateY(-2px);
 }
 
 /* Founder Spotlight Card with Soft Pastel Aura */
@@ -112,7 +114,6 @@
 .btn-cyan:hover, .btn-primary:hover {
   background: linear-gradient(135deg, #6D4AFF 0%, #4F46E5 100%);
   box-shadow: 0 10px 24px -4px rgba(124, 93, 250, 0.52);
-  transform: translateY(-1px);
 }
 
 /* Secondary Pastel White Outline Button */
@@ -131,7 +132,6 @@
   background: #F5F2FF;
   border-color: rgba(124, 93, 250, 0.45);
   color: #3730A3 !important;
-  transform: translateY(-1px);
 }
 
 /* Text Gradients */

@@ -23,19 +23,18 @@ export default function WhatsAppFloat() {
 
   return (
     <div
-      className={`fixed bottom-6 right-6 sm:bottom-6 sm:right-6 bottom-4 right-4 z-50 flex flex-col items-end gap-2 transition-all duration-500 ease-out ${
-        visible ? 'translate-x-0 opacity-100' : 'translate-x-24 opacity-0'
+      className={`fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2 transition-all duration-300 ease-out ${
+        visible ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0 pointer-events-none'
       }`}
-      style={{ bottom: '1.5rem', right: '1.5rem' }}
     >
       {/* Tooltip */}
       <div
-        className={`bg-white border border-green-500/40 text-[#1E1B4B] text-xs font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap transition-all duration-200 flex items-center gap-1.5 ${
-          hovered ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-1 pointer-events-none'
+        className={`bg-white border border-green-500/40 text-[#1E1B4B] text-xs font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap transition-opacity duration-200 flex items-center gap-1.5 ${
+          hovered ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
         role="tooltip"
       >
-        <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
+        <span className="w-2 h-2 rounded-full bg-[#25D366]" />
         <span>Chat with Abhishek on WhatsApp</span>
       </div>
 
@@ -49,12 +48,9 @@ export default function WhatsAppFloat() {
         onMouseLeave={() => setHovered(false)}
         className="relative flex items-center justify-center w-14 h-14 rounded-full shadow-xl focus:outline-none focus:ring-4 focus:ring-green-400/50 group"
       >
-        {/* Pulse rings */}
+        {/* Soft static glow ring */}
         {pulse && (
-          <>
-            <span className="absolute inset-0 rounded-full bg-green-500 opacity-30 animate-ping" />
-            <span className="absolute inset-0 rounded-full bg-green-400 opacity-20 animate-ping [animation-delay:0.3s]" />
-          </>
+          <span className="absolute inset-0 rounded-full bg-green-400/25 animate-pulse" />
         )}
 
         {/* Hover glow ring */}

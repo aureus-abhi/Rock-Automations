@@ -29,7 +29,7 @@ export default function TechStackStrip() {
   ];
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-14 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-14 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-6">
         
         {/* Header */}
@@ -49,7 +49,7 @@ export default function TechStackStrip() {
             return (
               <div
                 key={idx}
-                className="bg-white rounded-xl border border-[#EAE3FA] hover:border-violet-300 p-3.5 shadow-md flex flex-col items-center justify-center gap-2.5 group hover:scale-105 transition-all text-center"
+                className="bg-white rounded-xl border border-[#EAE3FA] hover:border-violet-300 p-3.5 shadow-md flex flex-col items-center justify-center gap-2.5 group transition-all text-center"
               >
                 <div className="w-10 h-10 rounded-xl bg-[#F2EEFF] border border-violet-200 flex items-center justify-center text-[#6D4AFF] group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors shadow-sm">
                   <Icon className="w-5 h-5" />

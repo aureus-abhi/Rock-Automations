@@ -26,7 +26,7 @@ export default function TrustStrip() {
   ];
 
   return (
-    <section className="w-full bg-[#F5F2FF] border-y border-[#EAE3FA] py-8 px-4 sm:px-6 lg:px-8 text-[#1E1B4B]">
+    <section className="w-full bg-[#F5F2FF] border-y border-[#EAE3FA] py-8 px-4 sm:px-6 lg:px-8 text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-center">
           {items.map((item, idx) => {

@@ -59,18 +59,18 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="h-full">
+    <html lang="en" className="h-full overflow-x-clip">
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-[#FAF7FF] text-slate-700 antialiased selection:bg-violet-500/20 selection:text-violet-900">
+      <body className="min-h-full w-full overflow-x-clip flex flex-col bg-[#FAF7FF] text-slate-700 antialiased selection:bg-violet-500/20 selection:text-violet-900">
         <AuthProvider>
           <CurrencyProvider>
             <Navbar />
-            <main className="flex-1 w-full">{children}</main>
+            <main className="flex-1 w-full overflow-x-clip">{children}</main>
             <Footer />
             <WhatsAppFloat />
           </CurrencyProvider>

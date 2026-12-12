@@ -162,7 +162,7 @@ export default function MyProjectsSection() {
   };
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* Header with Title and View All */}
@@ -185,7 +185,7 @@ export default function MyProjectsSection() {
             className="text-xs sm:text-sm font-bold text-[#6D4AFF] hover:text-[#5B3DF5] flex items-center gap-1 group whitespace-nowrap"
           >
             <span>View All Architectures</span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="w-4 h-4 transition-transform" />
           </Link>
         </div>
 
@@ -206,7 +206,7 @@ export default function MyProjectsSection() {
                   src={project.thumbnail}
                   alt={project.title}
                   fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover group- transition-transform duration-500"
                 />
 
                 {/* Badge (Top Left) */}
@@ -224,7 +224,7 @@ export default function MyProjectsSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="absolute top-2.5 right-2.5 p-1.5 rounded-md bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white shadow transition-transform hover:scale-110"
+                    className="absolute top-2.5 right-2.5 p-1.5 rounded-md bg-[#7C5DFA] hover:bg-[#6D4AFF] text-white shadow transition-transform"
                     title={project.isTelegram ? 'Launch Telegram Bot' : 'Visit Live URL'}
                   >
                     {project.isTelegram ? (

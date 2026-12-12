@@ -123,7 +123,7 @@ export default function HeroSection() {
               
               <Link
                 href="/start-project"
-                className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-violet-500/30 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+                className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-violet-500/30 transition-all cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-white" />
                 <span>Start a Project</span>
@@ -134,7 +134,7 @@ export default function HeroSection() {
                 href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20grow%20my%20business%20with%20Rock%20Automations"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3.5 rounded-2xl bg-[#22C55E] hover:bg-[#16A34A] text-white font-extrabold text-sm flex items-center gap-2.5 shadow-lg shadow-emerald-500/25 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+                className="px-6 py-3.5 rounded-2xl bg-[#22C55E] hover:bg-[#16A34A] text-white font-extrabold text-sm flex items-center gap-2.5 shadow-lg shadow-emerald-500/25 transition-all cursor-pointer"
               >
                 <MessageCircle className="w-5 h-5 fill-white text-white" />
                 <span>Chat on WhatsApp</span>
@@ -142,14 +142,14 @@ export default function HeroSection() {
 
               <Link
                 href="/services"
-                className="px-6 py-3.5 rounded-2xl bg-white/90 hover:bg-white border border-violet-200 hover:border-[#7C5DFA] text-[#4338CA] font-bold text-sm flex items-center gap-2 transition-all hover:scale-105 shadow-sm"
+                className="px-6 py-3.5 rounded-2xl bg-white/90 hover:bg-white border border-violet-200 hover:border-[#7C5DFA] text-[#4338CA] font-bold text-sm flex items-center gap-2 transition-all shadow-sm"
               >
                 <span>Explore Services</span>
               </Link>
 
               <Link
                 href="/work"
-                className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#FF8A7A] to-[#FB7185] hover:from-[#FF7663] hover:to-[#F43F5E] text-white font-bold text-sm flex items-center gap-2 transition-all hover:scale-105 shadow-md shadow-rose-500/20"
+                className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#FF8A7A] to-[#FB7185] hover:from-[#FF7663] hover:to-[#F43F5E] text-white font-bold text-sm flex items-center gap-2 transition-all shadow-md shadow-rose-500/20"
               >
                 <span>View Real Results</span>
                 <ArrowRight className="w-4 h-4" />
@@ -185,7 +185,7 @@ export default function HeroSection() {
                   className={`p-5 rounded-2xl text-left transition-all cursor-pointer border flex flex-col justify-between ${pillar.cardBg} ${
                     isSelected
                       ? pillar.activeRing
-                      : 'hover:shadow-md hover:-translate-y-0.5'
+                      : 'hover:shadow-md'
                   }`}
                 >
                   <div className="flex items-center justify-between mb-3">

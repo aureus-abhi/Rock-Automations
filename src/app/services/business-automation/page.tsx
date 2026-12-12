@@ -79,7 +79,7 @@ export default function BusinessAutomationPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20am%20interested%20in%20Business%20Automation%20workflows"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95"
+              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
               <span>Discuss on WhatsApp</span>

@@ -54,7 +54,7 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B]">
+    <section className="w-full bg-[#FAF7FF] py-16 px-4 sm:px-6 lg:px-8 border-t border-[#EAE3FA] text-[#1E1B4B] overflow-x-clip">
       <div className="max-w-7xl mx-auto space-y-10">
         
         {/* Header */}
@@ -78,11 +78,11 @@ export default function HowItWorks() {
             return (
               <div
                 key={idx}
-                className={`${step.cardStyle} rounded-3xl border p-6 shadow-[0_12px_32px_-12px_rgba(109,40,217,0.1)] hover:shadow-xl hover:-translate-y-0.5 flex flex-col justify-between transition-all group`}
+                className={`${step.cardStyle} rounded-3xl border p-6 shadow-[0_12px_32px_-12px_rgba(109,40,217,0.1)] hover:shadow-xl flex flex-col justify-between transition-all group`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className={`w-11 h-11 rounded-2xl flex items-center justify-center font-bold text-sm transition-transform group-hover:scale-105 ${step.iconStyle}`}>
+                    <div className={`w-11 h-11 rounded-2xl flex items-center justify-center font-bold text-sm transition-transform group- ${step.iconStyle}`}>
                       <Icon className="w-5 h-5 text-white" />
                     </div>
                     <span className={`text-xs font-mono font-extrabold ${step.accentText}`}>

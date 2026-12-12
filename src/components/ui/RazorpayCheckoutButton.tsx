@@ -174,7 +174,7 @@ export default function RazorpayCheckoutButton({
         disabled={loading}
         className={
           className ||
-          'w-full py-3 px-5 rounded-xl font-bold text-sm bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-lg shadow-violet-500/20 flex items-center justify-center gap-2 transition active:scale-[0.99] disabled:opacity-50'
+          'w-full py-3 px-5 rounded-xl font-bold text-sm bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white shadow-lg shadow-violet-500/20 flex items-center justify-center gap-2 transition disabled:opacity-50'
         }
       >
         {loading ? (

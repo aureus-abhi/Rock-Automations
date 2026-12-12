@@ -75,7 +75,7 @@ export default function ProfessionalAgreementPage() {
         </div>
 
         {/* Section 1 */}
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">1.</span> Scope of Engagement &amp; Contractor Autonomy
           </h2>
@@ -88,7 +88,7 @@ export default function ProfessionalAgreementPage() {
         </section>
 
         {/* Section 2: 20% Platform Fee & Escrow */}
-        <section className="space-y-4">
+        <section className="space-y-4 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">2.</span> 20% Platform Success Fee &amp; 100% Upfront Escrow
           </h2>
@@ -117,7 +117,7 @@ export default function ProfessionalAgreementPage() {
         </section>
 
         {/* Section 3: Anti-Circumvention (Non-Bypass) */}
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">3.</span> Strict 24-Month Non-Circumvention (Anti-Bypass) Covenant
           </h2>
@@ -135,7 +135,7 @@ export default function ProfessionalAgreementPage() {
         </section>
 
         {/* Section 4: Quality & Delivery */}
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">4.</span> Quality Benchmarks &amp; Code Security Warranty
           </h2>
@@ -148,7 +148,7 @@ export default function ProfessionalAgreementPage() {
         </section>
 
         {/* Section 5: IP Assignment */}
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">5.</span> Intellectual Property Assignment &amp; NDA
           </h2>
@@ -172,7 +172,7 @@ export default function ProfessionalAgreementPage() {
         </div>
 
         {/* Section 7: Legal Electronic Signature Stamp */}
-        <section className="space-y-3 pt-2">
+        <section className="space-y-3 pt-2 overflow-x-clip">
           <h2 className="text-base sm:text-lg font-bold text-[#1E1B4B] print:text-black flex items-center gap-2">
             <span className="text-[#6D4AFF] font-mono">7.</span> Electronic Execution &amp; Statutory Legal Validity
           </h2>

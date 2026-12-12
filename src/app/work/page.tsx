@@ -343,7 +343,7 @@ export default function WorkPage() {
                         <img
                           src={sys.image}
                           alt={sys.title}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="w-full h-full object-cover group- transition-transform duration-500"
                         />
                         {sys.badge && (
                           <div className="absolute top-3 left-3 px-3 py-1 rounded-lg bg-white/95 backdrop-blur-md border border-violet-200 text-[10px] font-bold font-mono text-[#6D4AFF] uppercase tracking-wider flex items-center gap-1 shadow-sm">
@@ -474,7 +474,7 @@ export default function WorkPage() {
               href="https://wa.me/917323953042?text=Hi%20Abhishek,%20I%20want%20to%20build%20a%20system%20like%20PaisaWise%20or%20Shubhaangi"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+              className="px-6 py-3.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-green-500/20 transition-all cursor-pointer"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
               <span>Discuss Your System on WhatsApp</span>

@@ -20,14 +20,14 @@ export default function MembershipPolicyPage() {
       </div>
 
       <div className="bg-white border border-[#EAE3FA] p-8 rounded-2xl shadow-xl space-y-8 text-sm text-slate-600 leading-relaxed font-normal">
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">1. Eligibility Criteria</h2>
           <p>
             Membership is open exclusively to software engineers, AI architects, automation developers, and digital practitioners with verifiable track records. Applicants must supply legitimate LinkedIn credentials, repository links, and government ID documentation.
           </p>
         </section>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">2. Annual Fee & Maintenance</h2>
           <p>
             The annual membership fee of ₹7,000 / $70 provides 12 months of active verified listing, portfolio hosting, lead inquiry routing, and access to platform escrow services. Renewal requires ongoing compliance with code quality standards and low dispute rates.
@@ -43,7 +43,7 @@ export default function MembershipPolicyPage() {
           </p>
         </div>
 
-        <section className="space-y-3">
+        <section className="space-y-3 overflow-x-clip">
           <h2 className="text-lg font-bold text-[#1E1B4B]">4. Code of Conduct & Revocation</h2>
           <p>
             Verified status may be revoked without refund if a member submits malicious code, breaches client confidentiality, engages in platform disintermediation, or engages in fraudulent identity misrepresentation.

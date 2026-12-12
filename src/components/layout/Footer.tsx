@@ -5,16 +5,16 @@ import { ShieldCheck, MessageCircle, ExternalLink, Mail, Phone } from 'lucide-re
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-[#F5F2FF] text-slate-500 text-xs border-t border-[#EAE3FA]">
+    <footer className="w-full overflow-x-clip bg-[#F5F2FF] text-slate-500 text-xs border-t border-[#EAE3FA]">
 
       {/* Top Trust Strip */}
       <div className="border-b border-[#EAE3FA] py-4 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 text-xs">
-        <div className="flex items-center gap-4 text-slate-500">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-slate-500">
           <span className="flex items-center gap-1.5 text-emerald-600 font-semibold font-mono">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-emerald-400" />
             <span>Systems Online &amp; Active</span>
           </span>
-          <span className="text-slate-700">|</span>
+          <span className="text-violet-200 hidden sm:inline">|</span>
           <span className="flex items-center gap-1.5 text-slate-600">
             <ShieldCheck className="w-4 h-4 text-[#6D4AFF]" />
             <span>100% Results Guaranteed</span>

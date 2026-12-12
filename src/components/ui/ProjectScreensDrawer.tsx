@@ -226,7 +226,7 @@ export default function ProjectScreensDrawer({
                       <img
                         src={screen.url}
                         alt={screen.title}
-                        className="w-full h-full object-contain group-hover:scale-[1.01] transition-transform duration-300"
+                        className="w-full h-full object-contain group- transition-transform duration-300"
                       />
                       <button
                         onClick={(e) => {
@@ -326,7 +326,7 @@ export default function ProjectScreensDrawer({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-xs shadow-lg shadow-violet-500/20 transition-all hover:scale-[1.02]"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-bold text-xs shadow-lg shadow-violet-500/20 transition-all"
               >
                 {project.isTelegram ? (
                   <>
