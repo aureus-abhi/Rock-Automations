@@ -253,7 +253,7 @@ export default function PricingPage() {
                     className={`w-full py-3 px-4 rounded-xl text-xs font-bold transition flex items-center justify-center gap-2 cursor-pointer ${
                       plan.amount === 0
                         ? 'bg-gradient-to-r from-[#7C5DFA] to-[#6366F1] hover:from-[#6D4AFF] hover:to-[#4F46E5] text-white font-extrabold shadow-md shadow-violet-500/20'
-                        : 'bg-[#F4F0FF] hover:bg-[#1a2133] text-slate-700 hover:text-[#1E1B4B] border border-violet-200 hover:border-[#7C5DFA]'
+                        : 'bg-[#F4F0FF] hover:bg-[#EAE3FA] text-slate-700 hover:text-[#1E1B4B] border border-violet-200 hover:border-[#7C5DFA]'
                     }`}
                   >
                     <MessageCircle className="w-4 h-4 text-[#25D366]" />

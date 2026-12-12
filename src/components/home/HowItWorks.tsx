@@ -17,6 +17,9 @@ export default function HowItWorks() {
       title: 'Find Businesses',
       desc: 'Automatically discover local businesses across targeted cities, locations, and high-margin niches.',
       icon: MapPin,
+      cardStyle: 'bg-[#F4F0FF] border-[#E4DBFF] hover:border-[#7C5DFA]',
+      iconStyle: 'bg-gradient-to-br from-[#8B5CF6] to-[#6D28D9] text-white shadow-md shadow-violet-500/25',
+      accentText: 'text-[#6D4AFF]',
     },
     {
       num: '2',
@@ -24,6 +27,9 @@ export default function HowItWorks() {
       title: 'Send Messages',
       desc: 'Deploy high-converting personalized outreach via WhatsApp & Email to generate direct warm inquiries.',
       icon: MessageSquare,
+      cardStyle: 'bg-[#FFF1F4] border-[#FFD9E3] hover:border-[#FB7185]',
+      iconStyle: 'bg-gradient-to-br from-[#FB7185] to-[#F43F5E] text-white shadow-md shadow-rose-500/25',
+      accentText: 'text-[#E11D48]',
     },
     {
       num: '3',
@@ -31,6 +37,9 @@ export default function HowItWorks() {
       title: 'Build Websites',
       desc: 'Deliver modern, ultra-fast, mobile-optimized websites & booking funnels that convert visitors into buyers.',
       icon: Globe,
+      cardStyle: 'bg-[#FFF9EB] border-[#FDE6B0] hover:border-[#F59E0B]',
+      iconStyle: 'bg-gradient-to-br from-[#FBBF24] to-[#F59E0B] text-white shadow-md shadow-amber-500/25',
+      accentText: 'text-[#D97706]',
     },
     {
       num: '4',
@@ -38,6 +47,9 @@ export default function HowItWorks() {
       title: 'Get More Customers',
       desc: 'Automate ongoing customer acquisition so business owners enjoy predictable weekly revenue growth.',
       icon: TrendingUp,
+      cardStyle: 'bg-[#ECFDF5] border-[#BDEFD6] hover:border-[#10B981]',
+      iconStyle: 'bg-gradient-to-br from-[#34D399] to-[#10B981] text-white shadow-md shadow-emerald-500/25',
+      accentText: 'text-[#059669]',
     },
   ];
 
@@ -66,31 +78,31 @@ export default function HowItWorks() {
             return (
               <div
                 key={idx}
-                className="bg-gradient-to-b from-[#0D121F] to-[#0A0E18] rounded-2xl border border-[#EAE3FA] hover:border-violet-300 p-6 shadow-lg hover:shadow-violet-500/10 flex flex-col justify-between transition-all group"
+                className={`${step.cardStyle} rounded-3xl border p-6 shadow-[0_12px_32px_-12px_rgba(109,40,217,0.1)] hover:shadow-xl hover:-translate-y-0.5 flex flex-col justify-between transition-all group`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="w-11 h-11 rounded-xl bg-[#F2EEFF] border border-violet-200 text-[#6D4AFF] flex items-center justify-center font-bold text-sm group-hover:bg-[#7C5DFA] group-hover:text-white transition-colors">
-                      <Icon className="w-5 h-5" />
+                    <div className={`w-11 h-11 rounded-2xl flex items-center justify-center font-bold text-sm transition-transform group-hover:scale-105 ${step.iconStyle}`}>
+                      <Icon className="w-5 h-5 text-white" />
                     </div>
-                    <span className="text-xs font-mono font-extrabold text-[#6D4AFF]/70">
+                    <span className={`text-xs font-mono font-extrabold ${step.accentText}`}>
                       STEP 0{step.num}
                     </span>
                   </div>
 
-                  <span className="text-[10px] font-mono font-bold text-[#6D4AFF] tracking-widest uppercase block mb-1">
+                  <span className={`text-[10px] font-mono font-bold tracking-widest uppercase block mb-1 ${step.accentText}`}>
                     {step.word}
                   </span>
-                  <h3 className="text-base font-bold text-[#1E1B4B] leading-snug">
+                  <h3 className="text-base font-extrabold text-[#1E1B4B] leading-snug">
                     {step.title}
                   </h3>
-                  <p className="text-xs text-slate-500 font-normal mt-2 leading-relaxed">
+                  <p className="text-xs text-slate-600 font-normal mt-2 leading-relaxed">
                     {step.desc}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-[#EAE3FA] flex items-center gap-1.5 text-[11px] font-mono text-emerald-600">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                <div className="pt-4 mt-4 border-t border-white/80 flex items-center gap-1.5 text-[11px] font-mono font-semibold text-emerald-700">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                   <span>100% Automated Workflow</span>
                 </div>
               </div>

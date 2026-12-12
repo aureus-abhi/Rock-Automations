@@ -193,7 +193,7 @@ export default function ProfessionalAgreementSection({
               <div className="text-[10px] text-[#6D4AFF] mt-0.5">Rock Automations fee</div>
             </div>
 
-            <div className="p-3 rounded-xl bg-[#FAF7FF] border border-emerald-500/30 bg-emerald-950/10">
+            <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200">
               <div className="text-slate-500 text-[10px] uppercase">Your Net Direct Payout (80%)</div>
               <div className="text-base font-bold text-emerald-600 mt-0.5">₹{netPayout.toLocaleString('en-IN')}</div>
               <div className="text-[10px] text-emerald-600 mt-0.5">Credited via UPI / NEFT</div>

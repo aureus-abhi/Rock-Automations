@@ -66,11 +66,11 @@ const blogPosts = [
 ];
 
 const categoryColors: Record<string, string> = {
-  'WhatsApp Marketing': 'bg-green-900/60 text-green-300 border-green-700',
-  'Salon Automation': 'bg-pink-900/60 text-pink-300 border-pink-700',
-  'Lead Generation': 'bg-blue-900/60 text-blue-300 border-blue-700',
-  'AI & Chatbots': 'bg-purple-900/60 text-purple-300 border-purple-700',
-  'Gym & Fitness': 'bg-orange-900/60 text-orange-300 border-orange-700',
+  'WhatsApp Marketing': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  'Salon Automation': 'bg-rose-50 text-rose-700 border-rose-200',
+  'Lead Generation': 'bg-sky-50 text-sky-700 border-sky-200',
+  'AI & Chatbots': 'bg-violet-50 text-[#6D4AFF] border-violet-200',
+  'Gym & Fitness': 'bg-amber-50 text-amber-700 border-amber-200',
   'Tools & Resources': 'bg-violet-100 text-[#6D4AFF] border-violet-200',
 };
 
